@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1591459744" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="maria" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR1</code>
+		<name>Chicken Fried Rice</name>
+		<price>7.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2</code>
+		<name>Egg Rolls (2)</name>
+		<price>2.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591461421" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>C2</code>
+		<name> Americano LARGE</name>
+		<price>3.59</price>
+		<color/>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591463215" type="payment" user="milton" table="2" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Y6</code>
+		<name>Yakisoba Combination</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR8</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#37a7cc</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1591463345" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Grubhub Tylee" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>VN Spring Rolls (2)</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>T2</code>
+		<name>Teriyaki Steak</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>T1</code>
+		<name>Teriyaki Chicken</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591467796" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Grubhuh Victoria" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="no bubble" addon="0" hold="" cooked="" credit="1">
+		<code>B9</code>
+		<name>Thai Tea</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A1</code>
+		<name>VN Spring Rolls (2)</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note=" Corn , Broccoli " addon="0" hold="" cooked="" credit="1">
+		<code>R2</code>
+		<name>Ramen Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra4528</code>
+		<name>extra meat</name>
+		<price>2</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591468067" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="doordash Juvan" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8117</code>
+		<name>milk tea</name>
+		<price>4.5</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591468840" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Grubhub bryan" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A4</code>
+		<name>Fresh Summer Roll Chicken</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>H4</code>
+		<name>Hibachi Combination</name>
+		<price>13.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591468902" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Y6</code>
+		<name>Yakisoba Combination</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591469074" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>ST8</code>
+		<name>Mango Strawberry Poppers</name>
+		<price>0.6</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>ST1</code>
+		<name>Green Apple Jelly</name>
+		<price>0.5</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591472207" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>M1</code>
+		<name>Tabioca Milk Tea</name>
+		<price>3.75</price>
+		<color>#ffff33</color>
+		<category>Milk Tea</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>M7</code>
+		<name>Coconut Milk Tea</name>
+		<price>3.75</price>
+		<color>#ffff33</color>
+		<category>Milk Tea</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>AS14</code>
+		<name>Tapioca</name>
+		<price>0.5</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591473130" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>M8</code>
+		<name>WinterMelon Green Tea</name>
+		<price>3.75</price>
+		<color>#ffff33</color>
+		<category>Milk Tea</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>B19</code>
+		<name>Matcha</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591475933" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="No mushroom Add broccoli, with white rice " addon="0" hold="" cooked="" credit="1">
+		<code>H1</code>
+		<name>Hibachi Chicken</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B1</code>
+		<name>Mango</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591476314" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="mia" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note=" Baboo Shoot ,  Enoki Mushroom " addon="0" hold="" cooked="" credit="1">
+		<code>R4</code>
+		<name>Ramen Shrimp</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+<items addon="1" quantity_paid="1" credit="1"><code>B10</code><name>Pinacolada</name><price>4.99</price><quantity>1</quantity><color>#e0d16c</color><category>appetize</category></items></order>
+<order time="1591476872" type="delete" user="milton" table="" alert="" delete_reason="" product="" addon="1591476314" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B10</code>
+		<name>Pinacolada</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591477585" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="mix blueberry no boba" addon="0" hold="" cooked="" credit="1">
+		<code>B5</code>
+		<name>Raspberry</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="no boba" addon="0" hold="" cooked="" credit="1">
+		<code>B18</code>
+		<name>Green Apple</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="boba" addon="0" hold="" cooked="" credit="1">
+		<code>B2</code>
+		<name>Taro</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="mix strawberry" addon="0" hold="" cooked="" credit="1">
+		<code>B10</code>
+		<name>Pinacolada</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra2609</code>
+		<name>extra</name>
+		<price>1</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591478376" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="chicken shrimp  veggie" addon="0" hold="" cooked="" credit="1">
+		<code>Y6</code>
+		<name>Yakisoba Combination</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra7569</code>
+		<name>crab rangoon</name>
+		<price>5.99</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591478421" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="jim" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A4.2</code>
+		<name>Fresh Summer Roll Shrimp</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>S5</code>
+		<name>Soba Noodle Shrimp</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B2</code>
+		<name>Taro</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591478536" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A14</code>
+		<name>Fried Calamari</name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591478621" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>Xtra9643</code>
+		<name>jasmine blpssom box</name>
+		<price>2.99</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591479047" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="grubhub" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR1</code>
+		<name>Chicken Fried Rice</name>
+		<price>7.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Mushrrom ,  Baby Bok Choy " addon="0" hold="" cooked="" credit="1">
+		<code>R2</code>
+		<name>Ramen Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2</code>
+		<name>Egg Rolls (2)</name>
+		<price>2.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR7</code>
+		<name>Shrimp Fried Rice</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591481739" type="payment" user="milton" table="2" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" discount_price="5" discount_type="dollar" discount_quantity="1" credit="1">
+		<code>A19</code>
+		<name>Chicken Tender with Frech Fried</name>
+		<price>6.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A12</code>
+		<name>Chicken on Stick (4)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A16</code>
+		<name>Frech Frieds</name>
+		<price>2.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2</code>
+		<name>Egg Rolls (2)</name>
+		<price>2.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR6</code>
+		<name>Pine Apple Fried Rice</name>
+		<price>7.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR6</code>
+		<name>Thai Tea</name>
+		<price>3.49</price>
+		<color>#37a7cc</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>M8</code>
+		<name>WinterMelon Green Tea</name>
+		<price>3.75</price>
+		<color>#ffff33</color>
+		<category>Milk Tea</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B17</code>
+		<name>Kiwi</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B1</code>
+		<name>Mango</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="NO BOBA IN ONE " addon="0" hold="" cooked="" credit="2">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+<items addon="1" quantity_paid="1" credit="1"><code>AS14</code><name>Tapioca</name><price>0.50</price><quantity>1</quantity><color>#cc7d37</color><category>appetize</category></items><items addon="1" quantity_paid="1" credit="1"><code>Xtra4436</code><name>CALAMARI </name><price>7.99</price><quantity>1</quantity><color>#42f4f1</color><category>custom</category></items></order>
+<order time="1591481756" type="delete" user="milton" table="" alert="" delete_reason="" product="" addon="1591481739" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>AS14</code>
+		<name>Tapioca</name>
+		<price>0.5</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591482301" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="MILLER" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" discount_price="2" discount_type="dollar" discount_quantity="1" credit="1">
+		<code>A3</code>
+		<name>Veggie Spring Rolls (2)</name>
+		<price>2.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Corn " addon="0" hold="" cooked="" discount_price="3" discount_type="dollar" discount_quantity="1" credit="1">
+		<code>R2</code>
+		<name>Ramen Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>GR3</code>
+		<name>Green Tea Ramen Pork</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>T1</code>
+		<name>Teriyaki Chicken</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A19</code>
+		<name>Chicken Tender with Frech Fried</name>
+		<price>6.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B9</code>
+		<name>Thai Tea</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B4</code>
+		<name>Coconut</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8783</code>
+		<name>EXTRA MEAT</name>
+		<price>2.99</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591482399" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="HANK" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A4.2</code>
+		<name>Fresh Summer Roll Shrimp</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Corn ,  Baby Bok Choy " addon="0" hold="" cooked="" credit="1">
+		<code>R2</code>
+		<name>Ramen Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DS5</code>
+		<name>Blueberry Scone</name>
+		<price>2.49</price>
+		<color>#cc7d37</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>H2</code>
+		<name>Hibachi Steak</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591483239" type="delete" user="milton" table="" alert="" delete_reason="" product="" addon="1591481739" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>Xtra4436</code>
+		<name>CALAMARI </name>
+		<price>7.99</price>
+		<color>#42f4f1</color>
+		<category>custom</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591484320" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="4" note="" addon="0" hold="" cooked="" credit="4">
+		<code>DS6</code>
+		<name>Chocolate Chip Cookie (2)</name>
+		<price>1.99</price>
+		<color>#cc7d37</color>
+		<category>other</category>
+		<quantity>4</quantity>
+	</items>
+</order>
+<order time="1591484492" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A7</code>
+		<name>Gyoza Dumpling</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A2</code>
+		<name>Egg Rolls (2)</name>
+		<price>2.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591485308" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B9</code>
+		<name>Thai Tea</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591485716" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7</code>
+		<name>Gyoza Dumpling</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Y3</code>
+		<name>Yakisoba Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR4</code>
+		<name>House Fried Rice</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591486643" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B2</code>
+		<name>Taro</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591489070" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>B14</code>
+		<name>Watermelon</name>
+		<price>4.99</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1591495043" type="payment" user="milton" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="walkin" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>GR2</code>
+		<name>Green Tea Ramen Chicken</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

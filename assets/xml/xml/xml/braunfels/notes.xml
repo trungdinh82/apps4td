@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notes> 
+	<note>
+		<order>1</order>
+		<title>Popullar</title>
+		<code>popullar</code>
+		<stuff>Steam Rice
+Fried Rice
+Egg Drop Soup
+Hot Sour Soup</stuff>
+	</note>
+
+	<note>
+		<order>2</order>
+		<title>Extra</title>
+		<code>extra</code>
+		<stuff>Shrimp: $2.00
+Chicken: $2.00
+Beef: $2.00
+Steak: $2.00
+Brisket: $2.00
+Pork: $2.00
+Tofu: $2.00
+Veggie: $2.00
+Noodle: $1.50
+Egg: $1.00</stuff>
+	</note>
+
+	<note>
+		<order>3</order>
+		<title>Veggie</title>
+		<code>veggie</code>
+		<stuff>Mushroom
+Broccoli
+Carrot
+Onion
+Bean
+Sprout</stuff>
+	</note>
+
+	<note>
+		<order>4</order>
+		<title>Spicy</title>
+		<code>spicy</code>
+		<stuff>Mild spicy
+Spicy
+Very Spicy</stuff>
+	</note>
+
+	<note>
+		<order>5</order>
+		<title>Other</title>
+		<code>other</code>
+		<stuff>Peanut
+Oil
+American
+Vietnamese
+Same time with meal</stuff>
+	</note>
+</notes>

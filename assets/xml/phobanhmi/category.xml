@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+
+<submenu>
+		<order>1</order>
+		<title>Appetizer</title>
+		<code>appetizer</code>
+		<color>#ff99c2</color>
+		<group>appetize</group>		
+	<stuff_list/></submenu>
+	
+
+	
+	<submenu>
+		<order>6</order>
+		<title>Kid Meal</title>
+		<code>kid_meal</code>
+		<color>#b3c6ff</color>
+		<group>other</group>
+			<stuff_list/>
+	</submenu>
+	<submenu>
+		<order>7</order>
+		<title>Drink</title>
+		<code>drink</code>
+		<color>#3ecc37</color>
+		<group>drinking</group>
+			<stuff_list/>
+	</submenu>
+	
+	<submenu>
+		<order>8</order>
+		<title>Extra</title>
+		<code>extra</code>
+		<color>#37a7cc</color>
+		<group>other</group>
+			<stuff_list/>
+	</submenu>
+
+	
+
+	<submenu>
+		<order>2</order>
+		<title>Meal</title>
+		<code>meal</code>
+		<color>#ff99c2</color>
+		<group>vietnamese</group>
+			<stuff_list/>
+	</submenu>
+
+	<submenu>
+		<order>3</order>
+		<title>Banh Mi</title>
+		<code>banh_mi</code>
+		<color>#ff99c2</color>
+		<group>appetize</group>
+			<stuff_list/>
+	</submenu>
+	<submenu>
+		<order>4</order>
+		<title>Special </title>
+		<code>special_</code>
+		<color>#ffff33</color>
+		<group>chinese</group>
+			<stuff_list></stuff_list>
+	</submenu>
+</menu>

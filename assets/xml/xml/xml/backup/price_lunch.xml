@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<priceList>
+  <item number="1" category="appetizer" code="A1" name="Cream Cheese Puffs" price="4.99" color="#ff99c2"/>
+  <item number="2" category="appetizer" code="A2" name="Vegetable Spring Rolls" price="2.29" color="#ff99c2"/>
+  <item number="3" category="appetizer" code="A3" name="Small Vn Spring Rolls" price="3.99" color="#ff99c2"/>
+  <item number="4" category="appetizer" code="A4" name="Large Vn Spring Rolls" price="6.49" color="#ff99c2"/>
+  <item number="5" category="appetizer" code="A5.1" name="Shrimp Summer Rolls" price="4.29" color="#ff99c2"/>
+  <item number="6" category="appetizer" code="A5.2" name="Chicken Summer Rolls" price="4.29" color="#ff99c2"/>
+  <item number="7" category="appetizer" code="A5.3" name="Tofu Summer Rolls" price="4.29" color="#ff99c2"/>
+  <item number="8" category="appetizer" code="A6" name="Edamade" price="3.99" color="#ff99c2"/>
+  <item number="9" category="appetizer" code="A7" name="Shrimp Tempura" price="6.99" color="#ff99c2"/>
+  <item number="10" category="appetizer" code="A8" name="Pork Dumpling(8)" price="4.99" color="#ff99c2"/>
+  <item number="11" category="appetizer" code="A9" name="Chicken Wings(6)" price="6.49" color="#ff99c2"/>
+  <item number="12" category="appetizer" code="A10" name="Pork Meat Ball" price="7.99" color="#ff99c2"/>
+  <item number="13" category="appetizer" code="A11" name="Chicken On Stick(4)" price="6.49" color="#ff99c2"/>
+  <item number="14" category="appetizer" code="A12" name="Fried Tofu(10+)" price="4.99" color="#ff99c2"/>
+  <item number="15" category="appetizer" code="A13" name="Nem Cuon(4)" price="7.99" color="#ff99c2"/>
+  <item number="16" category="appetizer" code="A14" name="Popcorn Chicken" price="6.99" color="#ff99c2"/>
+  <item number="17" category="appetizer" code="A15" name="Fried Calamari" price="7.99" color="#ff99c2"/>
+  <item number="18" category="appetizer" code="A16" name="Cheese Roll (10)" price="4.99" color="#ff99c2"/>
+  
+  <item number="1" category="noodle_soup" code="P1" name="Pho Vegetable" price="7.99" color="#ffff33"/>
+  <item number="2" category="noodle_soup" code="P2" name="Pho Tofu" price="7.99" color="#ffff33"/>
+  <item number="3" category="noodle_soup" code="P3" name="Pho Chicken" price="7.99" color="#ffff33"/>
+  <item number="4" category="noodle_soup" code="P4" name="Pho Steak" price="7.99" color="#ffff33"/>
+  <item number="5" category="noodle_soup" code="P5" name="Pho Meat Ball" price="7.99" color="#ffff33"/>
+  <item number="6" category="noodle_soup" code="P6" name="Pho Brisket" price="7.99" color="#ffff33"/>
+  <item number="7" category="noodle_soup" code="P7" name="Pho Tendon" price="8.49" color="#ffff33"/>
+  <item number="8" category="noodle_soup" code="P8" name="Pho Combination" price="8.99" color="#ffff33"/>
+  <item number="9" category="noodle_soup" code="P9" name="Pho Shrimp" price="8.99" color="#ffff33"/>
+  <item number="10" category="noodle_soup" code="P10" name="Pho Seafood Combo" price="8.99" color="#ffff33"/>
+  <item number="11" category="noodle_soup" code="P11" name="Hu Tiu Mi" price="8.99" color="#ffff33"/>
+  <item number="12" category="noodle_soup" code="P12" name="Hu Tiu" price="8.99" color="#ffff33"/>
+  <item number="13" category="noodle_soup" code="P13" name="Bun Bo Hue" price="8.99" color="#ffff33"/>
+  <item number="14" category="noodle_soup" code="P14" name="Togo Special Egg Drop" price="0.99" color="#e0d16c"/>
+  <item number="15" category="noodle_soup" code="P15" name="Small Egg Drop" price="2.29" color="#e0d16c"/>
+  <item number="16" category="noodle_soup" code="P16" name="Large Egg Drop" price="3.99" color="#e0d16c"/>
+  <item number="17" category="noodle_soup" code="P17" name="Togo Special Hot And Sour" price="0.99" color="#e0d16c"/>
+  <item number="18" category="noodle_soup" code="P18" name="Small Hot And Sour" price="2.29" color="#e0d16c"/>
+  <item number="19" category="noodle_soup" code="P19" name="Large Hot And Sour" price="3.99" color="#e0d16c"/>
+  
+  <item number="1" category="rice_vermicelli" code="B1" name="Bun Tofu - Vegetable" price="7.99" color="#ffff33"/>
+  <item number="2" category="rice_vermicelli" code="B2" name="Bun VN Spring Rolls" price="7.99" color="#ffff33"/>
+  <item number="3" category="rice_vermicelli" code="B3" name="Bun Grilled Pork" price="7.69" color="#ffff33"/>
+  <item number="4" category="rice_vermicelli" code="B4" name="Bun Pork - Spring Rolls" price="8.49" color="#ffff33"/>
+  <item number="5" category="rice_vermicelli" code="B5" name="Bun Grilled Lemon Grass Chicken" price="7.99" color="#ffff33"/>
+  <item number="6" category="rice_vermicelli" code="B6" name="Bun Grilled Lemon Grass Chicken - Spring Rolls" price="8.49" color="#ffff33"/>
+  <item number="7" category="rice_vermicelli" code="B7" name="Bun Grilled Meatballs" price="8.99" color="#ffff33"/>
+  <item number="8" category="rice_vermicelli" code="B8" name="Bun Grilled Pork Meatballs - Spring Rolls" price="8.99" color="#ffff33"/>
+  <item number="9" category="rice_vermicelli" code="B9" name="Bun Grilled Pork - Meatballs" price="8.49" color="#ffff33"/>
+  <item number="10" category="rice_vermicelli" code="B10" name="Bun Grilled Pork - Shrimp" price="8.99" color="#ffff33"/>
+  <item number="11" category="rice_vermicelli" code="B11" name="Bun Grilled Shrimp" price="8.99" color="#ffff33"/>
+  <item number="12" category="rice_vermicelli" code="B12" name="Bun Grilled Pork,shrimp - VN Spring Rolls" price="8.99" color="#ffff33"/>
+  <item number="13" category="rice_vermicelli" code="B13" name="Bun Grilled Pork,shrimp - Pork Meatballs" price="9.49" color="#ffff33"/>
+  <item number="14" category="rice_vermicelli" code="B14" name="Bun Grilled Beef" price="8.49" color="#ffff33"/>
+  <item number="15" category="rice_vermicelli" code="B15" name="Bun Grilled Beef - Shrimp" price="8.99" color="#ffff33"/>
+  <item number="16" category="rice_vermicelli" code="B16" name="Bun Ginger Pepper Tofu" price="7.99" color="#ffff33"/>
+  
+  <item number="1" category="rice_plate" code="C1" name="Com Tofu - Vegetable" price="7.99" color="#ffff33"/>
+  <item number="2" category="rice_plate" code="C2" name="Com VN Spring Rolls" price="7.99" color="#ffff33"/>
+  <item number="3" category="rice_plate" code="C3" name="Crispy Salmon - Teriyaki Sauce" price="13.99" color="#ffff33"/>
+  <item number="4" category="rice_plate" code="C4" name="Com Pork - Vn Spring Roll" price="8.49" color="#ffff33"/>
+  <item number="5" category="rice_plate" code="C5" name="Com Lemon Grass Chicken" price="7.69" color="#ffff33"/>
+  <item number="6" category="rice_plate" code="C6" name="Com Lemon Grass Chicken - Spring Roll" price="8.49" color="#ffff33"/>
+  <item number="7" category="rice_plate" code="C7" name="Com Grill Meatballs" price="8.49" color="#ffff33"/>
+  <item number="8" category="rice_plate" code="C8" name="Com Pork Meatballs - Spring Roll" price="8.99" color="#ffff33"/>
+  <item number="9" category="rice_plate" code="C9" name="Com Pork - Meatballs" price="8.99" color="#ffff33"/>
+  <item number="10" category="rice_plate" code="C10" name="Com Pork - Shrimp" price="8.99" color="#ffff33"/>
+  <item number="11" category="rice_plate" code="C11" name="Com Shrimp" price="8.99" color="#ffff33"/>
+  <item number="12" category="rice_plate" code="C12" name="Com Pork,shrimp - Vn Roll" price="8.99" color="#ffff33"/>
+  <item number="13" category="rice_plate" code="C13" name="Com Star Combo (porkchop/Shrimp/Spr Roll/Egg Roll/Egg)" price="13.99" color="#ffff33"/>
+  <item number="14" category="rice_plate" code="C14" name="Com Beef" price="8.49" color="#ffff33"/>
+  <item number="15" category="rice_plate" code="C15" name="Com Beef - Shrimp" price="8.99" color="#ffff33"/>
+  <item number="16" category="rice_plate" code="C16" name="Com Ginger Pepper Tofu" price="7.99" color="#ffff33"/>
+  <item number="17" category="rice_plate" code="C17" name="Com Vn Shaking Beef" price="11.99" color="#ffff33"/>
+  <item number="18" category="rice_plate" code="C18" name="Com Vn Pork Chops" price="8.49" color="#ffff33"/>
+  <item number="19" category="rice_plate" code="C19" name="Beef Thai Salad" price="12.99" color="#ffff33"/>
+  <item number="20" category="rice_plate" code="C20" name="Com Lemon Grass Tilapia" price="8.99" color="#ffff33"/>
+  <item number="21" category="rice_plate" code="C21" name="Com Curry Chicken" price="8.99" color="#ffff33"/>
+  <item number="22" category="rice_plate" code="C22" name="Com Curry Beef" price="9.99" color="#ffff33"/>
+  <item number="23" category="rice_plate" code="C23" name="Com Ginger Beef" price="9.99" color="#ffff33"/>
+  <item number="24" category="rice_plate" code="C24" name="Com Teriyaki Chicken" price="9.99" color="#ffff33"/>
+  <item number="25" category="rice_plate" code="C25" name="Com Teriyaki Steak" price="10.99" color="#ffff33"/>
+  <item number="26" category="rice_plate" code="C26" name="Com Teriyaki Shrimp" price="10.99" color="#ffff33"/>
+  <item number="27" category="rice_plate" code="C27" name="Com 4 Star Rice Plate" price="15.95" color="#ffff33"/>
+  
+  <item number="1" category="fried_rice" code="F1" name="Vegetable Fried Rice" price="7.29" color="#b3c6ff"/>
+  <item number="2" category="fried_rice" code="F2" name="Chicken Fried Rice" price="7.49" color="#b3c6ff"/>
+  <item number="3" category="fried_rice" code="F3" name="Pork Fried Rice" price="7.49" color="#b3c6ff"/>
+  <item number="4" category="fried_rice" code="F4" name="Beef Fried Rice" price="7.49" color="#b3c6ff"/>
+  <item number="5" category="fried_rice" code="F5" name="Shrimp Fried Rice" price="7.99" color="#b3c6ff"/>
+  <item number="6" category="fried_rice" code="F6" name="Combo Fried Rice" price="8.29" color="#b3c6ff"/>
+  
+  <item number="1" category="lo_mein" code="S1" name="Vegetable Lo Mein" price="7.49" color="#b3c6ff"/>
+  <item number="2" category="lo_mein" code="S2" name="Chicken Lo Mein" price="7.99" color="#b3c6ff"/>
+  <item number="3" category="lo_mein" code="S3" name="Pork Lo Mein" price="7.99" color="#b3c6ff"/>
+  <item number="4" category="lo_mein" code="S4" name="Beef Lo Mein" price="8.29" color="#b3c6ff"/>
+  <item number="5" category="lo_mein" code="S5" name="Shrimp Lo Mein" price="8.49" color="#b3c6ff"/>
+  <item number="6" category="lo_mein" code="S6" name="Combo Lo Mein" price="9.29" color="#b3c6ff"/>
+  
+  <item number="1" category="healthy" code="VM1" name="Vegetable Deluxe" price="7.99" color="#b3c6ff"/>
+  <item number="2" category="healthy" code="VM2" name="Brocolli Saute" price="8.99" color="#b3c6ff"/>
+  <item number="3" category="healthy" code="VM3" name="Tofu - Snow Peas" price="9.99" color="#b3c6ff"/>
+  <item number="4" category="healthy" code="VM4" name="Egg Plant Saute" price="8.99" color="#b3c6ff"/>
+  <item number="5" category="healthy" code="VM5" name="Lemon Grass Tofu" price="8.99" color="#b3c6ff"/>
+  <item number="6" category="healthy" code="VM6" name="Tofu - Vegetable" price="8.99" color="#b3c6ff"/>
+  
+  <item number="1" category="pad_wun_sen" code="PW1" name="Vegetable Pad Wun Sen" price="7.49" color="#b3c6ff"/>
+  <item number="2" category="pad_wun_sen" code="PW2" name="Chicken Pad Wun Sen" price="7.99" color="#b3c6ff"/>
+  <item number="3" category="pad_wun_sen" code="PW3" name="Pork Pad Wun Sen" price="7.99" color="#b3c6ff"/>
+  <item number="4" category="pad_wun_sen" code="PW4" name="Beef Pad Wun Sen" price="7.99" color="#b3c6ff"/>
+  <item number="5" category="pad_wun_sen" code="PW5" name="Shrimp Pad Wun Sen" price="7.99" color="#b3c6ff"/>
+  <item number="6" category="pad_wun_sen" code="PW6" name="Combo Pad Wun Sen" price="8.99" color="#b3c6ff"/>
+  
+  <item number="1" category="pad_thai_noodle" code="PT1" name="Vegetable Pad Thai" price="7.49" color="#b3c6ff"/>
+  <item number="2" category="pad_thai_noodle" code="PT2" name="Chicken Pad Thai" price="7.99" color="#b3c6ff"/>
+  <item number="3" category="pad_thai_noodle" code="PT3" name="Pork Pad Thai" price="7.99" color="#b3c6ff"/>
+  <item number="4" category="pad_thai_noodle" code="PT4" name="Beef Pad Thai" price="7.99" color="#b3c6ff"/>
+  <item number="5" category="pad_thai_noodle" code="PT5" name="Shrimp Pad Thai" price="8.99" color="#b3c6ff"/>
+  <item number="6" category="pad_thai_noodle" code="PT6" name="Combo Pad Thai" price="9.99" color="#b3c6ff"/>
+  
+  <item number="1" category="drunken_noodle" code="D1" name="Vegetable Drunken Noodle" price="7.49" color="#b3c6ff"/>
+  <item number="2" category="drunken_noodle" code="D2" name="Chicken Drunken Noodle" price="7.99" color="#b3c6ff"/>
+  <item number="3" category="drunken_noodle" code="D3" name="Pork Drunken Noodle" price="7.99" color="#b3c6ff"/>
+  <item number="4" category="drunken_noodle" code="D4" name="Beef Drunken Noodle" price="8.49" color="#b3c6ff"/>
+  <item number="5" category="drunken_noodle" code="D5" name="Shrimp Drunken Noodle" price="8.99" color="#b3c6ff"/>
+  <item number="6" category="drunken_noodle" code="D6" name="Combo Drunken Noodle" price="9.29" color="#b3c6ff"/>
+  
+  <item number="1" category="crispy_noodle" code="V1" name="Vegetable VN Crispy Noodle" price="9.99" color="#b3c6ff"/>
+  <item number="2" category="crispy_noodle" code="V2" name="Chicken VN Crispy Noodle" price="9.99" color="#b3c6ff"/>
+  <item number="3" category="crispy_noodle" code="V3" name="Pork VN Crispy Noodle" price="9.99" color="#b3c6ff"/>
+  <item number="4" category="crispy_noodle" code="V4" name="Beef VN Crispy Noodle" price="10.99" color="#b3c6ff"/>
+  <item number="5" category="crispy_noodle" code="V5" name="Shrimp VN Crispy Noodle" price="11.99" color="#b3c6ff"/>
+  <item number="6" category="crispy_noodle" code="V6" name="Combo VN Crispy Noodle" price="12.99" color="#b3c6ff"/>
+  
+  <item number="1" category="special" code="X1" name="Vegetable Deluxe" price="6.99" color="#b3c6ff"/>
+  <item number="2" category="special" code="X2" name="Basil Chicken" price="7.29" color="#b3c6ff"/>
+  <item number="3" category="special" code="X3" name="Chicken Brocoli" price="7.29" color="#b3c6ff"/>
+  <item number="4" category="special" code="X4" name="Chicken Vegetable" price="7.29" color="#b3c6ff"/>
+  <item number="5" category="special" code="X5" name="Chicken Garlic Sauce" price="7.29" color="#b3c6ff"/>
+  <item number="6" category="special" code="X6" name="Curry Chicken" price="7.49" color="#b3c6ff"/>
+  <item number="7" category="special" code="X7" name="General Tso Chicken" price="7.69" color="#b3c6ff"/>
+  <item number="8" category="special" code="X8" name="Kung Pao Chicken" price="7.49" color="#b3c6ff"/>
+  <item number="9" category="special" code="X9" name="Mongolian Chicken" price="7.29" color="#b3c6ff"/>
+  <item number="10" category="special" code="X10" name="Orange Chicken" price="7.49" color="#b3c6ff"/>
+  <item number="11" category="special" code="X11" name="Scallion Chicken" price="7.29" color="#b3c6ff"/>
+  <item number="12" category="special" code="X12" name="Sesame Chicken" price="7.49" color="#b3c6ff"/>
+  <item number="13" category="special" code="X13" name="Sweet - Sour Chicken" price="7.29" color="#b3c6ff"/>
+  <item number="14" category="special" code="X14" name="Beef Broccoli" price="7.49" color="#b3c6ff"/>
+  <item number="15" category="special" code="X15" name="Beef - Vegetable" price="7.49" color="#b3c6ff"/>
+  <item number="16" category="special" code="X16" name="Beef Garlic Sauce" price="7.49" color="#b3c6ff"/>
+  <item number="17" category="special" code="X17" name="Curry Beef" price="7.49" color="#b3c6ff"/>
+  <item number="18" category="special" code="X18" name="Mongolian Beef" price="7.49" color="#b3c6ff"/>
+  <item number="19" category="special" code="X19" name="Pepper Steak" price="7.49" color="#b3c6ff"/>
+  <item number="20" category="special" code="X20" name="Kung Pao Shrimp" price="7.99" color="#b3c6ff"/>
+  <item number="21" category="special" code="X21" name="Shrimp - Broccoli" price="7.99" color="#b3c6ff"/>
+  <item number="22" category="special" code="X22" name="Shrimp - Egg Plant" price="7.99" color="#b3c6ff"/>
+  <item number="23" category="special" code="X23" name="Shrimp - Garlic Sauce" price="7.99" color="#b3c6ff"/>
+  <item number="24" category="special" code="X24" name="Shrimp - Mushroom" price="7.49" color="#b3c6ff"/>
+  <item number="25" category="special" code="X25" name="Shrimp - Vegetable" price="7.99" color="#b3c6ff"/>
+  <item number="26" category="special" code="X26" name="Triple Joy" price="8.99" color="#b3c6ff"/>
+  <item number="27" category="special" code="X27" name="Kung Pao Beef" price="7.99" color="#b3c6ff"/>
+  
+  <item number="1" category="side_dish" code="SD1" name="Extra Steam Rice" price="1.49" color="#e0d16c"/>
+  <item number="2" category="side_dish" code="SD3" name="Extra Fried Rice" price="1.99" color="#e0d16c"/>
+  <item number="3" category="side_dish" code="SD3" name="Extra Shrimp (3)" price="1.99" color="#e0d16c"/>
+  <item number="4" category="side_dish" code="SD4" name="Extra Chicken" price="1.99" color="#e0d16c"/>
+  <item number="5" category="side_dish" code="SD5" name="Extra Pork" price="1.99" color="#e0d16c"/>
+  <item number="6" category="side_dish" code="SD6" name="Extra Beef" price="1.99" color="#e0d16c"/>
+  <item number="7" category="side_dish" code="SD7" name="Extra Veggi" price="1.99" color="#e0d16c"/>
+  <item number="8" category="side_dish" code="SD8" name="Extra Egg (2)" price="1.99" color="#e0d16c"/>
+  <item number="9" category="side_dish" code="SD9" name="Extra Small Broth" price="1.99" color="#e0d16c"/>
+  <item number="10" category="side_dish" code="SD10" name="Extra Large Broth" price="4.99" color="#e0d16c"/>
+  <item number="11" category="side_dish" code="SD11" name="Extra Pho Noodle" price="1.99" color="#e0d16c"/>
+  <item number="12" category="side_dish" code="SD12" name="Extra Yellow Noodle" price="1.99" color="#e0d16c"/>
+  
+  
+  
+  <item number="3" category="drink" code="DR3" name="Coconut" price="1.99" color="#e0d16c"/>
+  <item number="4" category="drink" code="DR4" name="Orange" price="1.99" color="#e0d16c"/>
+  <item number="5" category="drink" code="DR5" name="Fresh Lemonade (no Refill)" price="2.49" color="#e0d16c"/>
+  <item number="6" category="drink" code="DR6" name="Vn Coffee" price="2.99" color="#e0d16c"/>
+  <item number="7" category="drink" code="DR7" name="Thai Tea" price="2.79" color="#e0d16c"/>
+  <item number="8" category="drink" code="DR8" name="Iced Tea" price="1.89" color="#e0d16c"/>
+  <item number="9" category="drink" code="DR9" name="Hot Tea" price="1.89" color="#e0d16c"/>
+  <item number="10" category="drink" code="DR10" name="Soda" price="1.29" color="#e0d16c"/>
+  
+  <item number="1" category="bbt" code="BB1" name="Strawberry Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="2" category="bbt" code="BB2" name="Mango Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="3" category="bbt" code="BB3" name="Pina Colada Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="4" category="bbt" code="BB4" name="Coconut Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="5" category="bbt" code="BB5" name="Cantaloupe Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="6" category="bbt" code="BB6" name="Milk Tea Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="7" category="bbt" code="BB7" name="Taro Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="8" category="bbt" code="BB8" name="Raspberry Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="9" category="bbt" code="BB9" name="Honey Dew Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="10" category="bbt" code="BB10" name="Lynchee Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="11" category="bbt" code="BB11" name="Green Tea Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="12" category="bbt" code="BB12" name="Peach Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="13" category="bbt" code="BB13" name="Pine Apple Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="14" category="bbt" code="BB14" name="Avocado Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="15" category="bbt" code="BB15" name="Thai Tea Bubble Tea" price="4.29" color="#e0d16c"/>
+  <item number="16" category="bbt" code="BB16" name="Coffee Bubble Tea" price="4.29" color="#e0d16c"/>
+  
+  <item number="1" category="dessert" code="DES1" name="Chinese Power Donuts" price="4.99" color="#3ecc37"/>
+  <item number="2" category="dessert" code="DES2" name="Sweet Rice Mango" price="7.99" color="#3ecc37"/>
+  <item number="3" category="dessert" code="DES3" name="Sweet Rice Top Vanilla Cream" price="5.99" color="#3ecc37"/>
+  <item number="4" category="dessert" code="DES4" name="Cheese Cake" price="4.29" color="#3ecc37"/>
+  <item number="5" category="dessert" code="DES5" name="Coconut Jello" price="4.29" color="#3ecc37"/>
+  <item number="6" category="dessert" code="DES6" name="Coffee Jello" price="4.99" color="#3ecc37"/>
+  
+  
+  
+  
+  
+<item number="19" category="appetizer" name="Star Samplers" code="A17" price="9.99" color="#ff99c2"/>
+<item number="20" category="appetizer" name="Chinese Egg Rolls" code="A19" price="2.49" color="#ff99c2"/><item number="13" category="side_dish" name="Rice Noodle Bowl" code="yellow" price="2.99" color="#e0d16c"/>
+<item number="1" category="extra_stuff" name="Extra Sauce" code="EX1" price="0.5" color="#8acc18"/><item number="2" category="extra_stuff" name="Extra Bean Sprout" code="EX2" price="0.5" color="#8acc18"/><item number="3" category="extra_stuff" name="Extra Cilantro" code="EX3" price="0.5" color="#8acc18"/><item number="4" category="extra_stuff" name="Extra Basil" code="EX4" price="0.5" color="#8acc18"/><item number="5" category="extra_stuff" name="Extra Lime" code="EX5" price="0.5" color="#8acc18"/><item number="6" category="extra_stuff" name="Extra Bubble" code="EX6" price="0.5" color="#8acc18"/><item number="7" category="extra_stuff" name="Extra Crispy Chip" code="EX7" price="0.5" color="#8acc18"/><item number="8" category="extra_stuff" name="Extra Mix Flavor Bubble Tea" code="EX8" price="0.5" color="#8acc18"/><item number="20" category="noodle_soup" name="Pho No Meat" code="P20" price="5.99" color="#ffff33"/><item number="14" category="side_dish" name="Extra Tofu" code="EX14" price="1.99" color="#e0d16c"/><item number="28" category="rice_plate" name="Com Pork" code="C28" price="7.69" color="#ffff33"/></priceList>

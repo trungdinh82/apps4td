@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1662886133" type="kitchen" user="admin" table="1" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT4</code>
+		<name>Beef Pad Thai</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT5</code>
+		<name>Shrimp Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X13</code>
+		<name>Beef Vegetables </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X14</code>
+		<name>Mongolian Beef </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1662886143" type="kitchen" user="admin" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X14</code>
+		<name>Mongolian Beef </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X23</code>
+		<name>Shrimp Garlic Sauce </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X18</code>
+		<name>Beef Mushrooms </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X24</code>
+		<name>Shrimp Mushrooms </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X21</code>
+		<name>Shrimp Broccoli </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X15</code>
+		<name>Beef Broccoli </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X11</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1662886154" type="kitchen" user="admin" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X16</code>
+		<name>Kung Pao Beef </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X13</code>
+		<name>Beef Vegetables </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X17</code>
+		<name>Beef Garlic Sauce </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>3</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X5</code>
+		<name>Kung Pao Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X23</code>
+		<name>Shrimp Garlic Sauce </name>
+		<price>10.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+<items note="testing" addon="1"><code>C7</code><name>Com Grilled Meatball</name><price>10.99</price><quantity>1</quantity><color>#ffff33</color><category>vietnamese</category></items></order>
+<order time="1662886169" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Testing" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X5</code>
+		<name>Kung Pao Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X4</code>
+		<name>Chicken Garlic Sauce</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V5</code>
+		<name>Shrimp VN Crispy Noodle</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V1</code>
+		<name>Vegetable VN Crispy Noodle</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1662892757" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1662886154" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="testing" addon="0" hold="" cooked="">
+		<code>C7</code>
+		<name>Com Grilled Meatball</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

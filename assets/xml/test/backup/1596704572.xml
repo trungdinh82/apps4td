@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>
+<order time="1596609658" type="kitchen" user="trungdinh" table="1" alert="" delete_reason="Delete - 1 Shio Katsu Ck  - 1 Shio Gyoza &lt;br&gt;Reason: delete item" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R5</code>
+		<name>Shio Combo </name>
+		<price>14.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R13</code>
+		<name>Shio Katsu Ck </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R14</code>
+		<name>Shio Gyoza </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R12</code>
+		<name>Shio Tofu </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R3</code>
+		<name>Shio Steak </name>
+		<price>11.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>R16</code>
+		<name>Shio Veggie </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>T5</code>
+		<name>Teriyaki Shrimp</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>T2</code>
+		<name>Teriyaki Chicken</name>
+		<price>8.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>T1</code>
+		<name>Teriyaki Veggie</name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>T4</code>
+		<name>Teriyaki Steak</name>
+		<price>9.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+ <order time="1596609669" type="delete" user="trungdinh" table="2" alert="" delete_reason="this is avoid" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="" delete_user="trungdinh">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>GS4</code>
+		<name>Pad Thai Shrimp</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>GR6</code>
+		<name>Pad Thai Combo</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>GS5</code>
+		<name>Pad Thai Pork</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>GS2</code>
+		<name>Pad Thai Chicken</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>G7</code>
+		<name>Pad Thai Tofu </name>
+		<price>8.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items addon="1" cash="1" quantity_paid="1">
+		<code>DR9</code>
+		<name>Hot Tea</name>
+		<price>1.99</price>
+		<quantity>1</quantity>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+	 </items>
+	 <items addon="1" cash="1" quantity_paid="1">
+		<code>DR6</code>
+		<name>Thai Tea</name>
+		<price>3.49</price>
+		<quantity>1</quantity>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+	 </items>
+	 <items addon="1" cash="1" quantity_paid="1">
+		<code>DR4</code>
+		<name>VN Coffee</name>
+		<price>3.49</price>
+		<quantity>1</quantity>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+	 </items>
+ </order>
+ <order time="1596609703" type="delete" user="trungdinh" table="" alert="" delete_reason="" product="" addon="1596609669" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR9</code>
+		<name>Hot Tea</name>
+		<price>1.99</price>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR6</code>
+		<name>Thai Tea</name>
+		<price>3.49</price>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR4</code>
+		<name>VN Coffee</name>
+		<price>3.49</price>
+		<color>#cc37ae</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1596609738" type="cashier" user="trungdinh" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="" credit="0" cash="0">
+		<code>H4</code>
+		<name>Hibachi Steak</name>
+		<price>9.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="" credit="0" cash="0">
+		<code>H5</code>
+		<name>Hibachi Shrimp</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+ <order time="1596609747" type="cashier" user="trungdinh" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="" credit="0" cash="0">
+		<code>Y4</code>
+		<name>Yakisoba Steak</name>
+		<price>8.29</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="" credit="0" cash="0">
+		<code>Y5</code>
+		<name>Yakisoba Shrimp</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="" credit="0" cash="0">
+		<code>D2</code>
+		<name>Fried Banana and Sweet Rice</name>
+		<price>6.99</price>
+		<color>#8acc18</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+</Orders>

@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1658576690" type="kitchen" user="admin" table="1" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S6</code>
+		<name>Combo Lo Mein</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1658577421" type="kitchen" user="admin" table="8" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S3</code>
+		<name>Pork Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1658577428" type="kitchen" user="admin" table="2" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>C6</code>
+		<name>Com Lemongrass Chicken - VN Spring Roll</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B9</code>
+		<name>Bun Grilled Pork - Meatball</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+<items addon="1"><code>D2</code><name>Chicken Drunken Noodle</name><price>10.99</price><quantity>3</quantity><color>#b3c6ff</color><category>appetize</category></items><items addon="1"><code>S3</code><name>Pork Lo Mein</name><price>10.99</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items></order>
+<order time="1658577424" type="kitchen" user="admin" table="26" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT5</code>
+		<name>Shrimp Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VM2</code>
+		<name>Broccoli Saute</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+<items addon="1"><code>F2</code><name>Chicken Fried Rice</name><price>10.99</price><quantity>4</quantity><color>#37a7cc</color><category>chinese</category></items><items addon="1"><code>S1</code><name>Vegetable Lo Mein</name><price>9.99</price><quantity>4</quantity><color>#b3c6ff</color><category>chinese</category></items><items addon="1"><code>S4</code><name>Beef Lo Mein</name><price>10.99</price><quantity>4</quantity><color>#b3c6ff</color><category>chinese</category></items></order>
+<order time="1658580295" type="kitchen" user="admin" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>11.99</price>
+		<color>#37a7cc</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VM2</code>
+		<name>Broccoli Saute</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1658580311" type="kitchen" user="admin" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S6</code>
+		<name>Combo Lo Mein</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1658580329" type="kitchen" user="admin" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT6</code>
+		<name>Combo Pad Thai</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>C3</code>
+		<name>Com Grilled Pork</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+<items addon="1"><code>P4</code><name> Pho Steak</name><price>10.99</price><quantity>1</quantity><color>#ffff33</color><category>drinking</category></items></order>
+
+<order time="1658583469" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658580329" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P4</code>
+		<name> Pho Steak</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583570" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577424" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>10.99</price>
+		<color>#37a7cc</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S4</code>
+		<name>Beef Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583571" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577428" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583587" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577424" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>10.99</price>
+		<color>#37a7cc</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S4</code>
+		<name>Beef Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583572" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577428" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583584" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577424" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>10.99</price>
+		<color>#37a7cc</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S4</code>
+		<name>Beef Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583575" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577428" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583576" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577424" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>10.99</price>
+		<color>#37a7cc</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S4</code>
+		<name>Beef Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1658583963" type="kitchen" user="admin" table="" alert="" delete_reason="" product="" addon="1658577428" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S3</code>
+		<name>Pork Lo Mein</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

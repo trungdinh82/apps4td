@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notes> 
+	<note>
+		<order>1</order>
+		<title>Veggie Choices</title>
+		<code>veggie_choices</code>
+		<stuff>Snow Pea
+Carrot
+Bamboo 
+Enoki Mush
+Baby Corn
+Zucchini
+Kabocha Squash
+Bok Choy
+Bean Sprout
+Seaweed
+Mushroom 
+Broccoli
+Corn
+Onion
+Garlic
+Onions
+Scallions
+Corn: $0.5
+Bok Choy: $1
+Mushrooms: $0.5
+Whole Egg: $1
+1/2 Egg: $0.5
+Broccoli: $0.5
+Scallions: $0.5
+Onions: $0.5
+Garlic: $0.5
+Tofu: $1
+Bamboo: $0.5
+Snow Peas: $1
+Broccoli: $0.5
+Enoki Mush: $1
+Zucchini: $1
+Seaweed: $1
+Gyoza: $3
+Chicken: $2
+Beef: $3
+Shrimp: $4
+Chashu: $3
+Fish Balls: $2
+Ex Broth: $4
+Ex Noodles: $2
+Soba Noodle Instead: $2
+</stuff>
+	</note>
+
+	<note>
+		<order>2</order>
+		<title>Pho Extra</title>
+		<code>pho_extra</code>
+		<stuff>Extra Veggie: $2.00
+Extra Chicken: $2.00
+Extra Steak: $2.00
+Extra Brisket : $2.00
+Extra Meat Balls: $2.00
+Ex. Shrimp: $4.00
+Ex. Pho Noodle: $2.00
+Ex. Pho Broth: $4.00
+Side Siracha
+Side Chilli Oil</stuff>
+	</note>
+
+	
+
+	
+
+
+	
+
+	<note>
+		<order>6</order>
+		<title>Dumpling Option</title>
+		<code>dumpling_option</code>
+		<stuff>Steam
+Fried
+Pan Fried</stuff>
+	</note>
+
+
+	<note>
+		<order>4</order>
+		<title>Rice Choice</title>
+		<code>rice_choice</code>
+		<stuff>White
+Fried Rice
+No Rice</stuff>
+	</note>
+
+
+	<note>
+		<order>5</order>
+		<title>Bubble Option</title>
+		<code>bubble_option</code>
+		<stuff>Less Sugar
+More Sugar
+No Sugar
+No bubbles
+Ex Bubbles: $0.50
+Ex Flavor: $0.50</stuff>
+	</note>
+
+
+	<note>
+		<order>6</order>
+		<title>Spicy</title>
+		<code>spicy</code>
+		<stuff>No Spicy
+Mild 
+Med
+Spicy
+XSpicy
+Siracha Side
+Chilli Paste Side
+Chilli Oil Side</stuff>
+	</note>
+</notes>

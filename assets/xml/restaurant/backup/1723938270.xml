@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<order time="1723766059" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723764553" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+                <code>A2.1</code>
+                <name>Cream Cheese Puff 4pcs </name>
+                <price>4.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723766367" type="payment" user="cashier" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>P8</code>
+                <name> Pho Combination</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>BB22</code>
+                <name>Bubble tea</name>
+                <price>6.25</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723767084" type="payment" user="cashier" table="25" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A7.2</code>
+                <name>Spicy Edamame </name>
+                <price>6.25</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A2.2</code>
+                <name>Cream Cheese Puff 8 Pcs</name>
+                <price>8.25</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>P9</code>
+                <name> Pho Shrimp</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="Tai ,gan" addon="0" hold="" cooked="" credit="1">
+                <code>P8</code>
+                <name> Pho Combination</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>DR5</code>
+                <name>Fresh Lemonade (NO REFILL)</name>
+                <price>4.5</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>DR10</code>
+                <name>Can Soda</name>
+                <price>1.99</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723767215" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723764553" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="0" note="Togo" addon="0" hold="" cooked="">
+                <code>Xtra912</code>
+                <name>GA luoc </name>
+                <price>4</price>
+                <color>#42f4f1</color>
+                <category>custom</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723767560" type="payment" user="cashier" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A7.1</code>
+                <name>Edamame </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A5</code>
+                <name>Large VN FRIED ROLLS </name>
+                <price>7.99</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="lay mien" addon="0" hold="" cooked="" credit="1">
+                <code>P4</code>
+                <name> Pho Steak</name>
+                <price>12.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="lay mien" addon="0" hold="" cooked="" credit="1">
+                <code>P9</code>
+                <name> Pho Shrimp</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+<items note="Togo" addon="1" credit="1" quantity_paid="1"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1723768109" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A6.2</code>
+                <name>Chicken Summer Rolls </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="kg gan" addon="0" hold="" cooked="" credit="1">
+                <code>P11</code>
+                <name>Bun Bo Hue</name>
+                <price>14.25</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note=" Fried Rice ,  Egg Drop Soup " addon="0" hold="" cooked="" credit="1">
+                <code>X8</code>
+                <name>Orange Chicken</name>
+                <price>11.49</price>
+                <color>#b3c6ff</color>
+                <category>chinese</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>DR16</code>
+                <name>Large Iced Tea</name>
+                <price>3.25</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723768232" type="delete" user="cashier" table="john" alert="" delete_reason="Delete - 1  Pho Steak&lt;br&gt;Reason: hungnha" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+                <code>P4</code>
+                <name> Pho Steak</name>
+                <price>12.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>0</quantity>
+        </items>
+</order>
+<order time="1723768267" type="payment" user="cashier" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Call in" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>P4</code>
+                <name> Pho Steak</name>
+                <price>12.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723769389" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723767560" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="0" note="Togo" addon="0" hold="" cooked="">
+                <code>A6.1</code>
+                <name>Shrimp Summers Rolls </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723769938" type="payment" user="cashier" table="15" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>P11</code>
+                <name>Bun Bo Hue</name>
+                <price>14.25</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+<order time="1723770465" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" cash="1">
+                <code>X12</code>
+                <name>Cashew Chicken </name>
+                <price>11.49</price>
+                <color>#b3c6ff</color>
+                <category>chinese</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+                <code>DR5</code>
+                <name>Fresh Lemonade (NO REFILL)</name>
+                <price>4.5</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+
+
+<order time="1723771010" type="payment" user="cashier" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A6.1</code>
+                <name>Shrimp Summers Rolls </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>B6</code>
+                <name>Bun Lemongrass Chicken - VN Spring Rolls</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>vietnamese</category>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>BB22</code>
+                <name>Bubble tea</name>
+                <price>6.25</price>
+                <color>#e0d16c</color>
+                <category>drinking</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+
+
+<order time="1723771531" type="payment" user="cashier" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A6.1</code>
+                <name>Shrimp Summers Rolls </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+        <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+                <code>A6.2</code>
+                <name>Chicken Summer Rolls </name>
+                <price>5.75</price>
+                <color>#ff99c2</color>
+                <category/>
+                <quantity>1</quantity>
+        </items>
+</order>
+
+<order time="1723771710" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Call in" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="1" note="brisket and tendon, Dont cook noodles " addon="0" hold="" cooked="" credit="1">
+                <code>P8</code>
+                <name> Pho Combination</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+
+
+<order time="1723825637" type="cashier" user="cashier" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+        <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+                <code>P8</code>
+                <name> Pho Combination</name>
+                <price>13.49</price>
+                <color>#ffff33</color>
+                <category>appetize</category>
+                <quantity>1</quantity>
+        </items>
+</order>
+
+<order time="1723828901" type="kitchen" user="testing" table="17" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

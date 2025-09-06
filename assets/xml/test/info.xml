@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Infos> 
+	<info>
+		<closing_file>0</closing_file>
+		<duplicate>0</duplicate>
+		<restart_duplicate_time>0</restart_duplicate_time>
+		<delete_id_list/>
+		<add_on/>
+		<minus_item_from_manager/>
+		<kitchen_alert>0</kitchen_alert>
+		<togo_name_list/>
+	<total_order>0</total_order></info>
+	<config>
+		<item name="retaurant_name" type="textarea">
+			<title>Restaurant Name</title>
+			<value>Testing restaurant</value>
+		</item>
+		<item name="item_table" type="textarea">
+			<title>Item table</title>
+			<value>restaurant_items</value>
+		</item>
+		<item name="order_table" type="textarea">
+			<title>Order table</title>
+			<value>restaurant_orders</value>
+		</item>
+		<item name="server_page" type="textarea">
+			<title>Server Page</title>
+			<value>waitermain/extend</value>
+		</item>
+		<item name="submenu" type="textarea">
+			<title>Sub Menu</title>
+			<value/>
+		</item>
+		
+		<item name="categoryList" type="textarea">
+			<title>Categories List</title>
+			<value>Coffee, Milk Tea, Bubble Tea, Vietnamese, Chinesse, Add On</value>
+		</item>
+		
+		<item name="printer_name" type="textarea">
+			<title>Printer Name</title>
+			<value>appetize:  EPSON TM-T70II Receipt,vietnamese: EPSON TM-T70II Receipt,chinese:EPSON TM-T70II Receipt,order: EPSON TM-T70II Receipt</value>
+		</item>
+		<item name="pw" type="textarea">
+			<title>PW</title>
+			<value>c8dd5f350d876101341e7e3395904371e97569ff7899f172b1638644e02f2d4727b539b3c444c061facc5cf690d791e3068873fe9226f019840be7d292cc7506JMNqcWhV07E1gHwlozdxyIXx6MoqnImJnl+9AZTL0cM=</value>
+		</item>
+		<item name="secure_code" type="textarea">
+			<title>Secure Code</title>
+			<value>9</value>
+		</item>
+        <item name="tax" type="textarea">
+			<title>Tax</title>
+			<value>0.0825</value>
+		</item>
+        
+		<item name="more_service" type="textarea">
+			<title>More Service</title>
+			<value>Door Dash,Grub Hub,Uber Eat</value>
+		</item>
+		
+		<item name="food_note" type="textarea">
+			<title>Food note for waiter</title>
+			<value> --Popullar, Steam Rice, Fried Rice, Egg Drop Soup, Hot Sour Soup, --Extra, Shrimp, Chicken, Beef, Steak, Brisket, Pork, Tofu, Veggie, Noodle, Egg, --Veggie, Mushroom, Broccoli, Carrot, Onion, Bean Sprout, --Spicy, Mild spicy, Spicy, Very Spicy, --Drink, Sweet, Unsweet, Sprite, Coke, Diet Coke, Dr Pepper, Diet Dr Pepper, --Other, Peanut, Oil, American, Vietnamese, Same time with meal</value>
+		</item>
+		
+		<item name="table_list" type="textarea">
+			<title>Table List</title>
+			<value>2,5,6,9,11,12,15,16,21,23,26,65,66,68</value>
+		</item>
+		<item name="table_plan" type="textarea">
+			<title>Table List Plan</title>
+			<value>[{"table_name":2,"chair_number":4,"table_style":"1","left":1274,"top":505},{"table_name":5,"chair_number":4,"table_style":"1","left":1280,"top":300},{"table_name":6,"chair_number":4,"table_style":"1","left":1285,"top":96},{"table_name":9,"chair_number":4,"table_style":"1","left":885,"top":458},{"table_name":11,"chair_number":4,"table_style":"1","left":1087,"top":452},{"table_name":12,"chair_number":4,"table_style":"1","left":930,"top":90},{"table_name":15,"chair_number":4,"table_style":"1","left":877,"top":282},{"table_name":16,"chair_number":4,"table_style":"1","left":1082,"top":286},{"table_name":21,"chair_number":4,"table_style":"1","left":700,"top":450},{"table_name":23,"chair_number":4,"table_style":"1","left":696,"top":204},{"table_name":26,"chair_number":4,"table_style":"1","left":472,"top":269},{"table_name":65,"chair_number":4,"table_style":"1","left":296,"top":537},{"table_name":66,"chair_number":4,"table_style":"1","left":297,"top":321},{"table_name":68,"chair_number":4,"table_style":"1","left":298,"top":118}]</value>
+		</item>
+		<item name="printer_message" type="textarea">
+			<title>Printer Message</title>
+			<value>Testing Title
+830 NW Loop 410 #101 
+San Antonio, TX 78216
+Tel: (210) 598-9983</value>
+		</item>
+		<item name="printer_extra" type="textarea">
+			<title>Extra Info at bottom Print</title>
+			<value>Please leave us a review on Yelp or Google
+			
+			</value>
+		</item>
+		<item name="tip_percent" type="textarea">
+			<title>Tip Percent List</title>
+			<value>20,25,30
+			
+			</value>
+		</item>
+		<item name="special_day" type="textarea">
+			<title>Dinner Day - EX: Mon, Tue </title>
+			<value/>
+		</item>
+		<item name="user_permission" type="checkbox">
+			<title>User Permission</title>
+			<value>false</value>
+		</item>
+		<item name="homepage" type="checkbox">
+			<title>Home Page</title>
+			<value>true</value>
+		</item>
+		<item name="translate_in_kitchen" type="checkbox">
+			<title>Translate Language in kitchen</title>
+			<value>true</value>
+		</item>
+		<item name="ipad_menu_dropdown" type="checkbox">
+			<title>Ipad Menu Dropdown</title>
+			<value>false</value>
+		</item>
+		<item name="timecheck" type="checkbox">
+			<title>Show Time Check</title>
+			<value>true</value>
+		</item>
+		<item name="delivery_percent_more" type="checkbox">
+			<title>More Percent for Delivery</title>
+			<value>false</value>
+		</item>
+		<item name="chatting_box" type="checkbox">
+			<title>Chatting Box</title>
+			<value>true</value>
+		</item>
+		<item name="kitchen_pos" type="checkbox">
+			<title>Kitchen POS ***</title>
+			<value>false</value>
+		</item>
+		<item name="percent_tip_to_print" type="checkbox">
+			<title>Percent Tip for printing</title>
+			<value>true</value>
+		</item>
+		<item name="barcode" type="checkbox">
+			<title>Barcode</title>
+			<value>false</value>
+		</item>
+		<item name="delivery" type="checkbox">
+			<title>Delivery (for waiter page)</title>
+			<value>false</value>
+		</item>
+		<item name="waiter_alert" type="checkbox">
+			<title>Waiter alert</title>
+			<value>false</value>
+		</item>
+		<item name="sharing_table" type="checkbox">
+			<title>Sharing table</title>
+			<value>true</value>
+		</item>	
+		<item name="counting_turn" type="checkbox">
+			<title>Counting Turn</title>
+			<value>false</value>
+		</item>
+		<item name="kitchen_print" type="checkbox">
+			<title>Kitchen Print</title>
+			<value>true</value>
+		</item>
+		<item name="fb_box" type="checkbox">
+			<title>FaceBook box</title>
+			<value>false</value>
+		</item>
+	</config>
+</Infos>

@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1723306686" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Amanda" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723307543" type="payment" user="hungvo" table="" alert="waiter" delete_reason="" product="Shrimp Summers Rolls" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B1</code>
+		<name>Bun Tofu - Vegetable</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723307613" type="payment" user="cashier" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" cash="2" quantity_paid="2"><code>B6</code><name>Bun Lemongrass Chicken - VN Spring Rolls</name><price>13.49</price><quantity>2</quantity><color>#ffff33</color><category>vietnamese</category></items></order>
+<order time="1723307798" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723307613" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B6</code>
+		<name>Bun Lemongrass Chicken - VN Spring Rolls</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723308200" type="payment" user="cashier" table="26" alert="waiter" delete_reason="" product="Pho Combination" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A16</code>
+		<name>Popcorn Chicken </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>LM2</code>
+		<name>Chicken Lo Mein</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723309712" type="payment" user="cashier" table="23" alert="waiter" delete_reason="" product="Chicken Pad Wun Sen" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>B11</code>
+		<name>Bun Grilled Shrimp</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="No soy sauce" addon="0" hold="" cooked="" cash="1">
+		<code>PW2</code>
+		<name>Chicken Pad Wun Sen</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723309916" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Call in" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723310497" type="payment" user="cashier" table="25" alert="waiter" delete_reason="" product="Cashew Chicken" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P6</code>
+		<name> Pho Brisket</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A17</code>
+		<name>Fried Calamari </name>
+		<price>8.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X12</code>
+		<name>Cashew Chicken </name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723335438" type="payment" user="hungvo" table="28" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A1</code>
+		<name>Special </name>
+		<price>12.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723335789" type="payment" user="cashier" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P1</code>
+		<name> Pho Vegetable</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723335888" type="payment" user="hungvo" table="8" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>LM4</code>
+		<name>Beef Lo Mein</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>3</quantity>
+	</items>
+</order>
+<order time="1723335916" type="payment" user="hungvo" table="68" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name> Pho Steak</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>2.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723336665" type="payment" user="cashier" table="12" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723337469" type="payment" user="cashier" table="28" alert="waiter" delete_reason="" product="Large VN FRIED ROLLS" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723337745" type="payment" user="hungvo" table="9" alert="waiter" delete_reason="" product="Chicken VN Crispy Noodle" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note=" Fried Rice ,  Hot Sour Soup " addon="0" hold="" cooked="" cash="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="no onions" addon="0" hold="" cooked="" cash="1">
+		<code>V2</code>
+		<name>Chicken VN Crispy Noodle</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A2.2</code>
+		<name>Cream Cheese Puff 8 Pcs</name>
+		<price>8.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" cash="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>3</quantity>
+	</items>
+</order>
+<order time="1723318404" type="payment" user="cashier" table="23" alert="waiter" delete_reason="" product="Teriyaki Chicken" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>LM4</code>
+		<name>Beef Lo Mein</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C24</code>
+		<name>Teriyaki Chicken </name>
+		<price>14.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>3</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723320051" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>BB2</code>
+		<name>Mango Bubble Tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS3</code>
+		<name>Large Egg Drop</name>
+		<price>5.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321272" type="payment" user="cashier" table="28" alert="waiter" delete_reason="" product="Spicy Edamame" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.2</code>
+		<name>Spicy Edamame </name>
+		<price>6.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Spicy " addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name> Pho Shrimp</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name> Pho Shrimp</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321307" type="payment" user="hungvo" table="" alert="waiter" delete_reason="" product="Cream Cheese Puff 4pcs" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.2</code>
+		<name>Spicy Edamame </name>
+		<price>6.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2.1</code>
+		<name>Cream Cheese Puff 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321323" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723321272" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+		<category>appetize</category>
+	</items>
+</order>
+<order time="1723321855" type="payment" user="cashier" table="25" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D6</code>
+		<name>Combo Drunken Noodle</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322405" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322577" type="payment" user="cashier" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note=" Fried Rice ,  Egg Drop Soup " addon="0" hold="" cooked="" cash="1">
+		<code>X2</code>
+		<name>Chicken Broccoli</name>
+		<price>11.49</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR16</code><name>Large Iced Tea</name><price>3.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723324882" type="payment" user="cashier" table="28" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT4</code>
+		<name>Beef Pad Thai</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723324962" type="payment" user="cashier" table="25" alert="waiter" delete_reason="" product="Chicken Pad Thai" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>SS5</code>
+		<name>Small Hot and Sour</name>
+		<price>2.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723331363" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>BB22</code>
+		<name>Bubble tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723332279" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P2</code>
+		<name> Pho Tofu</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR7</code><name>Thai Tea (No Refill)</name><price>5.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723333124" type="payment" user="cashier" table="9" alert="waiter" delete_reason="" product="Veggie Spring Roll" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>Veggie Spring Roll</name>
+		<price>3.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>CS2</code>
+		<name>Seafood Delight </name>
+		<price>15.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333657" type="delete" user="hungvo" table="" alert="" delete_reason="" product="" addon="1723332279" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333763" type="cashier" user="cashier" table="" alert="" delete_reason="" product="" addon="1723333663" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A1</code>
+		<name>Special </name>
+		<price>12.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333866" type="cashier" user="cashier" table="" alert="" delete_reason="" product="" addon="1723333663" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723334199" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Michelle" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2.1</code>
+		<name>Cream Cheese Puff 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A10.1</code>
+		<name>Pork Dumplings 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723318404" type="payment" user="cashier" table="23" alert="waiter" delete_reason="" product="Teriyaki Chicken" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>LM4</code>
+		<name>Beef Lo Mein</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C24</code>
+		<name>Teriyaki Chicken </name>
+		<price>14.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>3</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723320051" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>BB2</code>
+		<name>Mango Bubble Tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS3</code>
+		<name>Large Egg Drop</name>
+		<price>5.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321272" type="payment" user="cashier" table="28" alert="waiter" delete_reason="" product="Spicy Edamame" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.2</code>
+		<name>Spicy Edamame </name>
+		<price>6.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Spicy " addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name> Pho Shrimp</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name> Pho Shrimp</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321307" type="payment" user="hungvo" table="" alert="waiter" delete_reason="" product="Cream Cheese Puff 4pcs" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.2</code>
+		<name>Spicy Edamame </name>
+		<price>6.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2.1</code>
+		<name>Cream Cheese Puff 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321323" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723321272" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+		<category>appetize</category>
+	</items>
+</order>
+<order time="1723321855" type="payment" user="cashier" table="25" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D6</code>
+		<name>Combo Drunken Noodle</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322405" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322577" type="payment" user="cashier" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note=" Fried Rice ,  Egg Drop Soup " addon="0" hold="" cooked="" cash="1">
+		<code>X2</code>
+		<name>Chicken Broccoli</name>
+		<price>11.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR16</code><name>Large Iced Tea</name><price>3.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723324882" type="payment" user="cashier" table="28" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT4</code>
+		<name>Beef Pad Thai</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723324962" type="payment" user="cashier" table="25" alert="waiter" delete_reason="" product="Chicken Pad Thai" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D4</code>
+		<name>Beef Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723324991" type="payment" user="cashier" table="68" alert="waiter" delete_reason="" product="Large VN FRIED ROLLS" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.1</code>
+		<name>Edamame </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>BB22</code><name>Bubble tea</name><price>6.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items><items note="" addon="1" credit="1" quantity_paid="1"><code>P10</code><name> Pho Seafood Combo</name><price>13.49</price><quantity>1</quantity><color>#ffff33</color><category>appetize</category></items><items note=" Fried Rice " addon="1" credit="1" quantity_paid="1"><code>X10</code><name>Sesame Chicken</name><price>11.49</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items><items note=" Fried Rice " addon="1" credit="1" quantity_paid="1"><code>X6</code><name>General TSO Chicken</name><price>11.49</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items><items note="" addon="1" credit="1" quantity_paid="1"><code>PT2</code><name>Chicken Pad Thai</name><price>12.49</price><quantity>1</quantity><color>#b3c6ff</color><category>appetize</category></items></order>
+<order time="1723325044" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723325325" type="delete" user="hungvo" table="" alert="waiter" delete_reason="" product="Pho Seafood Combo" addon="1723324991" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB22</code>
+		<name>Bubble tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P10</code>
+		<name> Pho Seafood Combo</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723326401" type="delete" user="hungvo" table="" alert="" delete_reason="" product="" addon="1723324877" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723326817" type="payment" user="cashier" table="16" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>V2</code>
+		<name>Chicken VN Crispy Noodle</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723328063" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723328779" type="payment" user="cashier" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P6</code>
+		<name> Pho Brisket</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+	</items>
+</order>
+<order time="1723331281" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>SS5</code>
+		<name>Small Hot and Sour</name>
+		<price>2.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723331363" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>BB22</code>
+		<name>Bubble tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723332279" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P2</code>
+		<name> Pho Tofu</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR7</code><name>Thai Tea (No Refill)</name><price>5.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723333124" type="payment" user="cashier" table="9" alert="waiter" delete_reason="" product="Veggie Spring Roll" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>Veggie Spring Roll</name>
+		<price>3.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>CS2</code>
+		<name>Seafood Delight </name>
+		<price>15.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333657" type="delete" user="hungvo" table="" alert="" delete_reason="" product="" addon="1723332279" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333866" type="cashier" user="cashier" table="" alert="" delete_reason="" product="" addon="1723333663" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723334199" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Michelle" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2.1</code>
+		<name>Cream Cheese Puff 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A10.1</code>
+		<name>Pork Dumplings 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723321323" type="delete" user="cashier" table="" alert="" delete_reason="" product="" addon="1723321272" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+		<category>appetize</category>
+	</items>
+</order>
+<order time="1723321855" type="payment" user="cashier" table="25" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D6</code>
+		<name>Combo Drunken Noodle</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322405" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X8</code>
+		<name>Orange Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723322577" type="payment" user="cashier" table="23" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note=" Fried Rice ,  Egg Drop Soup " addon="0" hold="" cooked="" cash="1">
+		<code>X2</code>
+		<name>Chicken Broccoli</name>
+		<price>11.49</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR16</code><name>Large Iced Tea</name><price>3.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723324882" type="payment" user="cashier" table="28" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT4</code>
+		<name>Beef Pad Thai</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723324962" type="payment" user="cashier" table="25" alert="waiter" delete_reason="" product="Chicken Pad Thai" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D4</code>
+		<name>Beef Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723324991" type="payment" user="cashier" table="68" alert="waiter" delete_reason="" product="Large VN FRIED ROLLS" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7.1</code>
+		<name>Edamame </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>BB22</code><name>Bubble tea</name><price>6.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items><items note="" addon="1" credit="1" quantity_paid="1"><code>P10</code><name> Pho Seafood Combo</name><price>13.49</price><quantity>1</quantity><color>#ffff33</color><category>appetize</category></items><items note=" Fried Rice " addon="1" credit="1" quantity_paid="1"><code>X10</code><name>Sesame Chicken</name><price>11.49</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items><items note=" Fried Rice " addon="1" credit="1" quantity_paid="1"><code>X6</code><name>General TSO Chicken</name><price>11.49</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items><items note="" addon="1" credit="1" quantity_paid="1"><code>PT2</code><name>Chicken Pad Thai</name><price>12.49</price><quantity>1</quantity><color>#b3c6ff</color><category>appetize</category></items></order>
+<order time="1723325044" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723325325" type="delete" user="hungvo" table="" alert="waiter" delete_reason="" product="Pho Seafood Combo" addon="1723324991" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB22</code>
+		<name>Bubble tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P10</code>
+		<name> Pho Seafood Combo</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723326401" type="delete" user="hungvo" table="" alert="" delete_reason="" product="" addon="1723324877" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723326817" type="payment" user="cashier" table="16" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>V2</code>
+		<name>Chicken VN Crispy Noodle</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723328063" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723331281" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>SS5</code>
+		<name>Small Hot and Sour</name>
+		<price>2.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723331363" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>BB22</code>
+		<name>Bubble tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723332279" type="payment" user="cashier" table="21" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P2</code>
+		<name> Pho Tofu</name>
+		<price>12.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>12.49</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>DR7</code><name>Thai Tea (No Refill)</name><price>5.25</price><quantity>1</quantity><color>#e0d16c</color><category>drinking</category></items></order>
+<order time="1723333124" type="payment" user="cashier" table="9" alert="waiter" delete_reason="" product="Veggie Spring Roll" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>Veggie Spring Roll</name>
+		<price>3.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>CS2</code>
+		<name>Seafood Delight </name>
+		<price>15.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333657" type="delete" user="hungvo" table="" alert="" delete_reason="" product="" addon="1723332279" package="" package_info="" print_to_kitchen="no_print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR7</code>
+		<name>Thai Tea (No Refill)</name>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333763" type="cashier" user="cashier" table="" alert="" delete_reason="" product="" addon="1723333663" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A1</code>
+		<name>Special </name>
+		<price>12.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723333866" type="cashier" user="cashier" table="" alert="" delete_reason="" product="" addon="1723333663" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>13.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>14.25</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723334199" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Michelle" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A2.1</code>
+		<name>Cream Cheese Puff 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A10.1</code>
+		<name>Pork Dumplings 4pcs </name>
+		<price>4.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<price>5.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1723318404" type="payment" user="cashier" table="23" alert="waiter" delete_reason="" product="Teriyaki Chicken" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>LM4</code>
+		<name>Beef Lo Mein</name>
+		<price>13.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C24</code>
+		<name>Teriyaki Chicken </name>
+		<price>14.49</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>DR16</code>
+		<name>Large Iced Tea</name>
+		<price>3.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>3</quantity>
+	</items>
+	<items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR10</code>
+		<name>Can Soda</name>
+		<price>1.99</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1723320051" type="payment" user="hungvo" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Waiting" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>BB2</code>
+		<name>Mango Bubble Tea</name>
+		<price>6.25</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>SS3</code>
+		<name>Large Egg Drop</name>
+		<price>5.99</price>
+		<color>#e0d16c</color>
+		<category>other</category>
+		<quantity>7</quantity>
+	</items>
+</order>
+</Orders>

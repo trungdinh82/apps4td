@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  
+<order time="1723032082" type="kitchen" user="testing" table="17" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1"><code>32</code><name>Delivery Fee</name><price>3.00</price><quantity>1</quantity><color>#3ecc37</color><category/></items></order>
+
+<order time="1723032107" type="kitchen" user="testing" table="25" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>p9</code>
+		<name>Pho Shrimp</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1723032126" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1723032082" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>32</code>
+		<name>Delivery Fee</name>
+		<price>3</price>
+		<color>#3ecc37</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

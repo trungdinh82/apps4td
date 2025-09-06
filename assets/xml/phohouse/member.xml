@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+    
+    <member user="cashier" pass="197272" name="Cashier" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="kitchen" pass="197272" name="Cashier" type="kitchen" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    
+    <member user="hungvo" pass="Vo990702" name="Hung Nhat Vo" type="manager" waiter_time="" cashier_time=""/>
+    
+    <member user="quangvo" pass="123456789" name="Quang Vo" type="kitchen" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+    <member user="waiter01" pass="135799" name="waiter01" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+</members>

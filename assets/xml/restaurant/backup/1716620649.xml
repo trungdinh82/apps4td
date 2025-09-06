@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  
+<order time="1716547208" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Testing" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1716552404" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Togo" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1716552415" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Tester" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>
+
+<order time="1599948421" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="GrubHub Steven" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="3" note="(CHICKEN TONKATSU)" addon="0" hold="" cooked="" credit="3">
+		<code>CB4</code>
+		<name>Katsu Creamy Broth</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>3</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A14</code>
+		<name>Braised Chasu Buns</name>
+		<price>3.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599948522" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="Grub Fern" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="Onion,Garlic,Scallions,Egg" addon="0" hold="" cooked="" credit="1">
+		<code>UR3</code>
+		<name>Katsu CK Broth </name>
+		<price>9.99</price>
+		<color>#cc7d37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599950610" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="monica" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Bok Choy ,  Onion " addon="0" hold="" cooked="" credit="1">
+		<code>U13</code>
+		<name>Udon Gyoza SOUP</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599950943" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B11</code>
+		<name>Lychee</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599951113" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B20</code>
+		<name> Avocado</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="Steam" addon="0" hold="" cooked="" credit="1">
+		<code>A7</code>
+		<name>Gyoza Dumpling</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599952134" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="angie" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="spicesside" addon="0" hold="" cooked="" credit="1">
+		<code>GS4</code>
+		<name>Pad Thai Shrimp</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR2</code>
+		<name>Chicken Fried Rice</name>
+		<price>9.99</price>
+		<color>#ffff33</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599952745" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="kiever" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="Add $0.50- pn sauce" addon="0" hold="" cooked="" credit="1">
+		<code>A4</code>
+		<name>Fresh Chicken Summer Roll</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra4169</code>
+		<name>Add pn sauce for(Fresh Chicken Summer Roll)</name>
+		<price>0.5</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>VN Spring Rolls (2)</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="curryside" addon="0" hold="" cooked="" credit="1">
+		<code>RP2</code>
+		<name>Curry Katsu Chicken Plate</name>
+		<price>10.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD1</code>
+		<name>Vermicelli Lemon Chicken w SR</name>
+		<price>9.99</price>
+		<color>#ff99c2</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599954121" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Uber Suzanna" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A20</code>
+		<name>Lumpia (12)</name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Corn ,  Enoki Mush , Add $0.50-Garlic , " addon="0" hold="" cooked="" credit="1">
+		<code>R2</code>
+		<name>Shio Chasu Pork </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Corn ,  Mushroom ,  Add $2.00- noodles" addon="0" hold="" cooked="" credit="1">
+		<code>CB13</code>
+		<name>Chashu Spicy Creamy Broth</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8428</code>
+		<name>Add noodles for(Chashu Spicy Creamy Broth)</name>
+		<price>2</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra10000</code>
+		<name>Add Garlic for(Shio Chasu Pork )</name>
+		<price>0.5</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599954315" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="bertha" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" cash="1">
+		<code>H5</code>
+		<name>Hibachi Shrimp</name>
+		<price>12.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A8</code>
+		<name>Spicy Edamame</name>
+		<price>3.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" cash="1" quantity_paid="1">
+		<code>SE110</code>
+		<name>Ex. Oishi Hot Sauce</name>
+		<price>0.50</price>
+		<quantity>1</quantity>
+		<color>#ff99c2</color>
+		<category>other</category>
+	 </items>
+ </order>
+
+ <order time="1599955730" type="delete" user="tony" table="" alert="" delete_reason="" product="" addon="1599954315" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SE110</code>
+		<name>Ex Oishi Hot Sauce</name>
+		<price>0.5</price>
+		<color>#ff99c2</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599956812" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="kim" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="fr" addon="0" hold="" cooked="" credit="1">
+		<code>RP3</code>
+		<name>Braised Chashu Pork Plate</name>
+		<price>10.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A4.2</code>
+		<name>Fresh Shrimp Summer Roll</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599958613" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="kristen" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="no bell peppers" addon="0" hold="" cooked="" credit="1">
+		<code>P1</code>
+		<name>Pho Veggie</name>
+		<price>8.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>Veggie Spring Rolls (2)</name>
+		<price>2.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599958904" type="payment" user="tony" table="2" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Onion ,  Bok Choy " addon="0" hold="" cooked="" credit="1">
+		<code>U2</code>
+		<name>Udon Chasu Pork SOUP</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>11.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>KK5</code>
+		<name>Kids Ramen</name>
+		<price>6</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SR5</code>
+		<name>Stir- Fry Ramen Chicken</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A20</code>
+		<name>Lumpia (12)</name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A4.2</code>
+		<name>Fresh Shrimp Summer Roll</name>
+		<price>4.29</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<quantity>1</quantity>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>BT25</code>
+		<name>Milk Tea  </name>
+		<price>4.99</price>
+		<quantity>1</quantity>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+	 </items>
+ </order>
+
+ <order time="1599958963" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="Jay GH" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Broccoli ,  Snow Pea ,  Onion " addon="0" hold="" cooked="" credit="1">
+		<code>SC</code>
+		<name>Chicken Spicy Ck Broth</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599960190" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Mushroom ,  Broccoli " addon="0" hold="" cooked="" credit="1">
+		<code>R1</code>
+		<name>Shio Chicken </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD3</code>
+		<name>Vermicelli Lemon Beef w SR</name>
+		<price>10.99</price>
+		<color>#ff99c2</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599960192" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Elsa" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>9.99</price>
+		<color>#cc7d37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Spicy ,  Bok Choy ,  Seaweed " addon="0" hold="" cooked="" credit="1">
+		<code>R1</code>
+		<name>Shio Chicken </name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B4</code>
+		<name>Coconut</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>BT25</code>
+		<name>Milk Tea  </name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599960838" type="payment" user="tony" table="" alert="waiter" delete_reason="" product="Chicken on Stick (4)" addon="0" package="togo" package_info="arron" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>FR3</code>
+		<name>Pork Fried Rice</name>
+		<price>9.99</price>
+		<color>#ffff33</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7</code>
+		<name>Gyoza Dumpling</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chicken on Stick (4)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F9</code>
+		<name>Pineapple Pork Fried Rice</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A24</code>
+		<name>Edamame</name>
+		<price>4.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A9</code>
+		<name>Shrimp Tempura (6)</name>
+		<price>6.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599961621" type="payment" user="tony" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="Add $1.00- meatballs" addon="0" hold="" cooked="" cash="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>Xtra7675</code>
+		<name>Add meatballs for(Pho Steak)</name>
+		<price>1</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1599961942" type="delete" user="tony" table="" alert="" delete_reason="" product="" addon="1599958904" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B3</code>
+		<name>Strawberry</name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BT25</code>
+		<name>Milk Tea  </name>
+		<price>4.99</price>
+		<color>#cc37ae</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+</Orders>

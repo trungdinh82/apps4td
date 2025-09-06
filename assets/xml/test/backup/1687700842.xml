@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  
+<order time="1687626818" type="payment" user="testing" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687626835" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="door_dash" package_info="door 1" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687626851" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="grub_hub" package_info="hub 1" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" quantity_paid="1" credit="1"><code>A18</code><name>Chinese Eggrolls </name><price>3.49</price><quantity>1</quantity><color>#ff99c2</color><category/></items><items note="" addon="1" credit="2" quantity_paid="2"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>2</quantity><color>#ff99c2</color><category/></items><items note="" addon="1" credit="2" quantity_paid="2"><code>A5</code><name>Large VN FRIED ROLLS </name><price>7.99</price><quantity>2</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687626867" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="door_dash" package_info="door 2" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>13.75</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687626879" type="payment" user="testing" table="16" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="" service_charge="18">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" cash="1" quantity_paid="1"><code>A18</code><name>Chinese Eggrolls </name><price>3.49</price><quantity>1</quantity><color>#ff99c2</color><category/></items><items note="" addon="1" cash="1" quantity_paid="1"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687626896" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="uber_eat" package_info="eat 1" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>X10</code>
+		<name>Sesame Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>A18</code><name>Chinese Eggrolls </name><price>3.49</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687626911" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="grub_hub" package_info="hub 2" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687627020" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="door_dash" package_info="door 4" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" credit="1" quantity_paid="1"><code>A6.2</code><name>Chicken Summer Rolls </name><price>5.75</price><quantity>1</quantity><color>#ff99c2</color><category/></items><items note="" addon="1" credit="1" quantity_paid="1"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687627088" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="testing" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687627113" type="payment" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="testing 2" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (NO REFILL)</name>
+		<price>4.5</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" cash="1" quantity_paid="1"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687627134" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="testing" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P11</code>
+		<name>Bun Bo Hue</name>
+		<price>13.75</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1"><code>A6.1</code><name>Shrimp Summers Rolls </name><price>5.75</price><quantity>2</quantity><color>#ff99c2</color><category/></items><items note="" addon="1"><code>A5</code><name>Large VN FRIED ROLLS </name><price>7.99</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order>
+<order time="1687629872" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687627020" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.2</code>
+		<name>Chicken Summer Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687630223" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687626879" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687630645" type="payment" user="testing" table="15" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687630657" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687626879" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687631016" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687626851" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687631036" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687626851" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+</order>
+<order time="1687633596" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1687627134" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687638190" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687627113" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687638204" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687627020" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687638245" type="payment" user="testing" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+<items note="" addon="1" cash="1" quantity_paid="1"><code>X6</code><name>General TSO Chicken</name><price>11.49</price><quantity>1</quantity><color>#b3c6ff</color><category>chinese</category></items></order>
+<order time="1687638254" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687638245" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>11.49</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687638262" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1687627134" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687639036" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1687627134" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.75</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687640938" type="delete" user="testing" table="" alert="" delete_reason="" product="" addon="1687626896" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687640972" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="uber_eat" package_info="okay" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>LM6</code>
+		<name>Combo Lo Mein</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+<order time="1687664122" type="kitchen" user="testing" table="15" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="" service_charge="18">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A18</code>
+		<name>Chinese Eggrolls </name>
+		<price>3.49</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

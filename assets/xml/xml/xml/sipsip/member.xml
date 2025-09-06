@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+	
+    
+    <member user="trungdinh" pass="123888" name="Trung Dinh" type="manager" waiter_time="wai-thu" cashier_time="cash-thu"/>
+    <member user="hai" pass="12345" name="Hai Kitchen" type="kitchen" waiter_time="" cashier_time=""/>
+    
+    <member user="milton" pass="123555" name="Milton" type="manager" waiter_time="" cashier_time=""/>
+    
+    <member user="tony" pass="3758000" name="Tony" type="manager" waiter_time="" cashier_time=""/>
+    <member user="server1" pass="123456987" name="First server" type="waiter" waiter_time="" cashier_time=""/>
+</members>

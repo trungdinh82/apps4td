@@ -1,0 +1,77 @@
+.showhand {
+    cursor: pointer;
+    cursor: hand;
+}
+
+#category {
+    margin-top: 8px;
+}
+
+.buttonColor {
+    color: blue;
+}
+
+.clear {
+    clear: both;
+}
+
+.show_off {
+    display: none;
+}
+
+#search_input {
+    width: 250px;
+    height: 35px;
+    color: #555;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-right: 3px;
+}
+
+.button_submit {
+    font-size: 19px;
+    padding-top: 8px;
+    font-style: italic;
+}
+
+.number_text {
+    color: yellow;
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+    padding: 11px;
+    font-size: 1.5em;
+}
+
+.number_text_bg {
+    background-color: pink;
+
+}
+
+.btn-secondary {
+    background-color: #00b3b2;
+    color: white;
+}
+
+.btn-third {
+    background-color: #bfdfff;
+    color: white;
+}
+
+.btn-third :hover {
+    color: #000000;
+    background-color: #73b9ff;
+}
+
+.categories_button {
+    font-size: 1.2em;
+    font-weight: bold;
+    height: 45px;
+    width: 48%;
+    margin: 2px;
+    padding-top: 5px;
+}
+
+#cartID {
+    background-color: #eee;
+    overflow: auto;
+}

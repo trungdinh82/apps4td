@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  <order time="1728693317" type="kitchen" user="testing" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V2</code>
+		<name>Chicken VN Crispy Noodle</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P1</code>
+		<name>Pho Vegetable</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P2</code>
+		<name>Pho Tofu</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>4</quantity>
+	 </items>
+ <items note="" addon="1">
+		<code>P7</code>
+		<name>Pho Tendon</name>
+		<price>10.99</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color>
+		<category>appetize</category>
+	 </items>
+	 <items note="" addon="1">
+		<code>p9</code>
+		<name>Pho Shrimp</name>
+		<price>11.99</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color>
+		<category>appetize</category>
+	 </items>
+ </order>
+<order time="1728693341" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1728693317" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P7</code>
+		<name>Pho Tendon</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>p9</code>
+		<name>Pho Shrimp</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1728698302" type="kitchen" user="testing" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VF7</code>
+		<name>Shrimp  Squid VN Stir Fry</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	 </items>
+ <items note="" addon="1">
+		<code>HC6</code>
+		<name>Tofu  Vegetable</name>
+		<price>10.99</price>
+		<quantity>1</quantity>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+	 </items>
+ <items note="" addon="1">
+		<code>BB9</code>
+		<name>Honey Dew Bubble Tea</name>
+		<price>4.89</price>
+		<quantity>1</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+<order time="1728698313" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1728698302" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>HC6</code>
+		<name>Tofu  Vegetable</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1728698323" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1728698302" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VF7</code>
+		<name>Shrimp  Squid VN Stir Fry</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB9</code>
+		<name>Honey Dew Bubble Tea</name>
+		<price>4.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1728698413" type="kitchen" user="testing" table="12" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>HC5</code>
+		<name>Lemon Grass Tofu</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1728698449" type="kitchen" user="testing" table="8" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR9</code>
+		<name>Hot Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR1</code>
+		<name>Milk</name>
+		<price>1.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+</Orders>

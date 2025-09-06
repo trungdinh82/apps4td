@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+    
+    <member user="trungdinh" pass="123888" name="Trung Dinh" type="manager" waiter_time="wai-thu" cashier_time="cash-thu"/>
+    <member user="admin" pass="123555" name="Admin" type="manager" waiter_time="" cashier_time=""/>
+    <member user="tony" pass="3758000" name="Tony" type="manager" waiter_time="" cashier_time=""/>
+    <member user="tue" pass="123123" name="tue tue" type="waiter" waiter_time="wai-wed" cashier_time=""/>
+</members>

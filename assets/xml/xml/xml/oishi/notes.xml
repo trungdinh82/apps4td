@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notes> 
+	<note>
+		<order>1</order>
+		<title>Veggie Choices</title>
+		<code>veggie_choices</code>
+		<stuff>Snow Pea
+Carrot
+Baboo Shoot
+Enoki Mushroom
+Baby Corn
+Zucchini
+Kabocha Squash
+Baby Bok Choy
+Bean Sprout
+Seaweed Mushrrom Broccoli
+Corn
+Onion</stuff>
+	</note>
+
+	<note>
+		<order>2</order>
+		<title>Pho Extra</title>
+		<code>pho_extra</code>
+		<stuff>Extra Veggie: $2.00
+Extra Chicken: $2.00
+Extra Steak: $2.00
+Extra Shrimp: $3.00
+Extra Pho Noodle: $2.00
+Extra Small Pho broth: $2.00
+Extra Large Pho Broth: $3.99 </stuff>
+	</note>
+
+	<note>
+		<order>3</order>
+		<title>Honey Tea</title>
+		<code>honey_tea</code>
+		<stuff>Honey Black
+Honey Green
+Honey Oolong
+Honey Mil Tea</stuff>
+	</note>
+
+	<note>
+		<order>4</order>
+		<title>Lychee - Lemon Tea</title>		
+		<code>lychee_-_lemon_tea</code>
+		<stuff>Green Tea
+Black Tea</stuff>
+	</note>
+
+
+	<note>
+		<order>5</order>
+		<title>Milk Tea</title>
+		<code>milk_tea</code>
+		<stuff>Herbal Jelly
+Hazelnut
+Oolong 
+Tapioca
+Coconut
+</stuff>
+	</note>
+</notes>

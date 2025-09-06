@@ -1,0 +1,1955 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>
+
+<order time="1598721153" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="kacey" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598721861" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598721826" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598722025" type="delete" user="huytran" table="" alert="waiter" delete_reason="" product="Sweet - Sour Chicken" addon="1598721826" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SC22</code>
+		<name>New Braunfels Roll</name>
+		<price>10.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598722875" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Banh Mi Beef" addon="0" package="door_dash" package_info="dd DOUGLAS" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD1</code>
+		<name>Extra Steam Rice</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A18</code>
+		<name>Banh Mi Beef</name>
+		<price>4.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X3</code>
+		<name>Chicken - Brocoli</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X7</code>
+		<name>General Tso Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A10</code>
+		<name>Chicken on Stick (4)</name>
+		<price>6.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598726955" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="GRUBH7B ROMIE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="Add $3.00- VWGGIE" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra868</code>
+		<name>Add VWGGIE for(Pho Steak)</name>
+		<price>3</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598727470" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="GH GH GH GH CHYNELLE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO4</code>
+		<name>Sashimi Ceviche</name>
+		<price>8.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC16</code>
+		<name>Caterpillar Roll</name>
+		<price>10.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P13</code>
+		<name>Rice Noodle Soup w Pork - Seafood (Hu tieu)</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598727531" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="CALLIN" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P6</code>
+		<name>Pho Brisket</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598727581" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="HERE2" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="NO SAUCE, NO OIL, JUST STEAMED TOFU AND VEGGIES" addon="0" hold="" cooked="" credit="1">
+		<code>C1</code>
+		<name>Com Tofu  Vegetables</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598727919" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="WALKIN" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P10</code>
+		<name>Pho Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598728989" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="MARLA" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598728991" type="payment" user="huytran" table="5" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS2</code>
+		<name>Cherry Blossom Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P1</code>
+		<name>Pho Veggie</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P14</code>
+		<name>Spicy Beef Noodle soup (Bun Bo hue)</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P8</code>
+		<name>Pho Super Bowl</name>
+		<price>13.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="3" quantity_paid="3">
+		<code>BB3</code>
+		<name>Pina Colada Bubble Tea</name>
+		<price>4.69</price>
+		<quantity>3</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598729685" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598728991" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB3</code>
+		<name>Pina Colada Bubble Tea</name>
+		<price>4.69</price>
+		<color>#e0d16c</color><category/>
+		<quantity>3</quantity>
+	 </items>
+ </order>
+
+ <order time="1598730410" type="payment" user="huytran" table="39" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC1</code>
+		<name>California Roll</name>
+		<price>4.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS21</code>
+		<name>Spicy Tuna Hand Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598730443" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="GH ANGEL V" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO14</code>
+		<name>Egg Drop Soup Small</name>
+		<price>2.29</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C20</code>
+		<name>Com Teriyaki Chicken</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598731553" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="mary" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X19</code>
+		<name>Pepper Steak</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598733627" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="door_dash" package_info="DD SCOTT DANIEL L" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>S4</code>
+		<name>Beef Lo Mein</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598734236" type="payment" user="huytran" table="5" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>BR5</code>
+		<name>Shiner Bock</name>
+		<price>4.25</price>
+		<quantity>1</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598734302" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598734236" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BR5</code>
+		<name>Shiner Bock</name>
+		<price>4.25</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598734384" type="payment" user="huytran" table="28" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="no cucumber" addon="0" hold="" cooked="" credit="1">
+		<code>B6</code>
+		<name>Bun Grilled Pork-Spring Rolls</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>BB5</code>
+		<name>Cantaloupe Bubble Tea</name>
+		<price>4.69</price>
+		<quantity>1</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598735936" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="BOB" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="NO NUTS" addon="0" hold="" cooked="" cash="1">
+		<code>B8</code>
+		<name>Bun Grilled Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="NO NUTS" addon="0" hold="" cooked="" cash="1">
+		<code>B7</code>
+		<name>Bun Grilled Pork - Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598736097" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598734384" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB5</code>
+		<name>Cantaloupe Bubble Tea</name>
+		<price>4.69</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598736312" type="payment" user="huytran" table="5" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="NO FISH SAUCE" addon="0" hold="" cooked="" credit="1">
+		<code>A4</code>
+		<name>Large VN Spring Rolls </name>
+		<price>6.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="NO NUTS NO BEANSPROUTS, NO FISH SAUCE" addon="0" hold="" cooked="" credit="1">
+		<code>B5</code>
+		<name>Bun Lemon Grass Chicken-Spring Roll</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="ONLY STEAK" addon="0" hold="" cooked="" credit="1">
+		<code>P8</code>
+		<name>Pho Super Bowl</name>
+		<price>13.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="Add $1.00- MANGO" addon="0" hold="" cooked="" credit="1">
+		<code>DR5</code>
+		<name>Fresh Lemonade (no Refill)</name>
+		<price>2.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra6769</code>
+		<name>Add MANGO for(Fresh Lemonade (no Refill))</name>
+		<price>1</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598736471" type="payment" user="huytran" table="15" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B8</code>
+		<name>Bun Grilled Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B6</code>
+		<name>Bun Grilled Pork-Spring Rolls</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR9</code>
+		<name>Hot Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598737258" type="payment" user="huytran" table="36" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P11</code>
+		<name>Pho Seafood Combo</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>K4</code>
+		<name>Pho Kid chicken</name>
+		<price>6.99</price>
+		<color>#cc7d37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598737515" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Large VN Spring Rolls" addon="0" package="grub_hub" package_info="GRUBHUB DREW" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="Add $6.00- Add $6.00- EXTRA PORK ON BOTH" addon="0" hold="" cooked="" credit="2">
+		<code>B6</code>
+		<name>Bun Grilled Pork-Spring Rolls</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra1145</code>
+		<name>Add Add 600 for(Bun Grilled Pork-Spring Rolls)</name>
+		<price>6</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A4</code>
+		<name>Large VN Spring Rolls </name>
+		<price>6.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598737803" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Extra Small Broth" addon="0" package="togo" package_info="FAVOR HERE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS17</code>
+		<name>Spicy Trio Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD9</code>
+		<name>Extra Small Broth</name>
+		<price>1.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PW2</code>
+		<name>Chicken Pad Wun Sen</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598737895" type="payment" user="huytran" table="39" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C16</code>
+		<name>Com Beef Thai salad</name>
+		<price>12.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>C14</code>
+		<name>Com VN Shaking Beef</name>
+		<price>11.99</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color><category/>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<quantity>1</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598737974" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598737895" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>C14</code>
+		<name>Com VN Shaking Beef</name>
+		<price>11.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598738301" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Stir Fry Noodle Shrimp" addon="0" package="grub_hub" package_info="GH HEATH B" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="DR.PEPPER " addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC6</code>
+		<name>Veggie Paradise Roll</name>
+		<price>4.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>V5.1</code>
+		<name>Stir Fry Noodle Shrimp</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS6</code>
+		<name>Ichiban Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A7</code>
+		<name>Shrimp Tempura (6)</name>
+		<price>6.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC1</code>
+		<name>California Roll</name>
+		<price>4.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598738353" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598738301" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598739377" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="MAGGE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>S1</code>
+		<name>Vegetable Lo Mein</name>
+		<price>8.49</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Steam Rice , Add $3.00- BEEF" addon="0" hold="" cooked="" credit="1">
+		<code>X18</code>
+		<name>Mongolian Beef</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A15</code>
+		<name>Lumpia Roll (12)</name>
+		<price>7.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS2</code>
+		<name>Cherry Blossom Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8359</code>
+		<name>Add BEEF for(Mongolian Beef)</name>
+		<price>3</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598739679" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pho Veggie" addon="0" package="togo" package_info="GORBON" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="VEGETABLE BROTH" addon="0" hold="" cooked="" credit="2">
+		<code>P1</code>
+		<name>Pho Veggie</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5.3</code>
+		<name>Tofu Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598739708" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="grubhub rosellle" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS24</code>
+		<name>Sushi  Sashimi Plater</name>
+		<price>54.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS2</code>
+		<name>Cherry Blossom Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>Cream Cheese Puffs</name>
+		<price>5.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598739875" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pho Chicken" addon="0" package="grub_hub" package_info="GH ELAINE G" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="NO PEANUT" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC4</code>
+		<name>Crunchy Shrimp Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC9</code>
+		<name>The 4 Star Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598739982" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="WALKIN" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="NO BEEF" addon="0" hold="" cooked="" credit="1">
+		<code>D6</code>
+		<name>Combo Drunken Noodle (Shrimp Beef Chicken)</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>BB1</code>
+		<name>Strawberry Bubble Tea</name>
+		<price>4.69</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598740781" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="FAVOR SHORTY" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>V4</code>
+		<name>Beef Crispy Noodle</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>V5</code>
+		<name>Shrimp Crispy Noodle</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598741072" type="payment" user="huytran" table="15" alert="waiter" delete_reason="" product="Shrimp Summer Rolls" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="" service_charge="18">
+	 <items quantity_paid="3" note="" addon="0" hold="" cooked="" credit="3">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>3</quantity>
+	 </items>
+	 <items quantity_paid="4" note="Add $4.00- MANGO" addon="0" hold="" cooked="" credit="4">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>4</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8871</code>
+		<name>Add MANGO for(Iced Tea)</name>
+		<price>4</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>P11</code>
+		<name>Pho Seafood Combo</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>SD5</code>
+		<name>Extra Pork</name>
+		<price>2</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT5</code>
+		<name>Shrimp Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>SS13</code>
+		<name>Pinky Swear Roll</name>
+		<price>11.99</price>
+		<quantity>1</quantity>
+		<color>#3ecc37</color><category/>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>SC1</code>
+		<name>California Roll</name>
+		<price>4.99</price>
+		<quantity>1</quantity>
+		<color>#3ecc37</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598741604" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598741072" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SS13</code>
+		<name>Pinky Swear Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SC1</code>
+		<name>California Roll</name>
+		<price>4.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598741857" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="WALKINNN" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC22</code>
+		<name>New Braunfels Roll</name>
+		<price>10.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC1</code>
+		<name>California Roll</name>
+		<price>4.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SC4</code>
+		<name>Crunchy Shrimp Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>S2</code>
+		<name>Chicken Lo Mein</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P4</code>
+		<name>Pho Steak</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598742526" type="payment" user="huytran" table="5" alert="waiter" delete_reason="" product="Sweet - Sour Chicken" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" VEGETABLE BROTH, Add $3.00- TOFU" addon="0" hold="" cooked="" credit="1">
+		<code>P1</code>
+		<name>Pho Veggie</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Steam Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO14</code>
+		<name>Egg Drop Soup Small</name>
+		<price>2.29</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra8926</code>
+		<name>Add TOFU for(Pho Veggie)</name>
+		<price>3</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598742901" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="FAVO4" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F2</code>
+		<name>Chicken Fried Rice</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>Cream Cheese Puffs</name>
+		<price>5.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743022" type="payment" user="huytran" table="39" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>Cream Cheese Puffs</name>
+		<price>5.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT3</code>
+		<name>Pork Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743178" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Chinese Egg Roll (2)" addon="0" package="grub_hub" package_info="GRUBHUB STAXY" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A1</code>
+		<name>Cream Cheese Puffs</name>
+		<price>5.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="Add $3.00- VEGGIES" addon="0" hold="" cooked="" credit="1">
+		<code>P10</code>
+		<name>Pho Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>Xtra977</code>
+		<name>Add VEGGIES for(Pho Shrimp)</name>
+		<price>3</price>
+		<color>#42f4f1</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD9</code>
+		<name>Extra Small Broth</name>
+		<price>1.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X12</code>
+		<name>Sesame Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743539" type="payment" user="huytran" table="8" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="chicken only" addon="0" hold="" cooked="" credit="1">
+		<code>P13</code>
+		<name>Rice Noodle Soup w Pork - Seafood (Hu tieu)</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X7</code>
+		<name>General Tso Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743599" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Hannah" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B4</code>
+		<name>Bun Lemon Grass Chicken</name>
+		<price>7.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743664" type="payment" user="huytran" table="36" alert="waiter" delete_reason="" product="General Tso Chicken" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X7</code>
+		<name>General Tso Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>C18</code>
+		<name>Com Curry Chicken</name>
+		<price>9.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items note="Togo" hold="" addon="1" credit="1" quantity_paid="1">
+		<code>SC19</code>
+		<name>Hot Night Roll</name>
+		<price>9.99</price>
+		<quantity>1</quantity>
+		<color>#3ecc37</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598743702" type="payment" user="huytran" table="23" alert="" delete_reason="Delete - 1 Fried Calamari&lt;br&gt;Reason: out of order" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A13</code>
+		<name>Fried Calamari</name>
+		<price>7.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>0</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>A7</code>
+		<name>Shrimp Tempura (6)</name>
+		<price>6.99</price>
+		<quantity>1</quantity>
+		<color>#ff99c2</color><category/>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>PT3</code>
+		<name>Pork Pad Thai</name>
+		<price>9.99</price>
+		<quantity>1</quantity>
+		<color>#b3c6ff</color><category/>
+	 </items>
+	 <items note="beef and eggroo.no cucuber" hold="" addon="1" quantity_paid="1" cash="1">
+		<code>B11</code>
+		<name>Bun Grilled Beef - Shrimp</name>
+		<price>9.49</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color><category/>
+	 </items>
+	 <items note="no pork...no carorot..no nuts" hold="" addon="1" credit="1" quantity_paid="1">
+		<code>B9</code>
+		<name>Bun Grilled Pork Shrimp - VN Spring Roll</name>
+		<price>9.49</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color><category/>
+	 </items>
+	 <items hold="" addon="1" quantity_paid="1" cash="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<quantity>1</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598743842" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598743702" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A7</code>
+		<name>Shrimp Tempura (6)</name>
+		<price>6.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598743965" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Bun Grilled Pork-Spring Rolls" addon="0" package="door_dash" package_info="DDDDD MISHELLL" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>B6</code>
+		<name>Bun Grilled Pork-Spring Rolls</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744158" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598743702" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>PT3</code>
+		<name>Pork Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="beef and eggroo.no cucuber" addon="0" hold="" cooked="">
+		<code>B11</code>
+		<name>Bun Grilled Beef - Shrimp</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="no pork...no carorot..no nuts" addon="0" hold="" cooked="">
+		<code>B9</code>
+		<name>Bun Grilled Pork Shrimp - VN Spring Roll</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744250" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pork Pad Wun Sen" addon="0" package="togo" package_info="FAVOR" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PW3</code>
+		<name>Pork Pad Wun Sen</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO14</code>
+		<name>Egg Drop Soup Small</name>
+		<price>2.29</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS12</code>
+		<name>Red Spider Roll</name>
+		<price>10.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SS7</code>
+		<name>Firecracker Roll</name>
+		<price>12.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>C10</code>
+		<name>Com Grilled Shrimp</name>
+		<price>8.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744326" type="payment" user="huytran" table="11" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P8</code>
+		<name>Pho Super Bowl</name>
+		<price>13.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="no alapino.ertra galir" addon="0" hold="" cooked="" credit="1">
+		<code>X5</code>
+		<name>Chicken Garlic Sauce</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744332" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="FAVOR JOSE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>F3</code>
+		<name>Pork Fried Rice</name>
+		<price>8.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO18</code>
+		<name>Egg Drop Soup Large</name>
+		<price>3.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744819" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Shrimp Drunken Noodle" addon="0" package="togo" package_info="ANTHONY" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>D5</code>
+		<name>Shrimp Drunken Noodle</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>D6</code>
+		<name>Combo Drunken Noodle (Shrimp Beef Chicken)</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>D4</code>
+		<name>Beef Drunken Noodle</name>
+		<price>10.49</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598744843" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pho Chicken" addon="0" package="togo" package_info="BEVERLY" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" cash="2" quantity_paid="2">
+		<code>BB1</code>
+		<name>Strawberry Bubble Tea</name>
+		<price>4.69</price>
+		<quantity>2</quantity>
+		<color>#e0d16c</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598745144" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="Lucas" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X14</code>
+		<name>Beef - Broccoli</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X7</code>
+		<name>General Tso Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598745379" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598743664" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="Togo" addon="0" hold="" cooked="">
+		<code>SC19</code>
+		<name>Hot Night Roll</name>
+		<price>9.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598745558" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="grub_hub" package_info="GH KAITLIN M" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598745787" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Chicken Pad Wun Sen" addon="0" package="door_dash" package_info="DD MIKKI S" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A1</code>
+		<name>Cream Cheese Puffs</name>
+		<price>5.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>D2</code>
+		<name>Chicken Drunken Noodle</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X7</code>
+		<name>General Tso Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SO18</code>
+		<name>Egg Drop Soup Large</name>
+		<price>3.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="6" note="" addon="0" hold="" cooked="" credit="6">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>6</quantity>
+	 </items>
+	 <items quantity_paid="2" note=" Fried Rice " addon="0" hold="" cooked="" credit="2">
+		<code>X13</code>
+		<name>Sweet - Sour Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>PW2</code>
+		<name>Chicken Pad Wun Sen</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598745867" type="payment" user="huytran" table="5" alert="waiter" delete_reason="" product="Chinese Egg Roll (2)" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice . spicy" addon="0" hold="" cooked="" credit="1">
+		<code>X25</code>
+		<name>Shrimp and Vegetables</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note=" Fried Rice " addon="0" hold="" cooked="" credit="1">
+		<code>X15</code>
+		<name>Beef - Vegetables</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598745916" type="payment" user="huytran" table="39" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>SD1</code>
+		<name>Extra Steam Rice</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598746017" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598744843" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB1</code>
+		<name>Strawberry Bubble Tea</name>
+		<price>4.69</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598746021" type="payment" user="huytran" table="28" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="no peanut" addon="0" hold="" cooked="" credit="1">
+		<code>B4</code>
+		<name>Bun Lemon Grass Chicken</name>
+		<price>7.99</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="no vegetable no peanut" addon="0" hold="" cooked="" credit="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" credit="2">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598746499" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598743702" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598746672" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="BRETT" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR6</code>
+		<name>VN Coffee</name>
+		<price>3.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598747813" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pho Veggie" addon="0" package="togo" package_info="JADE" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P2</code>
+		<name>Pho Tofu</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>P1</code>
+		<name>Pho Veggie</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A5.2</code>
+		<name>Chicken Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598748619" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Chicken Pad Thai" addon="0" package="togo" package_info="HERE2" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note=" Spicy " addon="0" hold="" cooked="" cash="1">
+		<code>PT2</code>
+		<name>Chicken Pad Thai</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>B9</code>
+		<name>Bun Grilled Pork Shrimp - VN Spring Roll</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR8</code>
+		<name>Iced Tea</name>
+		<price>1.89</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>DR10</code>
+		<name>Soda</name>
+		<price>1.49</price>
+		<color>#e0d16c</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598748751" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Pho Chicken" addon="0" package="togo" package_info="ANDREA" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598749030" type="payment" user="huytran" table="" alert="waiter" delete_reason="" product="Shrimp Pad Thai" addon="0" package="togo" package_info="GARCIA" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>PT5</code>
+		<name>Shrimp Pad Thai</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="2" note="" addon="0" hold="" cooked="" cash="2">
+		<code>F5</code>
+		<name>Shrimp Fried Rice</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598749162" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="STEVEN" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>A15</code>
+		<name>Lumpia Roll (12)</name>
+		<price>7.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>SS6</code>
+		<name>Ichiban Roll</name>
+		<price>11.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" cash="1">
+		<code>SC3</code>
+		<name>Phillys Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598750669" type="payment" user="huytran" table="15" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="" service_charge="18">
+	 <items quantity_paid="4" note="" addon="0" hold="" cooked="" cash="4">
+		<code>A3</code>
+		<name>VN Spring Rolls</name>
+		<price>3.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>4</quantity>
+	 </items>
+	 <items hold="" addon="1" cash="4" quantity_paid="4">
+		<code>S6</code>
+		<name>Combo Lo Mein (Shrimp, Beef, Chicken)</name>
+		<price>12.99</price>
+		<quantity>4</quantity>
+		<color>#b3c6ff</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598750747" type="delete" user="huytran" table="" alert="" delete_reason="Delete - 1 Beef - Vegetables - 1 Pork Dumpling(8) - 2 Egg Drop Soup Large&lt;br&gt;Reason: NEVER PICKED UP" product="" addon="0" package="togo" package_info="CALLIN JOHNNY" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X15</code>
+		<name>Beef - Vegetables</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SO18</code>
+		<name>Egg Drop Soup Large</name>
+		<price>3.99</price>
+		<color>#e0d16c</color><category/>
+		<quantity>2</quantity>
+	 </items>
+ </order>
+
+ <order time="1598750778" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="door_dash" package_info="DOORDASH  CORAL" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>8.29</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598750863" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598750669" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S6</code>
+		<name>Combo Lo Mein (Shrimp Beef Chicken)</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>4</quantity>
+	 </items>
+ </order>
+
+ <order time="1598751224" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="door_dash" package_info="DD CORAL D" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5.3</code>
+		<name>Tofu Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="EXTRA PEANUT SAUCE" addon="0" hold="" cooked="" credit="1">
+		<code>A5.2</code>
+		<name>Chicken Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A14</code>
+		<name>Fried Tofu (10)</name>
+		<price>4.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598752639" type="payment" user="huytran" table="" alert="" delete_reason="" product="" addon="0" package="togo" package_info="shay" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="no mushroom" addon="0" hold="" cooked="" credit="1">
+		<code>X1</code>
+		<name>Veggie deluxe</name>
+		<price>9.49</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A11</code>
+		<name>Chinese Egg Roll (2)</name>
+		<price>2.79</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598752744" type="payment" user="huytran" table="39" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A8</code>
+		<name>Pork Dumpling(8)</name>
+		<price>5.99</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>A5.1</code>
+		<name>Shrimp Summer Rolls</name>
+		<price>4.49</price>
+		<color>#ff99c2</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>SC3</code>
+		<name>Phillyâ€™s Roll</name>
+		<price>5.99</price>
+		<quantity>1</quantity>
+		<color>#3ecc37</color><category/>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>SS5</code>
+		<name>Red Dragon Roll</name>
+		<price>10.99</price>
+		<quantity>1</quantity>
+		<color>#3ecc37</color><category/>
+	 </items>
+	 <items hold="" addon="1" credit="1" quantity_paid="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<quantity>1</quantity>
+		<color>#ffff33</color><category/>
+	 </items>
+	 <items note=" Fried Rice " hold="" addon="1" credit="1" quantity_paid="1">
+		<code>X12</code>
+		<name>Sesame Chicken</name>
+		<price>9.99</price>
+		<quantity>1</quantity>
+		<color>#b3c6ff</color><category/>
+	 </items>
+ </order>
+
+ <order time="1598752953" type="delete" user="huytran" table="" alert="" delete_reason="" product="" addon="1598752744" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SC3</code>
+		<name>Phillys Roll</name>
+		<price>5.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>SS5</code>
+		<name>Red Dragon Roll</name>
+		<price>10.99</price>
+		<color>#3ecc37</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note=" Fried Rice " addon="0" hold="" cooked="">
+		<code>X12</code>
+		<name>Sesame Chicken</name>
+		<price>9.99</price>
+		<color>#b3c6ff</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+
+ <order time="1598753045" type="payment" user="huytran" table="5" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="1" note="" addon="0" hold="" cooked="" credit="1">
+		<code>P9</code>
+		<name>Pho Combo</name>
+		<price>9.49</price>
+		<color>#ffff33</color><category/>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+</Orders>

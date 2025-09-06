@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Infos> 
+	<info>
+		<closing_file>0</closing_file>
+		<duplicate>0</duplicate>
+		<restart_duplicate_time>0</restart_duplicate_time>
+		<delete_id_list>kitchen:::1532805534---kitchen:::1533409293---kitchen:::1533410690---kitchen:::1533411478---kitchen:::1534609330---</delete_id_list>
+		<add_on>1544792258---1544792334---1544792499---1544792566---1544794482---1547306410---1548825036---1548825070---</add_on>
+		<minus_item_from_manager/>
+		<kitchen_alert>0</kitchen_alert>
+		<togo_name_list>trung456,test,tres,khoe,okay,oioi,testing,trung456u,chao cac,df gdsfgd fg,Trung Dinh,trung quoc dinh,khoe okay,tester</togo_name_list>
+	</info>
+	<config>
+		<item name="retaurant_name" type="textarea">
+			<title>Restaurant Name</title>
+			<value>localhost</value>
+		</item>
+		<item name="item_table" type="textarea">
+			<title>Item table</title>
+			<value>items</value>
+		</item>
+		<item name="order_table" type="textarea">
+			<title>Order table</title>
+			<value>orders</value>
+		</item>
+		<item name="printer_name" type="textarea">
+			<title>Printer Name</title>
+			<value>multi_kitchen:  EPSON TM-T20II - Network cable,vietnamese:EPSON TM-T20II - Network cable,chinese:EPSON TM-T20II - Network cable</value>
+		</item>
+		<item name="pw" type="textarea">
+			<title>PW</title>
+			<value>c8dd5f350d876101341e7e3395904371e97569ff7899f172b1638644e02f2d4727b539b3c444c061facc5cf690d791e3068873fe9226f019840be7d292cc7506JMNqcWhV07E1gHwlozdxyIXx6MoqnImJnl+9AZTL0cM=</value>
+		</item>
+		<item name="secure_code" type="textarea">
+			<title>Secure Code</title>
+			<value>9</value>
+		</item>
+        <item name="tax" type="textarea">
+			<title>Tax</title>
+			<value>0.0825</value>
+		</item>
+		
+		<item name="food_note" type="textarea">
+			<title>Food note for waiter</title>
+			<value> --Popullar, Steam Rice, Fried Rice, Egg Drop Soup, Hot Sour Soup, --Extra, Shrimp, Chicken, Beef, Pork, Tofu, Veggie, --Veggie, Mushroom, Broccoli, Carrot, Onion, --Spicy, Mild spicy, Spicy, Very Spicy, --Drink, Sweet tea, Unsweet tea, Sprite, Coke, Diet Coke, Doctor Pepper, Diet Doctor Pepper--Other,Peanut, Oil, --Type, American, Vietnamese, Same time with meal</value>
+		</item>
+		
+		<item name="table_list" type="textarea">
+			<title>Table List</title>
+			<value>1,2,5,6,8,9,11,12,15,16,17,18,19,21,23,25,26,28,33,58,68,c1,d4,50,h5,g7,55</value>
+		</item>
+		<item name="table_plan" type="textarea">
+			<title>Table List Plan</title>
+			<value>[{"table_name":5,"chair_number":2,"table_style":"1","left":238,"top":158},{"table_name":33,"chair_number":2,"table_style":"1","left":20,"top":347},{"table_name":6,"chair_number":2,"table_style":"1","left":239,"top":273},{"table_name":18,"chair_number":4,"table_style":"3","left":206,"top":395},{"table_name":2,"chair_number":6,"table_style":"4","left":20,"top":180},{"table_name":19,"chair_number":4,"table_style":"4","left":234,"top":5},{"table_name":12,"chair_number":4,"table_style":"4","left":402,"top":5},{"table_name":21,"chair_number":4,"table_style":"4","left":615,"top":5},{"table_name":15,"chair_number":4,"table_style":"3","left":402,"top":160},{"table_name":16,"chair_number":4,"table_style":"3","left":406,"top":278},{"table_name":17,"chair_number":4,"table_style":"3","left":407,"top":397},{"table_name":23,"chair_number":4,"table_style":"4","left":622,"top":170},{"table_name":25,"chair_number":4,"table_style":"4","left":623,"top":325},{"table_name":28,"chair_number":4,"table_style":"4","left":623,"top":481},{"table_name":9,"chair_number":4,"table_style":"4","left":312,"top":612},{"table_name":8,"chair_number":6,"table_style":"4","left":136,"top":615},{"table_name":58,"chair_number":2,"table_style":"1","left":19,"top":508},{"table_name":68,"chair_number":6,"table_style":"4","left":18,"top":615}]</value>
+		</item>
+		<item name="printer_message" type="textarea">
+			<title>Printer Message</title>
+			<value>&lt;b&gt;PHO 4 STAR NOODLE&lt;/b&gt;&lt;br&gt;
+830 NW Loop 410 #101 &lt;br&gt;
+SAN ANTONIO, TX 78216&lt;br&gt;
+Tel: (210) 598-9983</value>
+		</item>
+		<item name="ipad_menu_dropdown" type="checkbox">
+			<title>Ipad Menu Dropdown</title>
+			<value>false</value>
+		</item>
+		<item name="kitchen_pos" type="checkbox">
+			<title>Kitchen POS ***</title>
+			<value>false</value>
+		</item>
+		<item name="percent_tip_to_print" type="checkbox">
+			<title>Percent Tip for printing</title>
+			<value>false</value>
+		</item>
+		<item name="barcode" type="checkbox">
+			<title>Barcode</title>
+			<value>false</value>
+		</item>
+		<item name="delivery" type="checkbox">
+			<title>Delivery (for waiter page)</title>
+			<value>false</value>
+		</item>
+		<item name="waiter_alert" type="checkbox">
+			<title>Waiter alert</title>
+			<value>false</value>
+		</item>
+		<item name="sharing_table" type="checkbox">
+			<title>Sharing table</title>
+			<value>true</value>
+		</item>	
+		<item name="counting_turn" type="checkbox">
+			<title>Counting Turn</title>
+			<value>false</value>
+		</item>
+		<item name="kitchen_print" type="checkbox">
+			<title>Kitchen Print</title>
+			<value>false</value>
+		</item>
+		<item name="fb_box" type="checkbox">
+			<title>FaceBook box</title>
+			<value>false</value>
+		</item>
+	</config>
+</Infos>

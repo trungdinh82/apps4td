@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<priceList>
+
+<item number="1" category="coffee" name="Latte" code="C1" price="" color="#ff99c2" submenu="true" regular="3.59" large="4.29"/>
+<item number="2" category="coffee" name="Americano" code="C2" price="" color="#ff99c2" submenu="true" regular="3.19" large="3.59"/>
+<item number="3" category="coffee" name="Cappuccino" code="C3" price="" color="#ff99c2" submenu="true" regular="3.59" large="4.19"/>
+<item number="4" category="coffee" name="Mocha" code="C4" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="5" category="coffee" name="White Mocha" code="C5" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="6" category="coffee" name="Caramel Machiato" code="C6" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="7" category="coffee" name="Latte machiato" code="C7" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="8" category="coffee" name="Vanilla Latte | Skinny Vanilla" code="C8" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="9" category="coffee" name="Caramel Latte" code="C9" price="" color="#ff99c2" submenu="true" regular="4.19" large="4.59"/>
+<item number="10" category="coffee" name="Hot Chocolate" code="C10" price="" color="#ff99c2" submenu="true" regular="3.65" large="4.59"/>
+<item number="11" category="coffee" name="White Hot Chocolate" code="C11" price="" color="#ff99c2" submenu="true" regular="3.59" large="4.19"/>
+<item number="12" category="coffee" name="Kids Hot Cocoa (White or Ref Chocolate)" code="C12" price="" color="#ff99c2" submenu="true" regular="3" large=""/>
+
+<item number="1" category="milk_tea_-_ice_tea" name="Tabioca Milk Tea" code="M1" price="3.75" color="#ffff33" submenu="false"/>
+<item number="2" category="milk_tea_-_ice_tea" name="Herbal Jelly Milk Tea" code="M1" price="3.75" color="#ffff33" submenu="false"/>
+<item number="3" category="milk_tea_-_ice_tea" name="Almond Milk Tea" code="M3" price="4" color="#ffff33" submenu="false"/>
+<item number="4" category="milk_tea_-_ice_tea" name="Hazlenut Milk Tea" code="M4" price="3.75" color="#ffff33" submenu="false"/>
+<item number="5" category="milk_tea_-_ice_tea" name="Oolong Milk Tea " code="M5" price="3.75" color="#ffff33" submenu="false"/>
+<item number="6" category="milk_tea_-_ice_tea" name="Taro Milk Tea" code="M6" price="4" color="#ffff33" submenu="false"/>
+<item number="7" category="milk_tea_-_ice_tea" name="Coconut Milk Tea" code="M7" price="3.75" color="#ffff33" submenu="false"/>
+<item number="8" category="milk_tea_-_ice_tea" name="WinterMelon Green Tea" code="M8" price="3.75" color="#ffff33" submenu="false"/>
+<item number="9" category="milk_tea_-_ice_tea" name="Coffee Milk Tea" code="M9" price="4" color="#ffff33" submenu="false"/>
+<item number="10" category="milk_tea_-_ice_tea" name="SipSip Black Tea" code="M10" price="3" color="#ffff33" submenu="false"/>
+<item number="11" category="milk_tea_-_ice_tea" name="SipSip Green Tea" code="M11" price="3" color="#ffff33" submenu="false"/>
+<item number="12" category="milk_tea_-_ice_tea" name="SipSip OOLong Tea" code="M12" price="3" color="#ffff33" submenu="false"/>
+<item number="13" category="milk_tea_-_ice_tea" name="WinterMelon Tea" code="M13" price="3.5" color="#ffff33" submenu="false"/>
+<item number="14" category="milk_tea_-_ice_tea" name="Honey Black Tea" code="M14" price="3.5" color="#ffff33" submenu="false"/>
+<item number="15" category="milk_tea_-_ice_tea" name="Honey Green Tea" code="M15" price="3.5" color="#ffff33" submenu="false"/>
+<item number="16" category="milk_tea_-_ice_tea" name="Honey OOLong Tea" code="M16" price="3.5" color="#ffff33" submenu="false"/>
+<item number="17" category="milk_tea_-_ice_tea" name="Honey Milk Tea" code="M17" price="3.5" color="#ffff33" submenu="false"/>
+<item number="18" category="milk_tea_-_ice_tea" name="Lychee Green Tea" code="M18" price="3.5" color="#ffff33" submenu="false"/>
+<item number="19" category="milk_tea_-_ice_tea" name="Lychee Black Tea" code="M19" price="3.5" color="#ffff33" submenu="false"/>
+<item number="20" category="milk_tea_-_ice_tea" name="Lemon Green Tea" code="M20" price="3.5" color="#ffff33" submenu="false"/>
+<item number="21" category="milk_tea_-_ice_tea" name="Lemon Black Tea" code="M21" price="3.5" color="#ffff33" submenu="false"/>
+
+
+
+<item number="3" category="bubble_tea" name="Strawberry" code="B3" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="4" category="bubble_tea" name="Coconut" code="B4" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="5" category="bubble_tea" name="Raspberry" code="B5" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="6" category="bubble_tea" name="Banana (fresh)" code="B6" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="7" category="bubble_tea" name="Chocolate" code="B7" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="8" category="bubble_tea" name="Durian (fresh)" code="B8" price="5.50" color="#e0d16c" submenu="false"/>
+<item number="9" category="bubble_tea" name="Thai Tea" code="B9" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="10" category="bubble_tea" name="Pinacolada" code="B10" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="11" category="bubble_tea" name="Lychee" code="B11" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="12" category="bubble_tea" name="Honey Dew" code="B12" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="13" category="bubble_tea" name="Pomegranate" code="B13" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="14" category="bubble_tea" name="Watermelon" code="B14" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="15" category="bubble_tea" name="Blueberry" code="B15" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="16" category="bubble_tea" name="Passion Fruit" code="B16" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="17" category="bubble_tea" name="Kiwi" code="B17" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="18" category="bubble_tea" name="Green Apple" code="B18" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="19" category="bubble_tea" name="Matcha" code="B19" price="4.99" color="#e0d16c" submenu="false"/>
+<item number="20" category="bubble_tea" name="Fresh Avacado" code="B20" price="5.50" color="#e0d16c" submenu="false"/>
+<item number="21" category="bubble_tea" name="Peach" code="B21" price="4.99" color="#e0d16c" submenu="false"/>
+
+
+<item number="1" category="add_stuff" name="Green Apple Jelly" code="ST1" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="2" category="add_stuff" name="Strawberry Jelly" code="ST2" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="3" category="add_stuff" name="Lychee Jelly" code="ST3" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="4" category="add_stuff" name="Mango Jelly" code="ST4" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="5" category="add_stuff" name="Herbal Jelly" code="ST5" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="6" category="add_stuff" name="Basil Seeds Jelly" code="ST6" price="0.5" color="#cc7d37" submenu="false"/>
+<item number="7" category="add_stuff" name="Coffee Jelly" code="ST7" price="0.5" color="#cc7d37" submenu="false"/>
+
+<item number="8" category="add_stuff" name="Mango Strawberry Poppers" code="ST8" price="0.6" color="#cc7d37" submenu="false"/>
+<item number="9" category="add_stuff" name="Yogurt Passion Fruit Poppers" code="ST9" price="0.6" color="#cc7d37" submenu="false"/>
+
+<item number="10" category="add_stuff" name="Almond pudding" code="ST10" price="0.6" color="#cc7d37" submenu="false"/>
+<item number="11" category="add_stuff" name="Egg Pudding" code="ST11" price="0.6" color="#cc7d37" submenu="false"/>
+<item number="12" category="add_stuff" name="Mango Pudding" code="ST12" price="0.6" color="#cc7d37" submenu="false"/>
+<item number="13" category="add_stuff" name="Strawberry Pudding" code="ST13" price="0.6" color="#cc7d37" submenu="false"/>
+
+<item number="1" category="udon_noodle" name="Udon Chicken" code="U1" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="udon_noodle" name="Udon Pork" code="U2" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="udon_noodle" name="Udon Beef" code="U3" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="udon_noodle" name="Udon Shrimp" code="U4" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="udon_noodle" name="Udon Combination" code="U5" price="11.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="ramen_noodle" name="Ramen Chicken" code="R1" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="ramen_noodle" name="Ramen Pork" code="R2" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="ramen_noodle" name="Ramen Beef" code="R3" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="ramen_noodle" name="Ramen Shrimp" code="R4" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="ramen_noodle" name="Ramen Combination" code="R5" price="11.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="yakisoba_noodle" name="Yakisoba Veggie" code="Y1" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="yakisoba_noodle" name="Yakisoba Chicken" code="Y2" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="yakisoba_noodle" name="Yakisoba Pork" code="Y3" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="yakisoba_noodle" name="Yakisoba Beef" code="Y4" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="yakisoba_noodle" name="Yakisoba Shrimp" code="Y5" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="6" category="yakisoba_noodle" name="Yakisoba Combination" code="Y6" price="11.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="hibachi" name="Hibachi Chicken" code="H1" price="10.99" color="#e0d16c" submenu="false"/>
+<item number="2" category="hibachi" name="Hibachi Steak" code="H2" price="10.99" color="#e0d16c" submenu="false"/>
+<item number="3" category="hibachi" name="Hibachi Shrimp" code="H3" price="11.99" color="#e0d16c" submenu="false"/>
+<item number="4" category="hibachi" name="Hibachi Combination" code="H4" price="13.99" color="#e0d16c" submenu="false"/>
+
+<item number="1" category="teriyaki" name="Teriyaki Chicken" code="T1" price="10.99" color="#e0d16c" submenu="false"/>
+<item number="2" category="teriyaki" name="Teriyaki Steak" code="T2" price="10.99" color="#e0d16c" submenu="false"/>
+<item number="3" category="teriyaki" name="Teriyaki Shrimp" code="T3" price="11.99" color="#e0d16c" submenu="false"/>
+<item number="4" category="teriyaki" name="Teriyaki Combination" code="T4" price="13.99" color="#e0d16c" submenu="false"/>
+
+<item number="1" category="cold_green_tea_soba" name="Cold Green Tea Soba Veggie" code="GS1" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="cold_green_tea_soba" name="Cold Green Tea Soba Chicken" code="GS2" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="cold_green_tea_soba" name="Cold Green Tea Soba Beef" code="GS3" price="8.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="cold_green_tea_soba" name="Cold Green Tea Soba Shrimp" code="GS4" price="10.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="soba_noodle" name="Soba Noodle Veggie" code="S1" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="soba_noodle" name="Soba Noodle Chicken" code="S2" price="10.49" color="#b3c6ff" submenu="false"/>
+<item number="3" category="soba_noodle" name="Soba Noodle Beef" code="S3" price="11.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="soba_noodle" name="Soba Noodle Pork" code="S4" price="11.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="soba_noodle" name="Soba Noodle Shrimp" code="S5" price="12.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="green_tea_ramen" name="Green Tea Ramen Veggie" code="GR1" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="green_tea_ramen" name="Green Tea Ramen Chicken" code="GR2" price="10.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="green_tea_ramen" name="Green Tea Ramen Pork" code="GR3" price="10.99" color="#b3c6ff" submenu="false"/>
+<item number="4" category="green_tea_ramen" name="Green Tea Ramen Beef" code="GR4" price="11.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="green_tea_ramen" name="Green Tea Ramen Shrimp" code="GR5" price="12.99" color="#b3c6ff" submenu="false"/>
+
+<item number="1" category="dessert_-_pastry" name="Choc croissant" code="DS1" price="2.29" color="#cc7d37" submenu="false"/>
+<item number="2" category="dessert_-_pastry" name="Butter Croissant" code="DS2" price="2.29" color="#cc7d37" submenu="false"/>
+<item number="3" category="dessert_-_pastry" name="Bagel With Cream Cheese" code="DS3" price="2.49" color="#cc7d37" submenu="false"/><item number="4" category="dessert_-_pastry" name="Blueberry Bagel" code="DS4" price="2.49" color="#cc7d37" submenu="false"/>
+<item number="5" category="dessert_-_pastry" name="Blueberry Scone" code="DS5" price="2.49" color="#cc7d37" submenu="false"/>
+<item number="6" category="dessert_-_pastry" name="Chocolate Chip Cookie (2)" code="DS6" price="1.99" color="#cc7d37" submenu="false"/>
+
+<item number="1" category="finger_food" name="VN Spring Rolls (2)" code="A1" price="4.29" color="#ff99c2" submenu="false"/>
+<item number="2" category="finger_food" name="Egg Rolls (2)" code="A2" price="2.99" color="#ff99c2" submenu="false"/>
+<item number="3" category="finger_food" name="Veggie Spring Rolls (2)" code="A3" price="2.29" color="#ff99c2" submenu="false"/>
+<item number="4.1" category="finger_food" name="Fresh Summer Roll Chicken" code="A4" price="4.29" color="#ff99c2" submenu="false"/>
+<item number="4.2" category="finger_food" name="Fresh Summer Roll Shrimp" code="A4.2" price="4.29" color="#ff99c2" submenu="false"/>
+<item number="5" category="finger_food" name="Grill Pork Summer Rool" code="A5" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="6" category="finger_food" name="Nem Nuong" code="A6" price="7.99" color="#ff99c2" submenu="false"/>
+<item number="7" category="finger_food" name="Gyoza Dumpling" code="A7" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="8" category="finger_food" name="Edamame" code="A8" price="3.99" color="#ff99c2" submenu="false"/>
+<item number="9" category="finger_food" name="Shrimp Tempura (6)" code="A9" price="6.99" color="#ff99c2" submenu="false"/>
+<item number="10" category="finger_food" name="Chicken Wings (6)" code="A10" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="11" category="finger_food" name="Lumpia (12)" code="A11" price="7.99" color="#ff99c2" submenu="false"/>
+<item number="12" category="finger_food" name="Chicken on Stick (4)" code="A12" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="13" category="finger_food" name="Fried Tofu (Crispy)" code="A13" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="14" category="finger_food" name="Fried Calamari" code="A14" price="7.99" color="#ff99c2" submenu="false"/>
+<item number="15" category="finger_food" name="Onion Rings" code="A15" price="3.99" color="#ff99c2" submenu="false"/>
+<item number="16" category="finger_food" name="Frech Frieds" code="A16" price="2.99" color="#ff99c2" submenu="false"/>
+<item number="17" category="finger_food" name="Steam Pork Bun" code="A17" price="5.99" color="#ff99c2" submenu="false"/>
+<item number="18" category="finger_food" name="Popcorn Chicken" code="A18" price="6.99" color="#ff99c2" submenu="false"/>
+<item number="19" category="finger_food" name="Chicken Tender with Frech Fried" code="A19" price="6.99" color="#ff99c2" submenu="false"/>
+<item number="20" category="finger_food" name="Pate So - Breakfast Pastry" code="A20" price="3.99" color="#ff99c2" submenu="false"/>
+
+<item number="1" category="drink" name="Milk" code="DR1" price="1.99" color="#37a7cc" submenu="false"/>
+<item number="2" category="drink" name="Coconut or Orange" code="DR2" price="1.99" color="#37a7cc" submenu="false"/>
+<item number="3" category="drink" name="Fresh Lemonade (No Refill)" code="DR3" price="2.49" color="#37a7cc" submenu="false"/>
+<item number="4" category="drink" name="VN Coffee" code="DR4" price="3.49" color="#37a7cc" submenu="false"/>
+<item number="5" category="drink" name="BB Tea" code="DR5" price="4.99" color="#37a7cc" submenu="false"/>
+<item number="6" category="drink" name="Thai Tea" code="DR6" price="3.49" color="#37a7cc" submenu="false"/>
+<item number="7" category="drink" name="Iced Tea" code="DR7" price="1.99" color="#37a7cc" submenu="false"/>
+<item number="8" category="drink" name="Soda" code="DR8" price="1.49" color="#37a7cc" submenu="false"/>
+
+<item number="1" category="fried_rice" name="Chicken Fried Rice" code="FR1" price="7.99" color="#b3c6ff" submenu="false"/>
+<item number="2" category="fried_rice" name="Pork Fried Rice" code="FR2" price="7.99" color="#b3c6ff" submenu="false"/>
+<item number="3" category="fried_rice" name="Beef Fried Rice" code="FR3" price="8.49" color="#b3c6ff" submenu="false"/>
+<item number="4" category="fried_rice" name="House Fried Rice" code="FR4" price="9.99" color="#b3c6ff" submenu="false"/>
+<item number="5" category="fried_rice" name="Veggie Fried Rice" code="FR5" price="7.99" color="#b3c6ff" submenu="false"/>
+<item number="6" category="fried_rice" name="Pine Apple Fried Rice" code="FR6" price="7.99" color="#b3c6ff" submenu="false"/>
+<item number="7" category="fried_rice" name="Shrimp Fried Rice" code="FR7" price="8.99" color="#b3c6ff" submenu="false"/>
+
+<item number="7" category="dessert_-_pastry" name="3 Macaroons" code="DS7" price="1.99" color="#cc7d37" submenu="false"/><item number="8" category="dessert_-_pastry" name="Muffin" code="DS8" price="2.49" color="#cc7d37" submenu="false"/><item number="9" category="dessert_-_pastry" name="Choc Cake or Cheesecake" code="DS9" price="2.49" color="#cc7d37" submenu="false"/><item number="1" category="bubble_tea" name="Mango" code="B1" price="4.99" color="#e0d16c" submenu="false"/><item number="2" category="bubble_tea" name="Taro" code="B2" price="4.99" color="#e0d16c" submenu="false"/><item number="14" category="add_stuff" name="Tapioca" code="AS14" price="0.50" color="#cc7d37" submenu="false"/></priceList>

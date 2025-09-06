@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<order time="1590415416" type="kitchen" user="trungdinh" table="2" alert="" delete_reason="" product="" addon="0" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B5</code>
+		<name>Raspberry</name>
+		<price>4.89</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B6</code>
+		<name>Banana </name>
+		<price>4.89</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+<items addon="1"><code>H4</code><name>Hibachi Steak</name><price>9.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items><items addon="1"><code>H1</code><name>Hibachi Veggie</name><price>7.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items><items addon="1"><code>H2</code><name>Hibachi Chicken</name><price>8.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items><items addon="1"><code>H3</code><name>Hibachi Pork</name><price>8.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items><items addon="1"><code>H6</code><name>Hibachi Combo</name><price>11.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items><items addon="1"><code>H5</code><name>Hibachi Shrimp</name><price>10.99</price><quantity>1</quantity><color>#e0d16c</color><category>vietnamese</category></items></order>
+
+<order time="1590415428" type="kitchen" user="trungdinh" table="" alert="" delete_reason="" product="" addon="1590415416" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H4</code>
+		<name>Hibachi Steak</name>
+		<price>9.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H1</code>
+		<name>Hibachi Veggie</name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H2</code>
+		<name>Hibachi Chicken</name>
+		<price>8.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H3</code>
+		<name>Hibachi Pork</name>
+		<price>8.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H6</code>
+		<name>Hibachi Combo</name>
+		<price>11.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>H5</code>
+		<name>Hibachi Shrimp</name>
+		<price>10.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time='1590427048' type='kitchen' user='trungdinh' table='11' alert='' delete_reason='' product='' addon='0' package='dine' package_info='' print_to_kitchen='print' discount_type='' discount_price=''>
+	<items quantity_paid='0' note='' addon='0' hold='' cooked=''>
+		<code>B5</code>
+		<name>Raspberry</name>
+		<price>4.89</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid='0' note='' addon='0' hold='' cooked=''>
+		<code>B6</code>
+		<name>Banana </name>
+		<price>4.89</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid='0' note='' addon='0' hold='' cooked=''>
+		<code>B7</code>
+		<name>Chocolate</name>
+		<price>4.89</price>
+		<color>#e0d16c</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

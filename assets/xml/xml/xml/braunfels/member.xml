@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+	
+    
+    <member user="kimdinh" pass="1703548" name="Kim Dinh" type="manager" waiter_time="" cashier_time=""/>
+    
+    <member user="huytran" pass="ouiouiman" name="Huy Tran" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    <member user="trungdinh" pass="123888" name="Trung Dinh" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    
+    <member user="cashier" pass="686868" name="Cashier" type="waiter, cashier, manager" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    
+    
+    
+	
+	<member user="chris" pass="12345" name="Chris" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="justin" pass="12345" name="Justin" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="milton" pass="12345" name="Milton" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	
+	
+	
+    <member user="kitchen" pass="224466" name="kitchen" type="kitchen" waiter_time="" cashier_time=""/>
+    
+    
+    
+    
+    <member user="Kaylee" pass="222222" name="Eeeee" type="waiter" waiter_time="" cashier_time=""/>
+    <member user="audi" pass="333336" name="audi" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="Kimtran" pass="240559" name="Kim Tran" type="manager" waiter_time="" cashier_time=""/>
+    <member user="Derekh" pass="111991" name="DEREK HERNANDEZ" type="manager" waiter_time="" cashier_time=""/>
+</members>

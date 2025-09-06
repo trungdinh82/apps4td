@@ -1,0 +1,275 @@
+Array
+(
+    [0] => Array
+        (
+            [ID] => 17
+            [ORDER_ID] => 9
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => B2
+            [NAME] => Bun VN Spring Rolls
+            [PRICE] => 7.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530386964
+        )
+
+    [1] => Array
+        (
+            [ID] => 16
+            [ORDER_ID] => 9
+            [QUANTITY] => 2
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => S2
+            [NAME] => Chicken Lo Mein
+            [PRICE] => 8.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530386964
+        )
+
+    [2] => Array
+        (
+            [ID] => 15
+            [ORDER_ID] => 8
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 1
+            [CASH] => 
+            [CODE] => F1
+            [NAME] => Vegetable Fried Rice
+            [PRICE] => 8.49
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530386951
+        )
+
+    [3] => Array
+        (
+            [ID] => 14
+            [ORDER_ID] => 8
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 1
+            [CASH] => 
+            [CODE] => A4
+            [NAME] => Large Vn Spring Rolls
+            [PRICE] => 6.49
+            [DISCOUNT_QUANTITY] => 1
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530386951
+        )
+
+    [4] => Array
+        (
+            [ID] => 13
+            [ORDER_ID] => 7
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 
+            [CASH] => 1
+            [CODE] => S2
+            [NAME] => Chicken Lo Mein
+            [PRICE] => 8.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530257153
+        )
+
+    [5] => Array
+        (
+            [ID] => 12
+            [ORDER_ID] => 7
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 1
+            [CASH] => 
+            [CODE] => A1
+            [NAME] => Cream Cheese Puffs
+            [PRICE] => 4.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-30 13:03:04
+            [TIME_NUMBER] => 1530257153
+        )
+
+    [6] => Array
+        (
+            [ID] => 11
+            [ORDER_ID] => 6
+            [QUANTITY] => 3
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => VM5
+            [NAME] => Lemon Grass Tofu
+            [PRICE] => 8.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237263
+        )
+
+    [7] => Array
+        (
+            [ID] => 10
+            [ORDER_ID] => 5
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => B8
+            [NAME] => Bun Grilled Pork Meatballs  Spring Rolls
+            [PRICE] => 8.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237254
+        )
+
+    [8] => Array
+        (
+            [ID] => 9
+            [ORDER_ID] => 5
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => P5
+            [NAME] => Pho Meat Ball
+            [PRICE] => 7.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237254
+        )
+
+    [9] => Array
+        (
+            [ID] => 8
+            [ORDER_ID] => 4
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => S3
+            [NAME] => Pork Lo Mein
+            [PRICE] => 8.99
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237246
+        )
+
+    [10] => Array
+        (
+            [ID] => 7
+            [ORDER_ID] => 4
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => F5
+            [NAME] => Shrimp Fried Rice
+            [PRICE] => 9.49
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237246
+        )
+
+    [11] => Array
+        (
+            [ID] => 6
+            [ORDER_ID] => 4
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 0
+            [CREDIT] => 
+            [CASH] => 
+            [CODE] => A5.1
+            [NAME] => Shrimp Summer Rolls
+            [PRICE] => 4.29
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-28 18:57:11
+            [TIME_NUMBER] => 1530237246
+        )
+
+    [12] => Array
+        (
+            [ID] => 5
+            [ORDER_ID] => 3
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 1
+            [CASH] => 
+            [CODE] => S5
+            [NAME] => Shrimp Lo Mein
+            [PRICE] => 8.49
+            [DISCOUNT_QUANTITY] => 
+            [TIMEDATE] => 2018-06-25 07:26:35
+            [TIME_NUMBER] => 1529934222
+        )
+
+    [13] => Array
+        (
+            [ID] => 4
+            [ORDER_ID] => 2
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 
+            [CASH] => 1
+            [CODE] => S5
+            [NAME] => Shrimp Lo Mein
+            [PRICE] => 8.49
+            [DISCOUNT_QUANTITY] => 1
+            [TIMEDATE] => 2018-06-25 07:26:35
+            [TIME_NUMBER] => 1529933991
+        )
+
+    [14] => Array
+        (
+            [ID] => 3
+            [ORDER_ID] => 2
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 
+            [CASH] => 1
+            [CODE] => B5
+            [NAME] => Bun Grilled Lemon Grass Chicken
+            [PRICE] => 7.99
+            [DISCOUNT_QUANTITY] => 1
+            [TIMEDATE] => 2018-06-25 07:26:35
+            [TIME_NUMBER] => 1529933991
+        )
+
+    [15] => Array
+        (
+            [ID] => 2
+            [ORDER_ID] => 1
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 
+            [CASH] => 1
+            [CODE] => P4
+            [NAME] => Pho Steak
+            [PRICE] => 7.99
+            [DISCOUNT_QUANTITY] => 1
+            [TIMEDATE] => 2018-06-25 07:26:35
+            [TIME_NUMBER] => 1529933982
+        )
+
+    [16] => Array
+        (
+            [ID] => 1
+            [ORDER_ID] => 1
+            [QUANTITY] => 1
+            [QUANTITY_PAID] => 1
+            [CREDIT] => 1
+            [CASH] => 
+            [CODE] => A1
+            [NAME] => Cream Cheese Puffs
+            [PRICE] => 4.99
+            [DISCOUNT_QUANTITY] => 1
+            [TIMEDATE] => 2018-06-25 07:26:35
+            [TIME_NUMBER] => 1529933982
+        )
+
+)

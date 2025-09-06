@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<priceList>
+
+<item number="1" category="appetizer" name="A1. Summer Roll (2 pcs)" code="A1" price="5.95" color="#ff99c2" submenu="false" bestItem="false" speech_text="Gỏi cuốn" speech_lang="vi"/>
+<item number="2" category="appetizer" name="A2. Fried Spring Rolls (3 pcs)" code="A2" price="6.5" color="#ff99c2" submenu="false" bestItem="false" speech_text="Chả giò chiên 3 cái" speech_lang="vi"/>
+<item number="3" category="appetizer" name="A3. Cheese Rangoon (6 pcs)" code="A3" price="5.25" color="#ff99c2" submenu="false" bestItem="false" speech_text="bông 6 cái" speech_lang="vi"/>
+<item number="4" category="appetizer" name="A4. Shrimp tempura (5 pcs)" code="A4" price="6.50" color="#ff99c2" submenu="false" bestItem="false" speech_text="Tôm chiên bột 5 cái" speech_lang="vi"/>
+
+<item number="1" category="phở" name="P1. Pho 1 meat" code="P1" price="11.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Phở 1 lựa chọn" speech_lang="vi"/>
+<item number="2" category="phở" name="P2. Pho 2 meat" code="P2" price="12.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Phở 2 lựa chọn" speech_lang="vi"/>
+<item number="3" category="phở" name="P3. Pho Combination" code="P3" price="13.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Phở đặc biệt" speech_lang="vi"/>
+<item number="4" category="phở" name="P4. Beef Stew" code="P4" price="13.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Bò kho" speech_lang="vi"/>
+<item number="5" category="phở" name="P5. Spicy Noodle Soup" code="P5" price="13.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Bún bò huế" speech_lang="vi"/>
+<item number="6" category="phở" name="P6. Pho Chicken" code="P6" price="11.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Phở gà" speech_lang="vi"/>
+<item number="7" category="phở" name="P1. Pho Veggie and Tofu" code="P7" price="11.50" color="#ffff33" submenu="false" bestItem="false" speech_text="Phở rau và đậu hũ" speech_lang="vi"/>
+
+
+<item number="1" category="vermiceli" name="V1. Grilled Pork &amp; Fried Spring Rolls Vermicelli" code="V1" price="12.95" color="#ffff33" submenu="false" speech_text="Bún thịt heo và chả giò" speech_lang="vi" bestItem="false"/>
+<item number="2" category="vermiceli" name="V2. Grilled Pork Vermicelli" code="V2" price="12.50" color="#ffff33" submenu="false" speech_text="Bún thịt heo" speech_lang="vi" bestItem="false"/>
+<item number="3" category="vermiceli" name="V3. Fried Spring Rolls Vermicelli" code="V3" price="11.50" color="#ffff33" submenu="false" speech_text="Bún chả giò" speech_lang="vi"/>
+
+<item number="1" category="special" name="S1. Rice Plate With Grilled Pork Chop &amp; Egg" code="S1" price="12.50" color="#b3c6ff" submenu="false" speech_text="Cơm sườn nướng và trứng" speech_lang="vi"/>
+<item number="2" category="special" name="S2. Vietnamese Steak Plate Combination" code="S2" price="14.50" color="#b3c6ff" submenu="false" speech_text="Cơm bò né và trứng" speech_lang="vi"/>
+<item number="3" category="special" name="S3. Beef stew banh mi" code="S3" price="13.50" color="#b3c6ff" submenu="false" speech_text="Bánh mì bò kho" speech_lang="vi"/>
+
+<item number="1" category="bánh_mì" name="B1. Combination banh mi" code="B1" price="6.95" color="#b3c6ff" submenu="false" speech_text="Bánh mì đặc biệt" speech_lang="vi"/>
+<item number="2" category="bánh_mì" name="B2. Roasted Pork banh mi" code="B2" price="6.95" color="#b3c6ff" submenu="false" speech_text="Bánh mì heo quay" speech_lang="vi"/>
+<item number="3" category="bánh_mì" name="B3. Shumai banh mi" code="B3" price="6.95" color="#b3c6ff" submenu="false" speech_text="Bánh mì xíu mại" speech_lang="vi"/>
+
+<item number="1" category="kid_meal" name="K1. Pho Beef (Kid)" code="K1" price="8.95" color="#b3c6ff" submenu="false" speech_text="Phỏ tái cho bé" speech_lang="vi"/>
+<item number="2" category="kid_meal" name="K1.1 Pho Brisket (Kid)" code="K1.1" price="8.95" color="#b3c6ff" submenu="false" speech_text="Phở nạm cho bé" speech_lang="vi"/>
+<item number="3" category="kid_meal" name="K2. Pho Chicken (Kid)" code="K2" price="8.95" color="#b3c6ff" submenu="false" speech_text="Phở gà cho bé" speech_lang="vi"/>
+<item number="4" category="kid_meal" name="K3. Chicken nugget &amp; French Fried (Kid)" code="K3" price="8.95" color="#b3c6ff" submenu="false" speech_text="Gà và khoai tây chiên" speech_lang="vi"/>
+
+<item number="1" category="drink" name="C1. Original Cane" code="C1" price="7.50" color="#3ecc37" submenu="false"/>
+<item number="2" category="drink" name="C2. Passion Fruit Cane" code="C2" price="7.50" color="#3ecc37" submenu="false"/>
+<item number="3" category="drink" name="C3. Orange Cane" code="C3" price="7.50" color="#3ecc37" submenu="false"/>
+
+<item number="4" category="drink" name="T1. Peach Orange &amp; Lemon Grass Tea" code="T1" price="6.50" color="#3ecc37" submenu="false"/>
+<item number="5" category="drink" name="T2. Lychee Peach Tea" code="T2" price="6.50" color="#3ecc37" submenu="false"/>
+<item number="6" category="drink" name="T3. Strawberry Peach Tea" code="T3" price="6.50" color="#3ecc37" submenu="false"/>
+<item number="7" category="drink" name="T4. Blueberry Jasmine Tea" code="T4" price="6.50" color="#3ecc37" submenu="false"/>
+<item number="8" category="drink" name="T5. Berries Jasmine Tea" code="T5" price="6.50" color="#3ecc37" submenu="false"/>
+
+<item number="10" category="drink" name="D1. Thai bobatea" code="D1" price="6.50" color="#3ecc37" submenu="false"/>
+<item number="12" category="drink" name="D2. Vietnam Coffee" code="D2" price="5.50" color="#3ecc37" submenu="false"/>
+<item number="12" category="drink" name="D3. Sweet Tea" code="D3" price="2.95" color="#3ecc37" submenu="false"/>
+<item number="13" category="drink" name="D4. UnSweet Tea" code="D4" price="2.95" color="#3ecc37" submenu="false"/>
+<item number="14" category="drink" name="D5. Soda" code="D5" price="2.50" color="#3ecc37" submenu="false"/>
+
+<item number="1" category="extra" name="Extra Shrimp" code="E1" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra Chicken" code="E2" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra Steak" code="E3" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra Brisket" code="E4" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra Tendon" code="E5" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra Meatball" code="E6" price="4.00" color="#37a7cc" submenu="false"/>
+<item number="1" category="extra" name="Extra tripe" code="E7" price="4.00" color="#37a7cc" submenu="false"/>
+
+</priceList>

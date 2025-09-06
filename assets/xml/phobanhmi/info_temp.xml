@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Infos> 
+	<info>
+		<closing_file>0</closing_file>
+		<duplicate>0</duplicate>
+		<delete_id_list/>
+		<add_on>1538789444---</add_on>
+		<minus_item_from_manager/>
+		<kitchen_alert>0</kitchen_alert>
+		<togo_name_list/>
+	<total_order>40</total_order></info>
+	<config>
+		<item name="retaurant_name" type="textarea">
+			<title>Restaurant Name</title>
+			<value>Phở - Bánh Mì</value>
+		</item>
+		<item name="item_table" type="textarea">
+			<title>Item table</title>
+			<value>phobanhmi_items</value>
+		</item>
+		<item name="order_table" type="textarea">
+			<title>Order table</title>
+			<value>phobanhmi_orders</value>
+		</item>
+		<item name="server_page" type="textarea">
+			<title>Server Page</title>
+			<value>waitermain/extend</value>
+		</item>	
+		<item name="submenu" type="textarea">
+			<title>Sub Menu</title>
+			<value/>
+		</item>
+		<item name="note_list" type="textarea">
+			<title>Note List</title> 
+			<value>Shrimp, Chicken, Steak, Beef, Pork, Brisket, Tendon, Tripe, Meatball, Meat
+Broccoli, Mushroom, Carrot, SnowPea, Onion
+No Spicy, Less Spicy, Spicy, Very Spicy
+Veggie, Noodle, Steam Rice, Fried Rice
+Steam, No peanut, Less oil, VietNam, Same time</value>
+		</item>
+		<item name="printer_name" type="textarea">
+			<title>Printer Name</title>
+			<value>multi_kitchen:EPSON TM-T20II Receipt,vietnamese:EPSON TM-T20II Receipt,chinese:EPSON TM-T20II Receipt</value>
+		</item>
+		<item name="pw" type="textarea">
+			<title>PW</title>
+			<value>c8dd5f350d876101341e7e3395904371e97569ff7899f172b1638644e02f2d4727b539b3c444c061facc5cf690d791e3068873fe9226f019840be7d292cc7506JMNqcWhV07E1gHwlozdxyIXx6MoqnImJnl+9AZTL0cM=</value>
+		</item>
+		<item name="secure_code" type="textarea">
+			<title>Secure Code</title>
+			<value>9</value>
+		</item>
+        <item name="tax" type="textarea">
+			<title>Tax</title>
+			<value>0.0825</value>
+		</item>
+		
+		<item name="more_service" type="textarea">
+			<title>More Service</title>
+			<value/>
+		</item>
+		
+		<item name="food_note" type="textarea">
+			<title>Food note for waiter</title>
+			<value> --Popullar, Eyeround Steak, Brisket, Meatball, --Extra, Shrimp, Chicken, Beef, Steak, Brisket, Pork, Tofu, Veggie, Noodle --Veggie, Mushroom, Broccoli, Carrot, Onion, Bean Sprout, --Spicy, Mild spicy, Spicy, Very Spicy, --Drink, Sweet, Unsweet, Sprite, Coke, Diet Coke, Dr Pepper, Diet Dr Pepper, --Other,Peanut, Oil, --Type, American, Vietnamese, Same time with meal</value>
+		</item>
+		
+		<item name="table_list" type="textarea">
+			<title>Table List</title>
+			<value>1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18</value>
+		</item>
+		<item name="table_plan" type="textarea">
+			<title>Table List Plan</title>
+						<value>[{"table_name":1,"chair_number":4,"table_style":"3","left":273,"top":148},{"table_name":2,"chair_number":4,"table_style":"3","left":273,"top":308},{"table_name":3,"chair_number":4,"table_style":"3","left":273,"top":468},{"table_name":4,"chair_number":4,"table_style":"3","left":273,"top":626},{"table_name":5,"chair_number":4,"table_style":"3","left":273,"top":791},{"table_name":6,"chair_number":6,"table_style":"7","left":810,"top":148},{"table_name":7,"chair_number":2,"table_style":"1","left":710,"top":313},{"table_name":8,"chair_number":2,"table_style":"1","left":1017,"top":313},{"table_name":9,"chair_number":4,"table_style":"7","left":660,"top":470},{"table_name":10,"chair_number":2,"table_style":"1","left":1017,"top":470}]</value>
+		</item>
+		<item name="printer_message" type="textarea">
+			<title>Printer Message</title>
+			<value>&lt;b&gt;PHO - BANH MI&lt;/b&gt;&lt;br&gt;
+8815 Potranco Rd #101&lt;br&gt;
+San Antonio, TX 78251&lt;br&gt;
+Tel: (210) 858 3135</value>
+		</item>
+		<item name="printer_extra" type="textarea">
+			<title>Extra Info at bottom Print</title>
+			<value>Please leave us a review on Yelp or Google
+			
+			</value>
+		</item>
+		<item name="tip_percent" type="textarea">
+			<title>Tip Percent List</title>
+			<value>20,25,30
+			
+			</value>
+		</item>
+		<item name="special_day" type="textarea">
+			<title>Dinner Day - EX: Mon, Tue </title>
+			<value/>
+		</item>
+		<item name="homepage" type="checkbox">
+			<title>Home Page</title>
+			<value>true</value>
+		</item>
+		<item name="translate_in_kitchen" type="checkbox">
+			<title>Translate Language in kitchen</title>
+			<value>true</value>
+		</item>
+		<item name="ipad_menu_dropdown" type="checkbox">
+			<title>Ipad Menu Dropdown</title>
+			<value>false</value>
+		</item>
+		<item name="timecheck" type="checkbox">
+			<title>Show Time Check</title>
+			<value>false</value>
+		</item>
+		<item name="delivery_percent_more" type="checkbox">
+			<title>More Percent for Delivery</title>
+			<value>true</value>
+		</item>
+		<item name="chatting_box" type="checkbox">
+			<title>Chatting Box</title>
+			<value>false</value>
+		</item>
+		<item name="percent_tip_to_print" type="checkbox">
+			<title>Percent Tip for printing</title>
+			<value>true</value>
+		</item>
+		<item name="barcode" type="checkbox">
+			<title>Barcode</title>
+			<value>false</value>
+		</item>
+		<item name="waiter_nick_list" type="textarea">
+			<title>Waiter Nick List (for waiter page)</title>
+			<value/>
+		</item>
+		<item name="delivery" type="checkbox">
+			<title>Delivery (for waiter page)</title>
+			<value>true</value>
+		</item>
+		<item name="waiter_alert" type="checkbox">
+			<title>Waiter alert</title>
+			<value>false</value>
+		</item>
+		<item name="sharing_table" type="checkbox">
+			<title>Sharing table</title>
+			<value>true</value>
+		</item>	
+		<item name="counting_turn" type="checkbox">
+			<title>Counting Turn</title>
+			<value>false</value>
+		</item>
+		<item name="kitchen_print" type="checkbox">
+			<title>Kitchen Print</title>
+			<value>true</value>
+		</item>
+		<item name="fb_box" type="checkbox">
+			<title>FaceBook box</title>
+			<value>true</value>
+		</item>
+	</config>
+</Infos>

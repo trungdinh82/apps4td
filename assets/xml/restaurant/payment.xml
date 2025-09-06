@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Payment> <order refNum="1" time="1732934171" amount="1968" tip="562" last4="3805" cardtype="VISA"/>
+	<order refNum="2" time="1732934848" amount="3786" tip="1082" last4="3805" cardtype="VISA"/>
+	<order refNum="3" time="1732935264" amount="4997" tip="833" last4="2323" cardtype="VISA"/>
+	<order refNum="4" time="1732935430" amount="3861" tip="1103" last4="3805" cardtype="VISA"/>
+	<order refNum="5" time="1732935755" amount="3861" tip="1103" last4="2323" cardtype="VISA"/>
+	<order refNum="1" time="1733005432" amount="1477" tip="341" last4="0201" cardtype="MASTERCARD"/>
+	<order refNum="2" time="1733006540" amount="2249" tip="519" last4="2323" cardtype="VISA"/>
+	<order refNum="3" time="1733007410" amount="1590" tip="454" last4="2323" cardtype="VISA"/></Payment>

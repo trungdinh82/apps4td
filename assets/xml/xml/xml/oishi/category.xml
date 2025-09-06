@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+	<submenu>
+		<order>2</order>
+		<title>Bubble Tea</title>
+		<code>bubble_tea</code>
+		<color>#e0d16c</color>
+		<group>appetize</group>
+	</submenu>
+	
+	<submenu>
+		<order>11</order>
+		<title>Udon Noodle</title>
+		<code>udon_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>veggie_choices</stuff_list></submenu>
+	<submenu>
+		<order>12</order>
+		<title>Ramen Noodle</title>
+		<code>ramen_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+		<stuff_list>veggie_choices</stuff_list>
+	</submenu>
+	<submenu>
+		<order>7</order>
+		<title>Yakisoba Noodle</title>
+		<code>yakisoba_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	</submenu>
+	<submenu>
+		<order>8</order>
+		<title>Hibachi</title>
+		<code>hibachi</code>
+		<color>#e0d16c</color>
+		<group>vietnamese</group>
+	</submenu>
+	<submenu>
+		<order>9</order>
+		<title>Teriyaki</title>
+		<code>teriyaki</code>
+		<color>#e0d16c</color>
+		<group>vietnamese</group>
+	</submenu>
+	<submenu>
+		<order>10</order>
+		<title>Cold Green Tea Soba</title>
+		<code>cold_green_tea_soba</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	</submenu>
+	<submenu>
+		<order>6</order>
+		<title>Soba Noodle</title>
+		<code>soba_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	</submenu>
+	<submenu>
+		<order>13</order>
+		<title>Stir Fry Green Tea Ramen</title>
+		<code>stir_fry_green_tea_ramen</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	</submenu>
+
+	<submenu>
+		<order>15</order>
+		<title>Dessert - Pastry</title>
+		<code>dessert_-_pastry</code>
+		<color>#cc7d37</color>
+		<group>other</group>
+	</submenu>
+	<submenu>
+		<order>1</order>
+		<title>Finger Food</title>
+		<code>finger_food</code>
+		<color>#ff99c2</color>
+		<group>appetize</group>
+	</submenu>
+
+	<submenu>
+		<order>3</order>
+		<title>Drink</title>
+		<code>drink</code>
+		<color>#cc7d37</color>
+		<group>drinking</group>
+	<stuff_list>honey_tea,lychee_-_lemon_tea,milk_tea</stuff_list></submenu>
+	<submenu>
+		<order>5</order>
+		<title>Fried Rice</title>
+		<code>fried_rice</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list/></submenu>
+
+	<submenu>
+		<order>11</order>
+		<title>Ramen Noodle</title>
+		<code>ramen_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+		<stuff_list>veggie_choices</stuff_list>
+	</submenu>
+	<submenu>
+		<order>4</order>
+		<title>Pho</title>
+		<code>pho</code>
+		<color>#cc7d37</color>
+		<group>vietnamese</group>
+	<stuff_list>pho_extra</stuff_list></submenu>
+
+	<submenu>
+		<order>14</order>
+		<title>Oishi House special</title>
+		<code>oishi_house_special</code>
+		<color>#b3c6ff</color>
+		<group>other</group>
+	</submenu>
+
+	<submenu>
+		<order>16</order>
+		<title>Specials</title>
+		<code>specials</code>
+		<color>#ff99c2</color>
+		<group>other</group>
+	</submenu>
+	<submenu>
+		<order>17</order>
+		<title>Side Items</title>
+		<code>side_items</code>
+		<color>#ff99c2</color>
+		<group>other</group>
+	</submenu>
+
+	
+
+	<submenu>
+		<order>2</order>
+		<title>Milk Tea</title>
+		<code>milk_tea</code>
+		<color>#ff99c2</color>
+		<group>drinking</group>
+			<stuff_list></stuff_list>
+	</submenu>
+</menu>

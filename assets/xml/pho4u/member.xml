@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+	
+    
+    <member user="kimdinh" pass="1703548" name="Kim Dinh" type="manager" waiter_time="" cashier_time=""/>
+    
+    <member user="huytran" pass="ouiouiman" name="Huy Tran" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    <member user="trungdinh" pass="123987" name="Trung Dinh" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    
+    <member user="cashier" pass="686868" name="Cashier" type="waiter, cashier, manager" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    
+    
+    <member user="Tung" pass="311289" name="Tung" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="Chris" pass="090395" name="Chris" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="Justin" pass="090398" name="Justin" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="Julie" pass="123456" name="Julie" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="Judy" pass="246822" name="Judy" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+	
+	<member user="Nancy" pass="123456" name="Nancy" type="waiter, cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="kitchen" pass="224466" name="kitchen" type="kitchen" waiter_time="" cashier_time=""/>
+</members>

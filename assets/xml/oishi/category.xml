@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+	<submenu>
+		<order>21</order>
+		<title>Bubble Tea</title>
+		<code>bubble_tea</code>
+		<color>#cc37ae</color>
+		<group>appetize</group>
+	<stuff_list>bubble_option</stuff_list></submenu>
+	
+	<submenu>
+		<order>10</order>
+		<title>Udon</title>
+		<code>udon</code>
+		<color>#cc7d37</color>
+		<group>chinese</group>
+		<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+	<submenu>
+		<order>11</order>
+		<title>Shio Ramen </title>
+		<code>shio_ramen_</code>
+		<color>#cc7d37</color>
+		<group>vietnamese</group>
+		<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+	<submenu>
+		<order>3</order>
+		<title>Stir-fry Yakisoba</title>
+		<code>stir-fry_yakisoba</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>spicy</stuff_list></submenu>
+	<submenu>
+		<order>18</order>
+		<title>Hibachi</title>
+		<code>hibachi</code>
+		<color>#e0d16c</color>
+		<group>vietnamese</group>
+	<stuff_list>rice_choice,spicy</stuff_list></submenu>
+	<submenu>
+		<order>19</order>
+		<title>Teriyaki</title>
+		<code>teriyaki</code>
+		<color>#e0d16c</color>
+		<group>vietnamese</group>
+	<stuff_list>rice_choice,spicy</stuff_list></submenu>
+	<submenu>
+		<order>6</order>
+		<title>Stir fry Pad Thai</title>
+		<code>stir_fry_pad_thai</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>spicy</stuff_list></submenu>
+	<submenu>
+		<order>5</order>
+		<title>Stir fry Soba</title>
+		<code>stir_fry_soba</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>spicy</stuff_list></submenu>
+	<submenu>
+		<order>4</order>
+		<title>Stir fry Green Tea</title>
+		<code>stir_fry_green_tea</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>spicy</stuff_list></submenu>
+
+	<submenu>
+		<order>22</order>
+		<title>Dessert </title>
+		<code>dessert_</code>
+		<color>#8acc18</color>
+		<group>other</group>
+	<stuff_list/></submenu>
+	<submenu>
+		<order>1.1</order>
+		<title>Starters</title>
+		<code>starters</code>
+		<color>#ff99c2</color>
+		<group>appetize</group>
+	<stuff_list>dumpling_option</stuff_list></submenu>
+
+	<submenu>
+		<order>20</order>
+		<title>Drink</title>
+		<code>drink</code>
+		<color>#cc37ae</color>
+		<group>drinking</group>
+	<stuff_list/></submenu>
+	<submenu>
+		<order>16</order>
+		<title>Fried Rice</title>
+		<code>fried_rice</code>
+		<color>#ffff33</color>
+		<group>chinese</group>
+	<stuff_list>spicy</stuff_list></submenu>
+
+	<submenu>
+		<order>6</order>
+		<title>Stir-Fry Ramen </title>
+		<code>stir-fry_ramen_</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+		<stuff_list>spicy</stuff_list>
+	</submenu>
+	<submenu>
+		<order>2</order>
+		<title>Pho</title>
+		<code>pho</code>
+		<color>#cc7d37</color>
+		<group>vietnamese</group>
+	<stuff_list>pho_extra</stuff_list></submenu>
+
+	
+
+	
+	<submenu>
+		<order>23</order>
+		<title>EXTRA SIDES</title>
+		<code>extra_sides</code>
+		<color>#ff99c2</color>
+		<group>other</group>
+	<stuff_list/></submenu>
+
+	
+
+	
+
+	<submenu>
+		<order>8</order>
+		<title>Stir fry UDON</title>
+		<code>stir_fry_udon</code>
+		<color>#b3c6ff</color>
+		<group>appetize</group>
+			<stuff_list>spicy</stuff_list>
+	</submenu>
+	<submenu>
+		<order>17</order>
+		<title>RICE PLATES</title>
+		<code>rice_plates</code>
+		<color>#ff99c2</color>
+		<group>chinese</group>
+			<stuff_list>rice_choice,spicy</stuff_list>
+	</submenu>
+	<submenu>
+		<order>15</order>
+		<title>SPECIALTY DISHES</title>
+		<code>specialty_dishes</code>
+		<color>#ff99c2</color>
+		<group>chinese</group>
+			<stuff_list>rice_choice,spicy</stuff_list>
+	</submenu>
+
+	<submenu>
+		<order>13</order>
+		<title>Chicken Ramen</title>
+		<code>chicken_ramen</code>
+		<color>#cc7d37</color>
+		<group>appetize</group>
+			<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+
+	<submenu>
+		<order>7</order>
+		<title>Spicy Chicken Ramen</title>
+		<code>spicy_chicken_ramen</code>
+		<color>#cc7d37</color>
+		<group>appetize</group>
+			<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+
+	<submenu>
+		<order>12</order>
+		<title>Miso Ramen</title>
+		<code>miso_ramen</code>
+		<color>#cc7d37</color>
+		<group>appetize</group>
+			<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+
+	<submenu>
+		<order>14</order>
+		<title>Creamy Tonkotsu Ramen</title>
+		<code>creamy_tonkotsu_ramen</code>
+		<color>#cc7d37</color>
+		<group>appetize</group>
+			<stuff_list>veggie_choices,spicy</stuff_list>
+	</submenu>
+
+	
+
+	
+	<submenu>
+		<order>24</order>
+		<title>Kids Menu</title>
+		<code>kids_menu</code>
+		<color>#ffff33</color>
+		<group>vietnamese</group>
+			<stuff_list>pho_extra,rice_choice</stuff_list>
+	</submenu>
+
+	<submenu>
+		<order>9</order>
+		<title>Stir-Fry Pad See Ew</title>
+		<code>stir-fry_pad_see_ew</code>
+		<color>#cc7d37</color>
+		<group>appetize</group>
+			<stuff_list>spicy</stuff_list>
+	</submenu>
+</menu>

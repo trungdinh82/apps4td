@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1659184296" type="kitchen" user="trungdinh" table="1" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>B6</code>
+		<name>Bun Lemongrass Chicken - VN Spring Rolls</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A10.1</code>
+		<name>Pork Dumplings 8pcs</name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.3</code>
+		<name>Tofu Summer Rolls </name>
+		<price>5.25</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1659184304" type="kitchen" user="trungdinh" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Testing" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P12</code>
+		<name>P12 Hu Tieu</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

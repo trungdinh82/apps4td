@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+    <member user="admin" pass="123555" name="admin" type="manager" waiter_time="" cashier_time=""/>
+    <member user="testing" pass="12314" name="testing" type="waiter" waiter_time="" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="trung" pass="12315" name="trung" type="cashier" waiter_time="" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="trungOkay" pass="12313" name="trung d" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+</members>

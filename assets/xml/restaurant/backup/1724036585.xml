@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1723692509" type="kitchen" user="bee" table="3" alert="" delete_reason="Delete - 1 Chinese egg rolls 4 - 2 Grilled Beef&lt;br&gt;Reason: zdvbaer&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;br&gt;Reason: wegFCFEWQ" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A3</code>
+		<name>Chinese egg rolls 4</name>
+		<price>4.99</price>
+		<color>#ff99c2</color>
+		<category/>
+		<quantity>0</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BM3</code>
+		<name>Grilled Beef</name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	</items>
+<items note="" addon="1"><code>P3</code><name>Steak</name><price>10.99</price><quantity>2</quantity><color>#ffff33</color><category>vietnamese</category></items></order>
+
+<order time="1723693431" type="kitchen" user="bee" table="" alert="" delete_reason="" product="" addon="1723692509" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Steak</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>2</quantity>
+	</items>
+</order>
+
+
+<order time="1723693504" type="delete" user="trungdinh" table="6" alert="" delete_reason="Delete - 1 Ramem or Udon Noodle Soup (ChickenPork) - 1 Tom Yum&lt;br&gt;Reason: sfrbv s" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P6</code>
+		<name>Ramem or Udon Noodle Soup (ChickenPork)</name>
+		<price>13.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S4</code>
+		<name>Tom Yum</name>
+		<price>7.99</price>
+		<color>#37a7cc</color>
+		<category>other</category>
+		<quantity>0</quantity>
+	</items>
+</order>
+
+<order time="1723693562" type="delete" user="bee" table="8" alert="" delete_reason="Delete - 1 Khao Soi (Thai curry noodle) - 1 Thai Spicy Tom Yum (Coconut Milk)&lt;br&gt;Reason: E5HEA5T" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>RD6</code>
+		<name>Khao Soi (Thai curry noodle)</name>
+		<price>13.99</price>
+		<color>#8acc18</color>
+		<category>other</category>
+		<quantity>0</quantity>
+	</items>
+<items note="" addon="1"><code>S7</code><name>Thai Spicy Tom Yum (Coconut Milk)</name><price>13.99</price><quantity>0</quantity><color>#37a7cc</color><category>other</category></items></order>
+
+<order time="1723693586" type="kitchen" user="bee" table="" alert="" delete_reason="" product="" addon="1723693562" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S7</code>
+		<name>Thai Spicy Tom Yum (Coconut Milk)</name>
+		<price>13.99</price>
+		<color>#37a7cc</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+
+<order time="1723694171" type="delete" user="bee" table="2" alert="" delete_reason="Delete - 1 Grilled Chickien  - 1 Grilled Beef - 1 Grilled Pork - 1 Edamame - 1 Add Chicken for( Edamame)&lt;br&gt;Reason: testsd" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BM 1</code>
+		<name>Grilled Chickien </name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BM3</code>
+		<name>Grilled Beef</name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BM2</code>
+		<name>Grilled Pork</name>
+		<price>7.99</price>
+		<color>#e0d16c</color>
+		<category>vietnamese</category>
+		<quantity>0</quantity>
+	</items>
+<items note=" Add $4.00- Chicken " addon="1"><code>A5</code><name>Edamame</name><price>4.99</price><quantity>0</quantity><color>#ff99c2</color><category>appetize</category></items><items note="" addon="1"><code>Xtra8313</code><name>Add Chicken for( Edamame)</name><price>4</price><quantity>0</quantity><color>#bae2f7</color><category>customNote</category></items></order>
+
+<order time="1723694541" type="kitchen" user="bee" table="" alert="" delete_reason="" product="" addon="1723694171" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note=" Add $4.00- Chicken " addon="0" hold="" cooked="">
+		<code>A5</code>
+		<name>Edamame</name>
+		<price>4.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>Xtra8313</code>
+		<name>Add Chicken for( Edamame)</name>
+		<price>4</price>
+		<color>#bae2f7</color>
+		<category>customNote</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

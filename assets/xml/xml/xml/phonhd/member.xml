@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+	<member user="jenn" pass="536643" name="Jenn" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    <member user="hai" pass="12345" name="Hai Kitchen" type="kitchen" waiter_time="" cashier_time=""/>
+    
+    
+    
+    <member user="yui" pass="12345" name="Yui" type="waiter" waiter_time="wai-tue" cashier_time="cash-tue"/>
+    <member user="suong" pass="5806" name="Suong" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    
+    
+    
+    <member user="dung" pass="jdd123" name="Dung" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    <member user="jen" pass="12345" name="jen" type="waiter" waiter_time="" cashier_time="" />
+</members>

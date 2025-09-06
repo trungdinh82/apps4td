@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+	
+	<member user="oil" pass="12345" name="Aoy" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+    
+    <member user="kimdinh" pass="1703548" name="Kim Dinh" type="manager" waiter_time="" cashier_time=""/>
+    
+    <member user="huytran" pass="ouiouiman" name="Huy Tran" type="manager" waiter_time="" cashier_time=""/>
+    
+    
+    
+    <member user="trungdinh" pass="123888" name="Trung Dinh" type="manager" waiter_time="" cashier_time=""/>
+    <member user="hai" pass="12345" name="Hai Kitchen" type="kitchen" waiter_time="" cashier_time=""/>
+    <member user="jenny" pass="12345" name="Jennifer" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+    <member user="justin" pass="justin1235" name="Justin" type="manager" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="gift" pass="12345" name="Gift" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+    <member user="pho4star" pass="686868" name="Cashier" type="cashier" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    
+    <member user="kimtran" pass="240559" name="Kim Tran" type="manager" waiter_time="" cashier_time=""/>
+    <member user="tina" pass="12345" name="Tina" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time="cash-mon, cash-tue, cash-wed, cash-thu, cash-fri, cash-sat, cash-sun"/>
+    <member user="gigi" pass="8384961" name="GiGi" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+    <member user="trung" pass="123555" name="Trung Dinh" type="waiter" waiter_time="wai-mon, wai-tue, wai-wed, wai-thu, wai-fri, wai-sat, wai-sun" cashier_time=""/>
+</members>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+<order time="1671789435" type="kitchen" user="admin" table="1" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A5</code>
+		<name>Large VN FRIED ROLLS </name>
+		<price>7.99</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>A6.1</code>
+		<name>Shrimp Summers Rolls </name>
+		<price>5.25</price>
+		<color>#ff99c2</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name> Pho Chicken</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P4</code>
+		<name> Pho Steak</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name> Pho Combination</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1671789450" type="kitchen" user="admin" table="2" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VM2</code>
+		<name>Broccoli Saute</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>X6</code>
+		<name>General TSO Chicken</name>
+		<price>10.25</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1671789559" type="kitchen" user="admin" table="5" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V6</code>
+		<name>Combo VN Crispy Noodle</name>
+		<price>14.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VM5</code>
+		<name>Lemongrass Tofu</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>BB2</code>
+		<name>Mango Bubble Tea</name>
+		<price>5.49</price>
+		<color>#e0d16c</color>
+		<category>drinking</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1672412937" type="kitchen" user="admin" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V5</code>
+		<name>Shrimp VN Crispy Noodle</name>
+		<price>13.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>V2</code>
+		<name>Chicken VN Crispy Noodle</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>VM3</code>
+		<name>Tofu - Snow Peas</name>
+		<price>10.99</price>
+		<color>#b3c6ff</color>
+		<category>other</category>
+		<quantity>3</quantity>
+	</items>
+</order>
+
+<order time="1672572001" type="kitchen" user="admin" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>F6</code>
+		<name>Combo Fried Rice</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S3</code>
+		<name>Pork Lo Mein</name>
+		<price>11.99</price>
+		<color>#b3c6ff</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+
+<order time="1672574142" type="kitchen" user="user_nickname156643" table="156643" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574149" type="kitchen" user="user_nickname171015" table="171015" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574143" type="kitchen" user="user_nickname97430" table="97430" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574160" type="kitchen" user="user_nickname94696" table="94696" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574144" type="kitchen" user="user_nickname138059" table="138059" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574178" type="kitchen" user="user_nickname146393" table="146393" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574145" type="kitchen" user="user_nickname67986" table="67986" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574153" type="kitchen" user="user_nickname52769" table="52769" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574146" type="kitchen" user="user_nickname105185" table="105185" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574164" type="kitchen" user="user_nickname143910" table="143910" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574147" type="kitchen" user="user_nickname109658" table="109658" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574176" type="kitchen" user="user_nickname132694" table="132694" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574148" type="kitchen" user="user_nickname85708" table="85708" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574156" type="kitchen" user="user_nickname136489" table="136489" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574151" type="kitchen" user="user_nickname105845" table="105845" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574155" type="kitchen" user="user_nickname79181" table="79181" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574150" type="kitchen" user="user_nickname65851" table="65851" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574157" type="kitchen" user="user_nickname64666" table="64666" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574170" type="kitchen" user="user_nickname132538" table="132538" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574158" type="kitchen" user="user_nickname114839" table="114839" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574152" type="kitchen" user="user_nickname130220" table="130220" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574167" type="kitchen" user="user_nickname80018" table="80018" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574154" type="kitchen" user="user_nickname79378" table="79378" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574168" type="kitchen" user="user_nickname95278" table="95278" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574163" type="kitchen" user="user_nickname101591" table="101591" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574161" type="kitchen" user="user_nickname24802" table="24802" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+
+<order time="1672574165" type="kitchen" user="user_nickname87877" table="87877" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="" discount_type="" discount_price="">
+</order>
+</Orders>

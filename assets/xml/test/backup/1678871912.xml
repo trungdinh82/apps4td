@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<order time="1678455816" type="kitchen" user="admin" table="16" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P2</code>
+		<name> Pho Tofu</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>vietnamese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

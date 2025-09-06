@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<priceList>
+  <item number="1" category="appetizers" name="Oyster 12" code="12" name_list="Fresh, Green Chili,KimChi" require="1" option_note="0" repeat="1" first_row="0" price="17.99" color="#cc37ae"/>
+  <item number="2" category="appetizers" name="Oysters 6" code="6" name_list="Fresh, Green Chili, KimChi" require="0" option_note="0" repeat="1" first_row="0" price="9.99" color="#cc37ae"/>
+
+  <item number="3" category="appetizers" name="Baked Oysters" code="BD" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="18.99" color="#cc37ae"/>
+  <item number="4" category="appetizers" name="Shrimp Cocktail" code="SC" name_list="YumYum, Cocktail Sauce" require="0" option_note="0" repeat="1" first_row="0" price="12.99" color="#cc37ae"/>
+
+  <item number="5" category="appetizers" name="Fried Calamari" code="Cal" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+  
+  <item number="6" category="appetizers" name="Fried Crawfish" code="FC" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+  <item number="7" category="appetizers" name="Fried Oysters (8)" code="FO" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+
+  <item number="8" category="appetizers" name="Cajun Chicken Wings" code="Wings" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="7.99" color="#cc37ae"/>
+  <item number="9" category="appetizers" name="Crab Spring Rolls (4)" code="Crab Rolls" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="9.99" color="#cc37ae"/>
+  <item number="10" category="appetizers" name="Crawfish Spring Rolls (4)" code="Craw Rolls" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+
+  <item number="11" category="appetizers" name="Cajun Edamame" code="Ed" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#cc37ae"/>
+  <item number="12" category="appetizers" name="Fried Pickles" code="FP" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#cc37ae"/>
+  <item number="13" category="appetizers" name="Onion Rings" code="Onion" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#cc37ae"/>
+  <item number="14" category="appetizers" name="Cajun Fries" code="Fries" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#cc37ae"/>
+  
+  <item number="1" category="salads" name="Grilled Chicken Salad" code="Ck Salad" name_list="Ranch, Italian, Blue Cheese, Thousand Island, Cesar" require="0" option_note="0" repeat="1" first_row="1" price="10.99" color="#cc37ae"/>
+  <item number="2" category="salads" name="Southwest Chicken Salad" code="SW Ck Salad" name_list="Ranch, Italian, Blue Cheese, Thousand Island, Cesar" require="0" option_note="0" repeat="1" first_row="1" price="10.99" color="#cc37ae"/>
+  <item number="4" category="salads" name="Grilled Shrimp Salad" code="Shrimp S" name_list="Ranch, Italian, Blue Cheese, Thousand Island, Cesar" require="0" option_note="0" repeat="1" first_row="1" price="12.99" color="#cc37ae"/>
+  <item number="3" category="salads" name="Grilled Salmon Salad" code="Sal S" name_list="Ranch, Italian, Blue Cheese, Thousand Island, Cesar" require="0" option_note="0" repeat="1" first_row="1" price="11.99" color="#cc37ae"/>
+
+  <item number="1" category="soups" name="Small Gumbo" code="S Bo" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#cc37ae"/>
+  <item number="2" category="soups" name="Large Gumbo" code="L Bo" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+  <item number="3" category="soups" name="Small Crawfish w/ Noodles" code="S Craw Soup" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#cc37ae"/>
+  <item number="4" category="soups" name="Large Crawfish w/ Noodles" code="L Craw Soup" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+  <item number="5" category="soups" name="Small Holy Crab Soup" code="S Crab Soup" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#cc37ae"/>
+  <item number="6" category="soups" name="Large Holy Crab Soup" code="L Crab Soup" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="8.99" color="#cc37ae"/>
+
+  <item number="1" category="poboys" name="Chicken PoBoy" code="Ck Po" name_list="No tomatoes, no lettuce, No pickles, No sauce, Cut in half, Sub Fries:2, Sub Sweet Potato Fries:2" require="0"  option_note="1" repeat="0" first_row="0" price="7.99" color="#ffff33"/>
+
+  <item number="5" category="poboys" name="Oyster PoBoy" code="O Po" name_list="No tomatoes, no lettuce, No pickles, No sauce, Cut in half, Sub Fries:2, Sub Sweet Potato Fries:2" require="0"  option_note="1" repeat="0" first_row="0" price="9.99" color="#ffff33"/>
+
+  <item number="2" category="poboys" name="Shrimp PoBoy" code="S po" name_list="No tomatoes, no lettuce, No pickles, No sauce, Cut in half, Sub Fries:2, Sub Sweet Potato Fries:2" require="0"  option_note="1" repeat="0" first_row="0" price="9.99" color="#ffff33"/>
+
+  <item number="3" category="poboys" name="Fish PoBoy" code="F Po" name_list="No tomatoes, no lettuce, No pickles, No sauce, Cut in half, Sub Fries:2, Sub Sweet Potato Fries:2" require="0"  option_note="1" repeat="0" first_row="0" price="9.99" color="#ffff33"/>
+
+  <item number="4" category="poboys" name="Crawfish PoBoy" code="C Po" name_list="No tomatoes, no lettuce, No pickles, No sauce, Cut in half, Sub Fries:2, Sub Sweet Potato Fries:2" require="0"  option_note="1" repeat="0" first_row="0" price="10.99" color="#ffff33"/>
+
+  <item number="2" category="seafood" name="Fried Fish &amp; Shrimp Platter" code="FS Plat" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="10.99" color="#37a7cc"/>
+
+  <item number="1" category="seafood" name="Fried Fish Platter" code="FFP" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="8.99" color="#37a7cc"/>
+
+  <item number="3" category="seafood" name="Grilled Fish Platter" code="GFP" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="12.99" color="#37a7cc"/>
+
+  <item number="4" category="seafood" name="Blackened Fish Platter" code="BFP" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="12.99" color="#37a7cc"/>
+
+  <item number="5" category="seafood" name="Fish Tacos" code="FT" name_list="Salmon, Tilapia, Flounder, Catfish, Cod, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="9.99" color="#37a7cc"/>
+
+  <item number="6" category="seafood" name="Crabcake Platter" code="Crabcake" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="22.99" color="#37a7cc"/>
+
+  <item number="7" category="seafood" name="Salmon cake Platter" code="Salmon Cake" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="20.099" color="#37a7cc"/>
+
+  <item number="8" category="seafood" name="Crab Linguini" code="C Lin" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="17.99" color="#37a7cc"/>
+
+  <item number="9" category="seafood" name="Shrimp Linguini " code="S Lin" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="0" price="17.99" color="#37a7cc"/>
+  
+  <item number="1" category="boils" name="Snow Crab" code="Snow" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="24.99" color="#37a7cc"/>
+
+  <item number="2" category="boils" name="Boiled Shrimp" code="Shrimp" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="10.99" color="#37a7cc"/>
+
+  <item number="3" category="boils" name="Boiled Crawfish" code="Craw" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="7.99" color="#37a7cc"/>
+
+  <item number="4" category="boils" name="King Crab" code="King" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="34.99" color="#37a7cc"/>
+
+  <item number="5" category="boils" name="Dungeness Crab" code="Dung" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="26.99" color="#37a7cc"/>
+
+  <item number="1" category="combo_buckets" name="Crab &amp; Shrimp Bucket" code="CSB" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="22.99" color="#37a7cc"/>
+
+  <item number="2" category="combo_buckets" name="Holy Crab Bucket" code="HCB" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="43.99" color="#37a7cc"/>
+
+  <item number="3" category="combo_buckets" name="Mix Seafood Bucket" code="MSB" name_list="No Spice, Cajun Spice, Holy Crab Mix, Potatoes:0.50, Corn:0.85, Sausage:1.50, Eggs:0.85" require="0"  option_note="1" repeat="0" first_row="3" price="24.99" color="#37a7cc"/>
+
+
+  <item number="1" category="chicken_-_steaks" name="Gilled Chicken Platter" code="GCP" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="11.99" color="#3ecc37"/>
+
+  <item number="2" category="chicken_-_steaks" name="Southwest Chicken Platter" code="SCP" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="11.99" color="#3ecc37"/>
+
+  <item number="3" category="chicken_-_steaks" name="Chicken Tenders Platter" code="Tenders" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="8.99" color="#3ecc37"/>
+
+  <item number="4" category="chicken_-_steaks" name="Ribeye Steak" code="Ribeye" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="21.99" color="#3ecc37"/>
+
+  <item number="5" category="chicken_-_steaks" name="New York Steak" code="NY" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="20.99" color="#3ecc37"/>
+
+  <item number="6" category="chicken_-_steaks" name="Top Sirloin" code="Top" name_list="Rare, Med Rare, Medium, Medium Well, Well, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="17.99" color="#3ecc37"/>
+
+  <item number="1" category="combo_platters" name="Snow, NY, Shrimp" code="SNS" name_list="Rare, Med Rare, Medium, Medium Well, Well
+, Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="29.99" color="#8137CC"/>
+
+  <item number="2" category="combo_platters" name="Snow, Salmon, Shrimp" code="SSS" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="27.99" color="#8137CC"/>
+
+  <item number="3" category="combo_platters" name="Snow, Fish, Shrimp" code="SFS" name_list="Onion Rings, Mac &amp; Cheese, Cole Slaw, Green Beans, French Fries, Corn on the Cob, Sweet Potato Fries, Crazy Rice, Mashed Potatoes, Cajun Potatoes, Eggs, Hush Puppies, Sub Salad:1.99, Asparagus:2.99" require="0"  option_note="1" repeat="0" first_row="5" price="25.99" color="#8137CC"/>
+
+  <item number="2" category="sides" name="Mac &amp; Cheese" code="Mac" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="3" category="sides" name="Cole Slaw" code="Slaw" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="4" category="sides" name="Green Beans" code="Beans" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="6" category="sides" name="Corn on the Cob" code="Corn" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="0.85" color="#b3c6ff"/>
+  <item number="1" category="sides" name="Side Onion Rings" code="S Onion" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#b3c6ff"/>
+  <item number="8" category="sides" name="Crazy Rice" code="Crazy" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+  <item number="9" category="sides" name="Mashed Potatoes" code="Mashed" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="10" category="sides" name="Cajun Potatoes" code="Pot" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="0.50" color="#b3c6ff"/>
+  <item number="11" category="sides" name="Cajun Boiled Eggs" code="Eggs" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="0.85" color="#b3c6ff"/>
+  <item number="12" category="sides" name="Hush Puppies" code="Hush" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="13" category="sides" name="Side Salad" code="Salad" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="14" category="sides" name="Asparagus" code="As" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#b3c6ff"/>
+  <item number="5" category="sides" name="Side Cajun Fries" code="Si Fries" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#b3c6ff"/>
+  <item number="7" category="sides" name="Sweet Potato Fries" code="S Fries" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="6.99" color="#b3c6ff"/>
+  
+  <item number="1" category="kids_menu" name="Chicken Tenders &amp; Fries" code="Kid Ck" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+  <item number="2" category="kids_menu" name="Shrimp &amp; Fries" code="Kid Shrimp" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+  <item number="3" category="kids_menu" name="Mac &amp; Cheese" code="Kid Mac" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="3.99" color="#b3c6ff"/>
+  <item number="4" category="kids_menu" name="Kid Alfredo" code="Kid AL" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="3.99" color="#b3c6ff"/>
+  
+  <item number="1" category="desserts" name="Cheesecake" code="cake" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="3.99" color="#b3c6ff"/>
+  <item number="2" category="desserts" name="Key Lime Pie" code="Pie" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="3.99" color="#b3c6ff"/>
+  <item number="3" category="desserts" name="Ice Cream" code="Ice" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="2.99" color="#b3c6ff"/>
+  <item number="4" category="desserts" name="Beignets" code="Ben" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="4.99" color="#b3c6ff"/>
+  <item number="1" category="beverages" name="Soda" code="Soda" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="2.29" color="#b3c6ff"/>
+  <item number="2" category="beverages" name="Iced Tea" code="Iced" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="2.29" color="#b3c6ff"/>
+  <item number="3" category="beverages" name="Sweet Tea" code="Sweet" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="2.29" color="#b3c6ff"/>
+  <item number="4" category="beverages" name="Milk Tea" code="Milk" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+  <item number="5" category="beverages" name="Strawberry Bubble" code="BS" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+  <item number="6" category="beverages" name="Mango Bubble" code="BM" name_list="" require="0" option_note="0" repeat="0" first_row="0" price="5.99" color="#b3c6ff"/>
+
+
+
+</priceList>

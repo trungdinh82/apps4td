@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notes> 
+	<note>
+		<order>1</order>
+		<title>Phở</title>
+		<code>phở</code>
+		<stuff>Eyeround Steak
+Brisket
+Meatball
+Tendon
+Tripe</stuff>
+	</note>
+
+	<note>
+		<order>2</order>
+		<title>Extra</title>
+		<code>extra</code>
+		<stuff>Shrimp: $4.00
+Chicken: $4.00
+Beef: $4.00
+Steak: $4.00
+Brisket: $4.00
+Pork: $4.00
+Tofu: $3.00
+Veggie: $3.00
+Noodle: $3.0
+Egg: $2.00</stuff>
+	</note>
+	
+	<note>
+		<order>2</order>
+		<title>No</title>
+		<code>no</code>
+		<stuff>No onion
+No cilantro
+No Veggie
+No Steak
+No Brisket
+No Meatball
+No Tendon
+No Tripe
+No Chicken
+No No Spicy
+No Sauce
+No Egg
+</stuff>
+	</note>
+
+
+
+	<note>
+		<order>3</order>
+		<title>Spicy</title>
+		<code>spicy</code>
+		<stuff>No Spicy
+Less Spicy
+Spicy
+Very Spicy</stuff>
+	</note>
+
+	<note>
+		<order>4</order>
+		<title>Soda</title>
+		<code>soda</code>
+		<stuff>Spite
+Code
+Diet Code
+Code Zero
+Doctor Pepper
+Diet Doctor Pepper</stuff>
+	</note>
+</notes>

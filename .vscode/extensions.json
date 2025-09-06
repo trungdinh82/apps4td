@@ -1,0 +1,47 @@
+{
+    "recommendations": [
+        // PHP Language Support
+        "bmewburn.vscode-intelephense-client",
+        "xdebug.php-debug",
+        // Code Formatting and Linting
+        "junstyle.php-cs-fixer",
+        "mehedidracula.php-namespace-resolver",
+        "neilbrayfield.php-docblocker",
+        // PHP IntelliSense and Autocomplete
+        "bradlc.vscode-tailwindcss",
+        "formulahendry.auto-rename-tag",
+        "ms-vscode.vscode-json",
+        // Git Integration
+        "eamodio.gitlens",
+        "mhutchie.git-graph",
+        // File Management
+        "ms-vscode.vscode-typescript-next",
+        "ms-vscode.vscode-js-debug",
+        // Database Support
+        "cweijan.vscode-mysql-client2",
+        "mtxr.sqltools",
+        // Code Snippets
+        "ms-vscode.vscode-json",
+        "formulahendry.auto-close-tag",
+        // Theme and Icons
+        "pkief.material-icon-theme",
+        "zhuangtongfa.material-theme",
+        // Productivity
+        "ms-vscode.vscode-eslint",
+        "ms-vscode.vscode-prettier",
+        "streetsidesoftware.code-spell-checker",
+        // PHP Specific Tools
+        "mikestead.dotenv",
+        "ms-vscode.vscode-php-debug",
+        "neilbrayfield.php-docblocker",
+        // CodeIgniter Specific
+        "ms-vscode.vscode-php-pack",
+        "formulahendry.auto-rename-tag",
+        // Additional Helpful Extensions
+        "ms-vscode.vscode-html-css-support",
+        "ms-vscode.vscode-javascript",
+        "ms-vscode.vscode-css-peek",
+        "ms-vscode.vscode-htmlhint",
+        "ms-vscode.vscode-csshint"
+    ]
+}

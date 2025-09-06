@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders> 
+
+
+
+<order time="1600085561" type="kitchen" user="trungdinh" table="2" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	<items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>U2</code>
+		<name>Udon Chasu Pork SOUP</name>
+		<price>9.99</price>
+		<color>#cc7d37</color>
+		<category>chinese</category>
+		<quantity>1</quantity>
+	</items>
+</order>
+</Orders>

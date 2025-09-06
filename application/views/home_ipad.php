@@ -1,0 +1,471 @@
+<div align="right">
+	<button type="button" class="btn btn-primary" id="trig" >Testing Sound</button>	
+	<a href="{site_url}/mytable" target="_blank" class="btn btn-primary" role="button">My Table</a>
+</div>
+
+<div id="loading_page"></div>
+<!--
+	For category
+-->
+<div id="listCategory">
+	<div class="well well-sm">
+		<span class="checkOut default"><a href="#">CheckOut</a></span>
+	</div>
+	
+	<h3 class="well" align="center">Categories</h3>
+	
+	<div id="category" class="row">
+		<?php
+			if( $categories && is_array($categories)){
+				
+				foreach( $categories as $key=>$value ){
+					echo '<div class="col-xs-4"><a href="#" ref="sub'.$key.'" >'.$value.'</a></div>';
+				}
+			}	
+		?>
+	</div>
+</div>
+
+<!--
+	For sub
+-->
+<div id="subCategories"  style="display: none;">
+	<div class="well well-sm">
+		<div style="float:left" class="backCategory default"><a href="#">Back</a></div>
+		<div style="float:right" class="checkOut default" align="right"><a href="#">CheckOut</a></div>
+		<br clear="both">
+	</div>
+	
+	<h3 class="well" align="center">Sub Category</h3>
+	
+	<?php
+		
+		if( $root_xml && $categories && is_array($categories) ){
+			foreach( $categories as $subKey=>$subValue ){
+				
+				echo '<ul id="sub'.$subKey.'" class="subCategory list-group" style="display: none;">';
+				
+				foreach( $root_xml->children() as $item ){
+					if( $subKey == $item['category'] ){
+						echo '<li class="list-group-item"><a href="#" ref="'.$item['code'].": ".$item['name'].": ".$item['price'].'" class="addToTemp">'.$item['name'].'</a></li>';
+					}
+				}		
+				
+				echo '</ul>';
+			}	
+		}
+	
+	?>
+
+</div>
+
+<div id="checkOutPage" style="display: none;">
+	<div class="well well-sm">
+		<div style="float:left" class="backCategory default"><a href="#">Back</a></div>
+		<div style="float:right" class="default" align="right"><a href="#" id="sendOut">Submit</a></div>
+		<br clear="both">
+	</div>
+	<h3 class="well" align="center">Cart Order</h3>
+	
+	<div class="form-inline">
+		  
+		  <!--  for add table -->
+		  <input type="text" class="form-control" id="inputTableName" placeholder="Table Name" style="width:110px;">
+		  <button type="button" class="btn btn-primary" id="addTable" >Add</button>
+		  <button type="button" class="btn btn-primary" id="showCustom" >Add Custom</button>
+		  
+		  <button type="button" class="btn btn-primary" id="showAddon" >Add on</button>
+		  <div id="addonList"></div>
+	</div>
+		
+	
+	<div id="add_item_form"><br>
+		<div class="form-inline">
+		  <input type="text" class="form-control" id="inputName" placeholder="Name of new item">
+		  <div class="form-group">
+		    <div class="input-group">
+		      <div class="input-group-addon">$</div>
+		      <input type="text" class="form-control" id="inputAmount" placeholder="Amount" style="width:80px;">
+		    </div>
+		  </div>
+		  <button type="button" class="btn btn-primary" id="addCustom" >Add</button>
+		</div>
+	</div>	
+	
+	<ul id="cartID" class="list-group"></ul>
+</div>
+
+
+<!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title modal-title1">Add "" item to Order?</h4>
+        </div>
+        <div class="modal-body">
+          <button type="button" class="btn btn-default addItem" data-dismiss="modal">Add</button>
+          <button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+<a data-toggle="modal" href="#myModal" id="showAlert" style="display: none;">show alert</a>
+
+<!-- Modal -->
+  <div class="modal fade" id="myModal2" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Information</h4>
+        </div>
+        <div class="modal-body">
+          <p>Data is saved. <br><br>You can make new order now !!!</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+<!-- Modal -->
+  <div class="modal fade" id="myModal3" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Alert</h4>
+        </div>
+        <div class="modal-body modal3">
+          
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>  
+
+<script>
+
+$(function(){
+	
+	window.loadlink = function(){
+		
+		$.ajax({
+            type: "POST",
+            url: '{site_url}/loading',
+            data: {'type':'loading_for_alert_waiter'},
+            success: function (data) {
+					
+					if( data.length > 5 ){
+						$(".modal3").html(data);
+						$("#myModal3").modal();
+						
+						$('#chatAudio')[0].play();
+						$("#trig").hide();
+						
+						
+
+					}
+					
+            },
+            error: function (err) {
+				// alert(err)
+            }
+        });
+		
+		
+		
+	}
+	
+	setInterval(function(){
+	    loadlink() // this will run after every 5 seconds
+	}, 8000);
+	
+	
+	
+	
+	$('<audio id="chatAudio"><source src="{assets}extend/notify.ogg" type="audio/ogg"><source src="{assets}extend/notify.mp3" type="audio/mpeg"><source src="{assets}extend/notify.wav" type="audio/wav"></audio>').appendTo('body');
+	
+	$("#trig").on("click",function(){
+	      $('#chatAudio')[0].play();
+		  $(this).hide();
+	}) 
+	
+	
+	var cart_key = [];
+	var cart_value = [];
+	var cartLength = 0;
+	var currentElement = "";
+	var table_name = "";
+	var add_on = false;
+	var status_of_add_table_button = true;
+	
+	
+	// for add on item
+	$('#showAddon').click(function(){
+		// get list table to add
+		$.ajax({
+		      url: '{site_url}/loading',
+		      type: 'post',
+		      data: {'type':'getTableList'},
+		      success: function(data){	
+		      	alert(data)       		
+		       		var tableList = "<select class='form-control'>"+data+"</select>";
+		       		add_on = true;
+		       		$('#addonList').html(tableList);
+		      }
+		     });
+		
+		// $('#addonList')
+	})
+	
+	
+	// add table number
+	$('#addTable').click(function(){
+		table_name = $(this).prev().val();
+		if(table_name.length < 1){
+			alert("Please input name of table!");
+			$(this).prev().focus();
+		}else{
+			if(status_of_add_table_button){
+				$('#inputTableName').prop( "disabled", true );
+				$(this).html('Edit');
+				status_of_add_table_button = false;
+			}else{
+				$('#inputTableName').prop( "disabled", false );
+				$(this).html('Add');
+				status_of_add_table_button = true;
+			}
+			
+		}
+	})
+	
+	// hide or show custom item
+	$('#showCustom').click(function(){
+		$('#inputName, #inputAmount').val('');
+		$('#add_item_form').toggle(500);
+	}).trigger('click');
+	
+	
+	// for add more custom item
+	$('#addCustom').click(function(){
+		
+		check = false;
+		
+		name = $('#inputName').val();
+		
+		amount = $('#inputAmount').val();
+		amount = parseFloat(amount);
+		
+		if( name.length > 2 ){
+			if(amount>0){
+				check = true;
+			}else{
+				alert("Amount is invalid");
+				$('#inputAmount').val('');
+			}		
+		}else{
+			alert("Please input name of item");
+			$('#inputName').val('');
+		}
+		
+		if( check ){
+			var code = 9 + Math.floor(Math.random() * 9999);
+			currentElement = "Xtra"+code+": "+name+": "+amount;
+			$('#showCustom').click();
+			
+			$(".modal-title1").html("Add <b>"+name+"</b> to order? <br> Quantity in order: <b>"+getItemValue(currentElement)+"</b>");		
+			
+			$("#showAlert").click();
+			
+			// show checkout button
+			$('#sendOut').show();
+		}
+	})
+	
+	// show dialog
+	window.clearData = function (){
+		cart_key 	= [];
+		cart_value 	= [];
+		cartLength = 0;
+		add_on = false;
+		currentElement = "";
+		showCart();
+		
+		$('#addTable').click();
+		$('#inputTableName').val('');
+		$(".backCategory").click();
+	}
+	
+// show checkOut
+	$(".checkOut").click(function(){
+		$("#subCategories").hide();
+		$("#listCategory").hide();
+		$("#checkOutPage").show(200);
+		
+		checkOutButton();
+		
+	});
+	
+	window.checkOutButton = function(){
+		if(cartLength < 1){
+			$("#sendOut").hide();
+		}else{
+			$("#sendOut").show();
+		}
+	}
+
+// save current element
+	$(".addToTemp").click(function(){
+		attr = $(this).attr("ref");
+		currentElement = attr;
+		attr = attr.split(": ");
+		$(".modal-title1").html("Add <b>"+attr[1]+"</b> to order? <br> Quantity in order: <b>"+getItemValue(currentElement)+"</b>");		
+		$("#showAlert").click();
+	});
+	
+	$("#category a").click(function(){
+		// hide category and all sub categories
+		$("#listCategory").hide(200);
+		$("#checkOutPage").hide();
+		$(".subCategory").hide();
+		
+		$("#subCategories").show(200);
+		
+		
+		//show only sub we need		
+		attribute = $(this).attr("ref");
+		
+		$("#"+attribute).show();
+		
+	})
+	
+	
+	// add item
+	$(".addItem").click(function(){
+		addItem(currentElement);
+		showCart();
+		
+	})
+	
+	// show all catefory
+	$(".backCategory").click(function(){
+		$("#subCategories").hide();
+		$("#listCategory").show(200);
+		$("#checkOutPage").hide();
+	
+	})
+	
+	window.addItem = function (item){
+		i = 0;
+		for(; i<cartLength; i++){
+			if( cart_key[i] == item ){
+				cart_value[i] += 1;
+				break;
+			}
+		}
+		
+		if(i == cartLength){
+			cartLength = cart_key.push(item);
+			cart_value[i] = 1;
+		}
+	}
+	
+	window.deleteItem = function (item){
+
+		for(i=0; i<cartLength; i++){
+			if( cart_key[i] == item ){
+				if(cart_value[i] > 1){
+					cart_value[i] -= 1;	
+				}else{
+					cart_value.splice(i,1);
+					cart_key.splice(i,1);
+					cartLength -=1;
+					checkOutButton();
+				}
+				break;
+			}
+		}
+		
+	}
+	
+	window.getItemValue = function(item){
+		for(i=0; i<cartLength; i++){
+			if( cart_key[i] == item )
+				return cart_value[i];	
+		}
+		
+		return 0;
+	}
+	
+	window.showCart = function(){
+		str = "";
+		
+		for(i=0; i<cartLength; i++){
+			aKey = cart_key[i].split(": ");
+			str += 	"<li class='list-group-item ' style='font-size:1.2em;background-color:white'><span class='badge'>"+cart_value[i]+"</span> "+aKey[1]+" &nbsp; <button class='btn btn-primary' onclick='addInCart(\""+cart_key[i]+"\")'> + </button>&nbsp; <button class='btn btn-primary' onclick='deleteInCart(\""+cart_key[i]+"\")'> - </button> </li>";		
+		
+		}
+		
+		$("#cartID").html(str);
+	}
+	
+	window.addInCart = function(item){
+		addItem(item);
+		showCart();
+	}
+	
+	window.deleteInCart = function(item){
+		deleteItem(item);
+		showCart();
+	}
+	
+	$("li").mouseover(function(){
+		$(this).addClass("active");
+	});
+	
+	$("li").css("font-size", "1.2em").hover(function(){
+    		$(this).css("background-color", "pink");
+    }, function(){
+    		$(this).css("background-color", "white");
+	});
+	
+	$(".default").css("font-size","1.2em").addClass("text-primary");
+	
+	$("#sendOut").click(function(){
+		
+		if(table_name.length < 1){
+			alert("Please add table to complete order !");
+			$('#inputTableName').focus();
+		}else{
+			$.ajax({
+		      url: '{site_url}/loading',
+		      type: 'post',
+		      data: {'type':'save_cart', 'cart_key': cart_key, 'cart_value': cart_value, 'table_name':table_name},
+		      success: function(){	       		
+		       		clearData();
+					$("#myModal2").modal();
+		      }
+		     });
+		}
+		
+		
+	});	
+	
+})		
+</script>

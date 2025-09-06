@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  <order time="1725754004" type="kitchen" user="testing" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P7</code>
+		<name>Pho Tendon</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>2</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>P8</code>
+		<name>Pho Combination</name>
+		<price>11.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1725754014" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Togo" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>S5</code>
+		<name>Shrimp Sag Noodle</name>
+		<price>12.99</price>
+		<color>#b3c6ff</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+	 <items quantity_paid="0" note="" addon="0" hold="" cooked="">
+		<code>C2</code>
+		<name>Com VN Spring Rolls</name>
+		<price>10.99</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+<order time="1725755246" type="kitchen" user="testing" table="9" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>P7</code><name>Pho Tendon</name><price>10.99</price><color>#ffff33</color><category>appetize</category><quantity>1</quantity></items><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>p9</code><name>Pho Shrimp</name><price>11.99</price><color>#ffff33</color><category>appetize</category><quantity>1</quantity></items><items note="" addon="1"><code>A6.2</code><name>Grilled Beef Summer Rolls</name><price>5.99</price><quantity>2</quantity><color>#ff99c2</color><category/></items><items note="" addon="1"><code>A5.1</code><name>Shrimp Summer Rolls</name><price>5.99</price><quantity>1</quantity><color>#ff99c2</color><category/></items></order><order time="1725755275" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="1725755246" package="" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>A6.2</code><name>Grilled Beef Summer Rolls</name><price>5.99</price><color>#ff99c2</color><category/><quantity>2</quantity></items><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>A5.1</code><name>Shrimp Summer Rolls</name><price>5.99</price><color>#ff99c2</color><category/><quantity>1</quantity></items></order><order time="1725755286" type="kitchen" user="testing" table="" alert="" delete_reason="" product="" addon="" package="togo" package_info="Door 2" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>BM3</code><name>Banh Mi Pork</name><price>5.99</price><color>#ff99c2</color><category/><quantity>1</quantity></items></order><order time="1725755341" type="kitchen" user="testing" table="12" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>A6.2</code><name>Grilled Beef Summer Rolls</name><price>5.99</price><color>#ff99c2</color><category/><quantity>1</quantity></items></order><order time="1725755381" type="kitchen" user="testing" table="11" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>D5</code><name>Shrimp Drunken Noodle</name><price>12.99</price><color>#b3c6ff</color><category>appetize</category><quantity>1</quantity></items><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>D6</code><name>Combo Drunken Noodle</name><price>13.49</price><color>#b3c6ff</color><category>appetize</category><quantity>1</quantity></items></order><order time="1725755549" type="kitchen" user="testing" table="16" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>X12</code><name>Sesame Chicken</name><price>11.99</price><color>#b3c6ff</color><category>appetize</category><quantity>1</quantity></items></order><order time="1725755620" type="kitchen" user="testing" table="26" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price=""><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>S5</code><name>Shrimp Sag Noodle</name><price>12.99</price><color>#b3c6ff</color><category>appetize</category><quantity>1</quantity></items><items quantity_paid="0" note="" addon="0" hold="" cooked=""><code>EX7</code><name>Extra Crispy Chip</name><price>0.5</price><color>#e0d16c</color><category/><quantity>1</quantity></items></order></Orders>

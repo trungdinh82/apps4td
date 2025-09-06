@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+	<submenu>
+		<title>Appetizer</title>
+		<code>appetizer</code>
+		<color>#ff99c2</color>
+	</submenu>
+	
+	<submenu>
+		<title>Phở - Noodle Soup</title>
+		<code>noodle_soup</code>
+		<color>#ffff33</color>
+	</submenu>
+	
+	<submenu>
+		<title>Rice Vermicelli</title>
+		<code>rice_vermicelli</code>
+		<color>#ffff33</color>
+	</submenu>
+	<submenu>
+		<title>Rice Plate</title>
+		<code>rice_plate</code>
+		<color>#ffff33</color>
+	</submenu>
+	
+	
+	<submenu>
+		<title>Fried Rice</title>
+		<code>fried_rice</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	<submenu>
+		<title>Lo Mein</title>
+		<code>lo_mein</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	<submenu>
+		<title>Drunken Noodle</title>
+		<code>drunken_noodle</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	
+	
+	<submenu>
+		<title>Pad Thai Noodle</title>
+		<code>pad_thai_noodle</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	
+	
+	<submenu>
+		<title>Pad Wun Sen</title>
+		<code>pad_wun_sen</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	<submenu>
+		<title>Crispy Noodle</title>
+		<code>crispy_noodle</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	<submenu>
+		<title>Healthy</title>
+		<code>healthy</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	
+	<submenu>
+		<title>Special</title>
+		<code>special</code>
+		<color>#b3c6ff</color>
+	</submenu>
+	
+	<submenu>
+		<title>Side Dish</title>
+		<code>side_dish</code>
+		<color>#e0d16c</color>
+	</submenu>
+	<submenu>
+		<title>Extra Stuff</title>
+		<code>extra_stuff</code>
+		<color>#e0d16c</color>
+	</submenu>
+	<submenu>
+		<title>Drinks</title>
+		<code>drink</code>
+		<color>#e0d16c</color>
+	</submenu>
+	<submenu>
+		<title>Bubble Tea</title>
+		<code>bbt</code>
+		<color>#e0d16c</color>
+	</submenu>
+	<submenu>
+		<title>Dessert</title>
+		<code>dessert</code>
+		<color>#3ecc37</color>
+	</submenu>
+</menu>

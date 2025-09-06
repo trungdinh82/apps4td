@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+	<submenu>
+		
+		<order>2</order>
+		<title>Appetizer</title>
+		<code>appetizer</code>
+		<color>#ff99c2</color>
+		<group>appetize</group>
+	</submenu>
+	
+	<submenu>
+		
+		<order>3</order>
+		<title>Phở - Noodle Soup</title>
+		<code>phở_-_noodle_soup</code>
+		<color>#ffff33</color>
+		<group>vietnamese</group>
+	</submenu>
+	
+	<submenu>
+		
+		<order>4</order>
+		<title>Rice Vermicelli</title>
+		<code>rice_vermicelli</code>
+		<color>#ffff33</color>
+		<group>vietnamese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	<submenu>
+		
+		<order>5</order>
+		<title>Rice Plate</title>
+		<code>rice_plate</code>
+		<color>#ffff33</color>
+		<group>vietnamese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	
+	
+	<submenu>
+		
+		<order>6</order>
+		<title>Fried Rice</title>
+		<code>fried_rice</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	</submenu>
+	<submenu>
+		
+		<order>7</order>
+		<title>Lo Mein</title>
+		<code>lo_mein</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	<submenu>
+		
+		<order>8</order>
+		<title>Drunken Noodle</title>
+		<code>drunken_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	
+	
+	<submenu>
+		
+		<order>9</order>
+		<title>Pad Thai Noodle</title>
+		<code>pad_thai_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	
+	
+	<submenu>
+		
+		<order>10</order>
+		<title>Pad Wun Sen</title>
+		<code>pad_wun_sen</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	<submenu>
+		
+		<order>11</order>
+		<title>Crispy Noodle</title>
+		<code>crispy_noodle</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	<submenu>
+		
+		<order>12</order>
+		<title>Healthy Choice</title>
+		<code>healthy_choice</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	
+	<submenu>
+		
+		<order>13</order>
+		<title>Side Orders</title>
+		<code>side_orders</code>
+		<color>#e0d16c</color>
+		<group>other</group>
+	</submenu>
+	<submenu>
+		
+		<order>1</order>
+		<title>Drinks</title>
+		<code>drinks</code>
+		<color>#e0d16c</color>
+	<group>drinking</group></submenu>
+	<submenu>
+		
+		<order>1.1</order>
+		<title>Bubble Tea</title>
+		<code>bubble_tea</code>
+		<color>#e0d16c</color>
+		<group>drinking</group>
+	</submenu>
+	<submenu>
+		
+		<order>25</order>
+		<title>Dessert</title>
+		<code>dessert</code>
+		<color>#3ecc37</color>
+		<group>other</group>
+	</submenu>
+	<submenu>
+		
+		<order>14</order>
+		<title>Other and Weekend</title>
+		<code>other_and_weekend</code>
+		<color>#e0d16c</color>
+		<group>other</group>
+	</submenu>
+
+	<submenu>
+		
+		<order>15</order>
+		<title>Stir Fry</title>
+		<code>stir_fry</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>extra,veggie,spicy</stuff_list></submenu>
+
+	
+
+	<submenu>
+		
+		<order>16</order>
+		<title>Chinese Stir Fry</title>
+		<code>chinese_stir_fry</code>
+		<color>#b3c6ff</color>
+		<group>chinese</group>
+	<stuff_list>popullar,extra,veggie,spicy</stuff_list></submenu>
+
+	<submenu>
+		
+		<order>27</order>
+		<title>Delivery Fee</title>
+		<code>delivery_fee</code>
+		<color>#ff99c2</color>
+	<group>appetize</group></submenu>
+	<submenu>
+		
+		<order>17</order>
+		<title>Cooked Sushi Rolls</title>
+		<code>cooked_sushi_rolls</code>
+		<color>#3ecc37</color>
+	<group>appetize</group><stuff_list>extra,veggie,spicy</stuff_list></submenu>
+	<submenu>
+		
+		<order>18</order>
+		<title>Raw Sushi Rolls</title>
+		<code>raw_sushi_rolls</code>
+		<color>#3ecc37</color>
+	<group>appetize</group></submenu>
+
+	<submenu>
+		
+		<order>19</order>
+		<title>Nigiri - Sashimi</title>
+		<code>nigiri_-_sashimi</code>
+		<color>#3ecc37</color>
+	<group>appetize</group></submenu>
+	<submenu>
+		
+		<order>20</order>
+		<title>Sushi Side Order</title>
+		<code>sushi_side_order</code>
+		<color>#3ecc37</color>
+	<group>appetize</group></submenu>
+	
+	<submenu>
+		
+		<order>21</order>
+		<title>KID MENU</title>
+		<code>kid_menu</code>
+		<color>#cc7d37</color>
+	<group>appetize</group></submenu>
+
+	
+	
+	
+
+	<submenu>
+		
+		<order>22</order>
+		<title>Beer </title>
+		<code>beer_</code>
+		<color>#e0d16c</color>
+	<group>drinking</group></submenu>
+
+	
+
+	<submenu>
+		
+		<order>23</order>
+		<title>Wine </title>
+		<code>wine_</code>
+		<color>#e0d16c</color>
+	<group>drinking</group></submenu>
+	<submenu>
+		
+		<order>24</order>
+		<title>Sake </title>
+		<code>sake_</code>
+		<color>#e0d16c</color>
+	<group>drinking</group></submenu>
+
+	
+
+	
+
+	
+
+	
+
+	
+</menu>

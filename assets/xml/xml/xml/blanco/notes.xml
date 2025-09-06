@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notes> 
+	<note>
+		<order>1</order>
+		<title>Veggie Choices</title>
+		<code>veggie_choices</code>
+		<stuff>Snow Pea
+Carrot
+Baboo Shoot
+Enoki Mushroom
+Baby Corn
+Zucchini
+Kabocha Squash
+Baby Bok Choy
+Bean Sprout
+Seaweed Mushrrom Broccoli
+Corn
+Onion</stuff>
+	</note>
+
+	<note>
+		<order>2</order>
+		<title>test</title>
+		<code>test</code>
+		<stuff>broc
+celery</stuff>
+	</note>
+</notes>
