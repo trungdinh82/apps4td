@@ -449,6 +449,9 @@ function createXmlObject(
         $parts = explode("___", $note[0]);
         $color = $parts[0];
         $category = $parts[1];
+        $guest_number = (isset($parts[2])) ? $parts[2] : 0;
+
+        $sub_order->addAttribute("guest", $guest_number);
 
 
         // XML PART

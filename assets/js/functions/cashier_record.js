@@ -295,7 +295,67 @@ $("#save_group").on("click", function () {
 });
 
 function saveGroup() {
-    alert(time_order)
+    var assignments = [];
+    
+    if (typeof record_item_list === 'undefined' || !record_item_list) {
+        alert("Error: record_item_list is not defined.");
+        return;
+    }
+
+    record_item_list.forEach(function(item, index) {
+        if (item.groupList && item.groupList.toString().length > 0) {
+            var groups = item.groupList.toString().split(",");
+            groups.forEach(function(groupId) {
+                assignments.push({
+                    code: item.code,
+                    note: item.note || "",
+                    old_guest: item.guest || 0,
+                    new_guest: parseInt(groupId) + 1, // Group index 0 corresponds to Guest 1
+                    quantity: 1
+                });
+            });
+        }
+    });
+
+    if (assignments.length === 0) {
+        alert("No items assigned to groups.");
+        return;
+    }
+
+    // Determine correct site URL
+    var ajaxUrl = "";
+    if (typeof site_url !== 'undefined' && site_url) {
+        ajaxUrl = site_url;
+    } else if (typeof siteUrl !== 'undefined' && siteUrl) {
+        ajaxUrl = siteUrl;
+    }
+
+    // Ensure trailing slash for ajaxUrl if it's not empty
+    if (ajaxUrl && ajaxUrl.length > 0 && ajaxUrl.substr(-1) !== '/') {
+        ajaxUrl += '/';
+    }
+
+    $.ajax({
+        url: ajaxUrl + "loading",
+        type: "post",
+        cache: false,
+        data: {
+            type: "update_guest_assignments",
+            order_time: typeof time_order !== 'undefined' ? time_order : 0,
+            assignments: assignments
+        },
+        success: function(res) {
+            if (res.indexOf("success") > -1) {
+                alert("Groups saved successfully!");
+                location.reload(); // Reload to reflect changes
+            } else {
+                alert("Error saving groups: " + res);
+            }
+        },
+        error: function(xhr, status, error) {
+            alert("Connection error occurred while saving groups. (Status: " + status + ", Error: " + error + ")");
+        }
+    });
 }
 
 function buildItemList() {
@@ -337,9 +397,10 @@ if (max_guest > 0) {
 }
 console.log(record_item_list)
 guest_list_array.forEach(function (guest) {
-    $("#groupList .table_group:nth-child(" + guest.guest + ")").click()
-    for (let j = 0; j < guest.quantity_item; j++) {
-        $("#record_list a.group" + guest.index).eq(0).click()
+    if (guest.guest > 0) {
+        $("#groupList .table_group:nth-child(" + guest.guest + ")").click()
+        for (let j = 0; j < guest.quantity_item; j++) {
+            $("#record_list a.group" + guest.index).eq(0).click()
+        }
     }
-
 })

@@ -2246,7 +2246,7 @@ class Loading extends MY_Controller
             case 'format_copy_file':
 
                 $this->load->helper("xml");
-                $subdomain = getSubDomain();
+                $subdomain = $this->getSubDomain();
                 // for online
                 if ($subdomain)
                     $subdomain .= '/';
@@ -2507,7 +2507,7 @@ class Loading extends MY_Controller
                             $max_quatity = intval($item->quantity);
                             $amount_remain = $max_quatity - $item['quantity_paid'];
                             if ($amount_remain > 0 && $item->price > 0) {
-                                $return_data[] = array($item->name, $item->price,  strval($amount_remain), $item['note']);
+                                $return_data[] = array(strval($item->name), strval($item->price), strval($amount_remain), strval($item['note']), strval($item['guest']), strval($item->code));
                             }
                         }
                         break;
@@ -3627,27 +3627,43 @@ class Loading extends MY_Controller
                                         var guest_list = [];
                                 </script>";
 
-                    $index = -1;
-                    foreach ($orders->children() as $item):
-                        $index++;
+                    $item_array = array();
+                    $xml_index = -1;
+                    foreach ($orders->children() as $item) {
+                        $xml_index++;
+                        $item_array[] = array('item' => $item, 'xml_index' => $xml_index);
+                    }
+
+                    // Sort by guest number (0 = Shared Item comes first, then Guest 1, Guest 2, etc.)
+                    usort($item_array, function($a, $b) {
+                        $guest_a = isset($a['item']['guest']) ? intval($a['item']['guest']) : 0;
+                        $guest_b = isset($b['item']['guest']) ? intval($b['item']['guest']) : 0;
+                        if ($guest_a == $guest_b) {
+                            return $a['xml_index'] - $b['xml_index'];
+                        }
+                        return $guest_a - $guest_b;
+                    });
+
+                    $display_index = -1;
+                    foreach ($item_array as $item_data):
+                        $item = $item_data['item'];
+                        $display_index++;
+                        
                         if (floatval($item->price) == 0)
                             continue;
 
+                        $quantity = intval($item->quantity) - intval($item['quantity_paid']);
+                        if ($quantity < 0)
+                            $quantity = 0;
+
                         // for guest
                         if (strlen($item['guest']) > 0) {
-                            $guest_list = explode(',', $item['guest']);
-                            foreach ($guest_list as $guest) {
-                                echo "<script>guest_list.push('{$index}:{$guest}');</script>";
-                            }
+                            $guest_number = $item['guest'];
+                            echo "<script>guest_list.push('{$display_index}:{$guest_number}:{$quantity}');</script>";
                         }
 
                         $price = 0;
                         $subtotal = 0;
-
-                        $quantity = intval($item->quantity) - intval($item['quantity_paid']);
-
-                        if ($quantity < 0)
-                            $quantity = 0;
 
                         $subtotal = $quantity * floatval($item->price);
                         $total += $subtotal;
@@ -3656,7 +3672,14 @@ class Loading extends MY_Controller
                         $random = 0;
                         $class = ' handRow ';
 
-                        $note = (strlen($item['note']) > 0) ? "<span style='font-style:italic;font-weight:bolder;'> (" . $item['note'] . ")</span>" : "";
+                        $guest_text = "";
+                        if (isset($item['guest']) && intval($item['guest']) > 0) {
+                            $guest_text = " - <span style='color:blue;'>Guest " . $item['guest'] . "</span>";
+                        }
+                        
+                        $note_text = (strlen($item['note']) > 0) ? " - " . $item['note'] : "";
+                        $full_note = $note_text . $guest_text;
+                        $note = (strlen($full_note) > 0) ? "<span style='font-style:italic;font-weight:bolder;'> (" . ltrim($full_note, ' - ') . ")</span>" : "";
 
 
                         if ($quantity > 1) {
@@ -3702,17 +3725,17 @@ class Loading extends MY_Controller
 										existed = false;
 										iCount = record_item_list.length; 	
 										if(iCount == 0)
-											record_item_list.push({name:'" . (substr($item->name . $note, 0, 18)) . "', quantity:1, price:$item->price, groupList:''  }) 
+											record_item_list.push({code:'" . $item->code . "', note:'" . $this->cleanString($item['note']) . "', guest:'" . (isset($item['guest']) ? $item['guest'] : 0) . "', name:'" . (substr($item->name . $note, 0, 18)) . "', quantity:1, price:$item->price, groupList:''  }) 
 										else{	
-											for( var i = 0; i < iCount; i++){ 
-												if( record_item_list[i].name == '" . (substr($item->name . $note, 0, 18)) . "' ){ 
-													record_item_list[i].quantity +=1; 
-													existed = true;													
-													break;
-												}
+										for( var i = 0; i < iCount; i++){ 
+											if( record_item_list[i].name == '" . (substr($item->name . $note, 0, 18)) . "' && record_item_list[i].code == '" . $item->code . "' && record_item_list[i].note == '" . $this->cleanString($item['note']) . "' ){ 
+												record_item_list[i].quantity +=1; 
+												existed = true;													
+												break;
 											}
-											if(!existed)
-												record_item_list.push({name:'" . (substr($item->name . $note, 0, 18)) . "', quantity:1, price:$item->price, groupList:''  }) 
+										}
+										if(!existed)
+											record_item_list.push({code:'" . $item->code . "', note:'" . $this->cleanString($item['note']) . "', guest:'" . (isset($item['guest']) ? $item['guest'] : 0) . "', name:'" . (substr($item->name . $note, 0, 18)) . "', quantity:1, price:$item->price, groupList:''  }) 
 										}	 
 									</script>";
                         }
@@ -4771,6 +4794,89 @@ TESTING;
 
                 break;
 
+            case 'update_guest_assignments':
+                $file = $this->input->post('xml_file');
+                if (empty($file)) {
+                    $subdomain = $this->getSubDomain();
+                    if ($subdomain) $subdomain .= '/';
+                    $file = "./assets/xml/{$subdomain}temp_xml.xml";
+                }
+
+                $order_time = trim($this->input->post('order_time'));
+                $assignments = $this->input->post('assignments');
+
+                if (empty($assignments) || empty($order_time)) {
+                    echo "error: Missing data";
+                    break;
+                }
+
+                $xml_path = $file;
+                $xml = $this->openXml($xml_path);
+                if ($xml === null) {
+                    echo "error: File not found";
+                    break;
+                }
+
+                $updated = false;
+                if ($assignments && is_array($assignments)) {
+                    foreach ($assignments as $asn) {
+                        if (isset($asn['code'])) {
+                            $code = (string)$asn['code'];
+                            $old_guest = (string)$asn['old_guest'];
+                            $new_guest = (string)$asn['new_guest'];
+                            $note = isset($asn['note']) ? $this->cleanString($asn['note']) : "";
+
+                            foreach ($xml->children() as $orders) {
+                                // Kiểm tra cả đơn hàng gốc (time) và các đơn hàng bổ sung (addon)
+                                if (
+                                    (string)$orders['time'] == $order_time || 
+                                    (string)$orders['addon'] == $order_time
+                                ) {
+                                    foreach ($orders->items as $item) {
+                                        if (
+                                            (string)$item->code == $code &&
+                                            $this->cleanString((string)$item['note']) == $note &&
+                                            (string)$item['guest'] == $old_guest
+                                        ) {
+                                            $qty = intval($item->quantity);
+                                            if ($qty > 1) {
+                                                // Tách 1 đơn vị sang guest mới
+                                                $item->quantity = $qty - 1;
+                                                
+                                                $newItem = $orders->addChild('items');
+                                                // Copy attributes
+                                                foreach ($item->attributes() as $attr_name => $attr_value) {
+                                                    $newItem->addAttribute($attr_name, (string)$attr_value);
+                                                }
+                                                // Copy child nodes
+                                                foreach ($item->children() as $child_name => $child_val) {
+                                                    if ($child_name != 'quantity') {
+                                                        $newItem->addChild($child_name, (string)$child_val);
+                                                    }
+                                                }
+                                                $newItem->addChild('quantity', '1');
+                                                $newItem['guest'] = $new_guest;
+                                            } else {
+                                                $item['guest'] = $new_guest;
+                                            }
+                                            $updated = true;
+                                            break; // Chỉ di chuyển 1 món mỗi lần
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                if ($updated) {
+                    $this->writeFile($xml->asXML(), $xml_path);
+                    echo "success";
+                } else {
+                    echo "no_change";
+                }
+                break;
+
             case 'save_cart':
 
                 $this->load->helper("xml");
@@ -4924,12 +5030,19 @@ TESTING;
                         $note = $this->cleanString($price_and_note[1]);
                     }
 
-                    // Check if item already exists
+                    // Split color, category and guest_number
+                    $part_detail = explode('___', $price_and_note[0]);
+                    $color = $part_detail[0];
+                    $category = $part_detail[1];
+                    $guest_number = (isset($part_detail[2])) ? $part_detail[2] : 0;
+
+                    // Check if item already exists for the SAME guest
                     $is_exist = false;
                     foreach ($orders as $row) {
                         if (
                             strcmp($row->code, $split[0]) == 0 &&
-                            strcmp($row['note'], $note) == 0
+                            strcmp($row['note'], $note) == 0 &&
+                            strcmp($row['guest'], $guest_number) == 0
                         ) {
                             $row->quantity += $cart_value[$key];
                             $is_exist = true;
@@ -4950,16 +5063,15 @@ TESTING;
                         $items->addAttribute('note', '');
                     }
 
+                    $items->addAttribute('guest', $guest_number);
                     $items->addAttribute('addon', 1);
                     $items->addchild('code', $split[0]);
                     $items->addchild('name', $this->cleanString($split[1]));
                     $items->addchild('price', $split[2]);
                     $items->addchild('quantity', $cart_value[$key]);
 
-                    // Split color and quantity
-                    $part_detail = explode('___', $price_and_note[0]);
-                    $items->addchild('color', $part_detail[0]);
-                    $items->addchild('category', $part_detail[1]);
+                    $items->addchild('color', $color);
+                    $items->addchild('category', $category);
                 }
 
                 // Save the updated XML with proper file path

@@ -40,7 +40,8 @@ var guest_active = 0; // Default to 0 for Shared Item
 var guest_count = 0; // Track number of guests created
 var show_move_item_button = false; // Track whether to show Move Item button
 var selectedItemsToMove = []; // Track selected items for moving between guests
-
+var existing_order_items = {}; // Lưu trữ mã HTML các món ăn cũ theo khách
+var guest_assignments_changed = false; // Theo dõi nếu có sự thay đổi客 vị của món cũ
 var cartLength = 0;
 
 // Helper functions for cart_combo
@@ -58,27 +59,27 @@ function generateOrderItemId() {
 
 // Parse item string from old format to extract info
 function parseItemString(itemString) {
-    const parts = itemString.split(note_delimiter);
-    const mainPart = parts[0];
-    const notePart = parts[1] || "";
+    var parts = itemString.split(note_delimiter);
+    var mainPart = parts[0];
+    var notePart = parts[1] || "";
 
-    const mainParts = mainPart.split(": ");
+    var mainParts = mainPart.split(": ");
     if (mainParts.length < 4) {
         console.error("Invalid item string format:", itemString);
         return null;
     }
 
-    const code = mainParts[0];
-    const name = mainParts[1];
-    const price = parseFloat(mainParts[2]);
-    const colorAndGroup = mainParts[3];
+    var code = mainParts[0];
+    var name = mainParts[1];
+    var price = parseFloat(mainParts[2]);
+    var colorAndGroup = mainParts[3];
 
     // Extract color and group from colorAndGroup
-    let color = "#ffffff";
-    let group = "Default";
+    var color = "#ffffff";
+    var group = "Default";
 
     if (colorAndGroup.includes("___")) {
-        const colorGroupParts = colorAndGroup.split("___");
+        var colorGroupParts = colorAndGroup.split("___");
         color = colorGroupParts[0];
         group = colorGroupParts[1] || "Default";
     } else {
@@ -97,10 +98,10 @@ function parseItemString(itemString) {
 
 // Convert cart_combo to total cart length
 function getCartLength() {
-    let total = 0;
-    for (let combo of cart_combo) {
-        for (let item of combo.combo_items) {
-            for (let guest of item.guests) {
+    var total = 0;
+    for (var combo of cart_combo) {
+        for (var item of combo.combo_items) {
+            for (var guest of item.guests) {
                 total += guest.guest_quantity;
             }
         }
@@ -130,8 +131,8 @@ function updateGuestDisplay() {
 
 // Update the active guest indicator in the subtotal section
 function updateActiveGuestIndicator() {
-    let activeGuestTitle = getGuestTitle(guest_active);
-    let indicator = $(".subtotal-section .active-guest-indicator");
+    var activeGuestTitle = getGuestTitle(guest_active);
+    var indicator = $(".subtotal-section .active-guest-indicator");
     if (indicator.length > 0) {
         indicator.html(
             "New items will be added to: <strong style='color:" +
@@ -147,13 +148,25 @@ function updateActiveGuestIndicator() {
 window.selectGuest = function (guestNumber) {
     guest_active = guestNumber;
 
-    // Update all guest headers to show correct active state
-    $(".guest-header").each(function () {
-        let headerGuestNumber = parseInt($(this).attr("onclick").match(/\d+/)[0]);
-        if (headerGuestNumber === guestNumber) {
-            $(this).css("background-color", "#007bff"); // Blue for active
-        } else {
-            $(this).css("background-color", "#47814bff"); // Dark gray for inactive
+    // Update all guest sections and headers for active state
+    $(".guest-section").each(function () {
+        var header = $(this).find(".guest-header");
+        var headerOnClick = header.attr("onclick") || "";
+        var match = headerOnClick.match(/\d+/);
+        
+        if (match) {
+            var headerGuestNumber = parseInt(match[0]);
+            if (headerGuestNumber === guestNumber) {
+                // Active Tab: Brighter Teal background + Blue border
+                header.css("background-color", "#00695c"); 
+                $(this).css("border", "3px solid #007bff");
+                $(this).css("transform", "scale(1.01)");
+            } else {
+                // Inactive Tab: Deep Teal background + Standard border
+                header.css("background-color", "#004d40");
+                $(this).css("border", "1px solid #004d40");
+                $(this).css("transform", "scale(1)");
+            }
         }
     });
 
@@ -161,7 +174,7 @@ window.selectGuest = function (guestNumber) {
     updateActiveGuestIndicator();
 
     // Show notification
-    let guestTitle = getGuestTitle(guestNumber);
+    var guestTitle = getGuestTitle(guestNumber);
     console.log(
         "Selected guest: " + guestTitle + " (Guest number: " + guestNumber + ")"
     );
@@ -179,70 +192,100 @@ function getGuestTitle(guestNumber) {
 // Create tabbed cart interface
 function createTabbedCartInterface(guestItems, guestTotals) {
     // Create array of all guests from 0 to guest_count
-    let allGuestNumbers = [];
-    for (let i = 0; i <= guest_count; i++) {
+    var allGuestNumbers = [];
+    for (var i = 0; i <= guest_count; i++) {
         allGuestNumbers.push(i);
     }
 
     // Also include any guests that have items but might be higher than guest_count
-    let existingGuestNumbers = Object.keys(guestItems).map(Number);
-    existingGuestNumbers.forEach((num) => {
+    var existingGuestNumbers = Object.keys(guestItems).map(Number);
+    existingGuestNumbers.forEach(function(num) {
+        if (!allGuestNumbers.includes(num)) {
+            allGuestNumbers.push(num);
+        }
+    });
+
+    // Also include any guests from existing_order_items
+    var orderGuestNumbers = Object.keys(existing_order_items).map(Number);
+    orderGuestNumbers.forEach(function(num) {
         if (!allGuestNumbers.includes(num)) {
             allGuestNumbers.push(num);
         }
     });
 
     // Sort the array
-    allGuestNumbers.sort((a, b) => a - b);
+    allGuestNumbers.sort(function(a, b) { return a - b; });
 
     if (allGuestNumbers.length === 0) {
         return "<div style='text-align:center;padding:20px;color:#666;'>No items in cart</div>";
     }
 
-    let str =
-        "<div class='guest-sections-container' style='margin-bottom:10px;line-height:0.6em;'>";
+    var str =
+        "<div class='guest-sections-container' style='margin-bottom:10px;line-height:normal;'>";
 
     // Create separate sections for each guest
-    allGuestNumbers.forEach((guestNumber) => {
-        let guestTitle = getGuestTitle(guestNumber);
-        let guestTotal = guestTotals[guestNumber] || 0;
-        let items = guestItems[guestNumber] || [];
-        let isActive = guestNumber === guest_active;
+    allGuestNumbers.forEach(function(guestNumber) {
+        var guestTitle = getGuestTitle(guestNumber);
+        var guestTotal = guestTotals[guestNumber] || 0;
+        var items = guestItems[guestNumber] || [];
+        var isActive = guestNumber === guest_active;
 
-        // Guest tab/header
-        str += "<div class='guest-section' style='margin-bottom:15px;'>";
+        // Guest tab/header - Deep Teal background, White text
+        var headerBg = isActive ? "#00695c" : "#004d40";
+        var sectionBorder = isActive ? "3px solid #007bff" : "1px solid #004d40";
+
+        str += "<div class='guest-section' style='margin-bottom:15px; border:" + sectionBorder + "; border-radius:8px; overflow:hidden; transition:all 0.3s ease;'>";
         str +=
             "<div class='guest-header' onclick='selectGuest(" +
             guestNumber +
             ")' " +
-            "style='background-color:" +
-            (isActive ? "#007bff" : "#47814bff") +
-            ";color:white;padding:12px 15px;border-radius:8px 8px 0 0;cursor:pointer;font-weight:bold;font-size:1.1em;text-align:center;transition:all 0.3s ease;'>" +
+            "style='background-color:" + headerBg + "; color:white; padding:12px 15px; cursor:pointer; font-weight:bold; font-size:1.1em; text-align:center; transition:all 0.3s ease;'>" +
             guestTitle +
             " - $" +
             guestTotal.toFixed(2) +
             "</div>";
 
-        // Guest items (always visible)
+        // Guest items area - Light Gray background
+        str +=
+            "<div class='guest-items' style='background-color:#f0f0f0; padding:10px;'>";
+        
+        // Add new items (White background)
         if (items.length > 0) {
-            str +=
-                "<div class='guest-items' style='background-color:" +
-                getGuestBackgroundColor(guestNumber) +
-                ";padding:10px;border-radius:0 0 8px 8px;'>";
-            // Add each item directly without extra container wrapper
-            items.forEach((item) => {
+            items.forEach(function(item) {
                 str += item.html;
             });
-            str += "</div>";
-        } else {
-            // Empty guest section with minimal height
-            str +=
-                "<div class='guest-items' style='background-color:" +
-                getGuestBackgroundColor(guestNumber) +
-                ";padding:5px;border-radius:0 0 8px 8px;min-height:20px;'></div>";
         }
 
-        str += "</div>";
+        // Add existing items (Gray background)
+        if (existing_order_items[guestNumber] && existing_order_items[guestNumber].length > 0) {
+            existing_order_items[guestNumber].forEach(function(item) {
+                var noteHtml = "";
+                if (item.note && item.note.length > 2) {
+                    noteHtml = "<br/><div style='font-size:0.65em;padding-top:2px;'>" + item.note.replace(/, /g, "<br/>").replace(/,/g, "<br/>") + "</div>";
+                }
+
+                str +=
+                    "<div class='existing-item' style='padding:12px; margin-bottom:8px; border-radius:10px; background-color:#d3d3d3; border:1px solid #bcbcbc; box-shadow:inset 0 1px 3px rgba(0,0,0,0.1);'>" +
+                    "<div style='display:flex; justify-content:space-between; align-items:center;'>" +
+                    "<div style='flex:1;'>" +
+                    "<div style='font-weight:bold; color:#333; font-size:1.1em;'>" + item.name + "</div>" +
+                    noteHtml +
+                    "</div>" +
+                    "<div style='background-color:rgba(0,0,0,0.05); padding:4px 10px; border-radius:15px; font-weight:bold; color:#333; font-size:1em; border:1px solid rgba(0,0,0,0.1);'>" +
+                    item.quantity + " x $" + item.price +
+                    "</div>" +
+                    "</div>" +
+                    "</div>";
+            });
+        }
+        
+        if (items.length === 0 && (!existing_order_items[guestNumber] || existing_order_items[guestNumber].length === 0)) {
+            str += "<div style='text-align:center; color:#999; font-style:italic; padding:10px;'>No items</div>";
+        }
+
+        str += "</div>"; // End guest-items
+
+        str += "</div>"; // End guest-section
     });
 
     str += "</div>";
@@ -252,7 +295,7 @@ function createTabbedCartInterface(guestItems, guestTotals) {
 
 // Get background color for guest
 function getGuestBackgroundColor(guestNumber) {
-    const colors = {
+    var colors = {
         0: "#495057", // Dark Gray for Shared Item
         1: "#0056b3", // Dark Blue for Guest 1
         2: "#1e7e34", // Dark Green for Guest 2
@@ -282,18 +325,18 @@ function initializeGuestTabs() {
         $(this).parent().addClass("active");
 
         // Show corresponding tab pane
-        let target = $(this).attr("href");
+        var target = $(this).attr("href");
         $(target).addClass("active");
 
         // Set the active guest based on the tab clicked
-        let guestNumber = parseInt(target.replace("#guest", ""));
+        var guestNumber = parseInt(target.replace("#guest", ""));
         guest_active = guestNumber;
 
         // Refresh the subtotal section to update the active guest indicator
         updateActiveGuestIndicator();
 
         // Show notification about guest selection
-        let guestTitle = getGuestTitle(guestNumber);
+        var guestTitle = getGuestTitle(guestNumber);
         console.log(
             "Selected guest: " + guestTitle + " (Guest number: " + guestNumber + ")"
         );
@@ -301,57 +344,57 @@ function initializeGuestTabs() {
 
     // Add some CSS for better guest section styling
     if (!$("#guest-sections-css").length) {
-        $("head").append(`
-			<style id="guest-sections-css">
-				.guest-sections-container {
-					margin-bottom: 20px;
-				}
-				.guest-section {
-					margin-bottom: 15px;
-				}
-				.guest-header {
-					transition: all 0.3s ease;
-					box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-				}
-				.guest-header:hover {
-					transform: translateY(-2px);
-					box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-				}
-				.guest-items {
-					box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-					overflow: hidden;
-				}
-				.cart-item {
-					transition: all 0.2s ease;
-					display: block !important;
-					float: none !important;
-					clear: both !important;
-					width: 100% !important;
-					box-sizing: border-box !important;
-				}
-				.cart-item:hover {
-					transform: translateX(5px);
-					box-shadow: 0 4px 8px rgba(0,0,0,0.15);
-				}
-				.guest-items::after {
-					content: "";
-					display: table;
-					clear: both;
-				}
-			</style>
-		`);
+        $("head").append(
+            "<style id='guest-sections-css'>" +
+                ".guest-sections-container {" +
+                "    margin-bottom: 20px;" +
+                "}" +
+                ".guest-section {" +
+                "    margin-bottom: 15px;" +
+                "}" +
+                ".guest-header {" +
+                "    transition: all 0.3s ease;" +
+                "    box-shadow: 0 2px 4px rgba(0,0,0,0.1);" +
+                "}" +
+                ".guest-header:hover {" +
+                "    transform: translateY(-2px);" +
+                "    box-shadow: 0 4px 8px rgba(0,0,0,0.2);" +
+                "}" +
+                ".guest-items {" +
+                "    box-shadow: 0 2px 4px rgba(0,0,0,0.1);" +
+                "    overflow: hidden;" +
+                "}" +
+                ".cart-item {" +
+                "    transition: all 0.2s ease;" +
+                "    display: block !important;" +
+                "    float: none !important;" +
+                "    clear: both !important;" +
+                "    width: 100% !important;" +
+                "    box-sizing: border-box !important;" +
+                "}" +
+                ".cart-item:hover {" +
+                "    transform: translateX(5px);" +
+                "    box-shadow: 0 4px 8px rgba(0,0,0,0.15);" +
+                "}" +
+                ".guest-items::after {" +
+                "    content: '';" +
+                "    display: table;" +
+                "    clear: both;" +
+                "}" +
+            "</style>"
+        );
     }
 }
 
 // Find item in cart_combo by matching criteria
 function findItemInCart(itemString) {
-    const parsed = parseItemString(itemString);
+    var parsed = parseItemString(itemString);
     if (!parsed) return null;
 
-    for (let comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
-        const combo = cart_combo[comboIndex];
-        for (let itemIndex = 0; itemIndex < combo.combo_items.length; itemIndex++) {
-            const item = combo.combo_items[itemIndex];
+    for (var comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
+        var combo = cart_combo[comboIndex];
+        for (var itemIndex = 0; itemIndex < combo.combo_items.length; itemIndex++) {
+            var item = combo.combo_items[itemIndex];
             if (
                 item.id_item === parsed.code &&
                 item.name_item === parsed.name &&
@@ -370,22 +413,22 @@ function findItemInCart(itemString) {
 
 // Convert cart_combo to legacy cart_key and cart_value format for compatibility
 function convertCartComboToLegacy() {
-    let cart_key = [];
-    let cart_value = [];
+    var cart_key = [];
+    var cart_value = [];
 
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 // Calculate total price including extra options
-                let itemPrice = cartItem.price_item;
-                let extraPrice = 0;
-                for (let option of guest.extra_options) {
+                var itemPrice = cartItem.price_item;
+                var extraPrice = 0;
+                for (var option of guest.extra_options) {
                     extraPrice += option.price;
                 }
-                let totalItemPrice = itemPrice + extraPrice;
+                var totalItemPrice = itemPrice + extraPrice;
 
                 // Create item string in old format
-                let itemString =
+                var itemString =
                     cartItem.id_item +
                     ": " +
                     cartItem.name_item +
@@ -394,7 +437,9 @@ function convertCartComboToLegacy() {
                     ": " +
                     cartItem.color +
                     "___" +
-                    cartItem.group;
+                    cartItem.group +
+                    "___" +
+                    guest.guest_number;
                 if (guest.note) {
                     itemString += note_delimiter + guest.note;
                 }
@@ -410,22 +455,22 @@ function convertCartComboToLegacy() {
 
 // Convert cart_combo data to legacy format (for offline sync)
 function convertCartComboToLegacyFromData(cart_combo_data) {
-    let cart_key = [];
-    let cart_value = [];
+    var cart_key = [];
+    var cart_value = [];
 
-    for (let combo of cart_combo_data) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo_data) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 // Calculate total price including extra options
-                let itemPrice = cartItem.price_item;
-                let extraPrice = 0;
-                for (let option of guest.extra_options) {
+                var itemPrice = cartItem.price_item;
+                var extraPrice = 0;
+                for (var option of guest.extra_options) {
                     extraPrice += option.price;
                 }
-                let totalItemPrice = itemPrice + extraPrice;
+                var totalItemPrice = itemPrice + extraPrice;
 
                 // Create item string in old format
-                let itemString =
+                var itemString =
                     cartItem.id_item +
                     ": " +
                     cartItem.name_item +
@@ -434,7 +479,9 @@ function convertCartComboToLegacyFromData(cart_combo_data) {
                     ": " +
                     cartItem.color +
                     "___" +
-                    cartItem.group;
+                    cartItem.group +
+                    "___" +
+                    guest.guest_number;
                 if (guest.note) {
                     itemString += "__note__" + guest.note;
                 }
@@ -572,7 +619,7 @@ $(".virtual_keyboard").click(function () {
 });
 
 window.extraNoteFood = function (ele) {
-    let val = $(ele).is(":checked");
+    var val = $(ele).is(":checked");
     status_extra_note_food = val;
 };
 
@@ -601,25 +648,25 @@ window.check_hold_order = function (element) {
 // New check_hold_order function for cart_combo structure
 window.check_hold_order_combo = function (element) {
     // Get itemIndex from the element's data or calculate it
-    const listItem = $(element).closest("li");
-    const itemIndex = $("#cartID li").index(listItem);
+    var listItem = $(element).closest("li");
+    var itemIndex = $("#cartID li").index(listItem);
 
-    let currentPos = 0;
-    let found = false;
-    let itemString = "";
+    var currentPos = 0;
+    var found = false;
+    var itemString = "";
 
     // Find the item at the specified index and create item string
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 if (currentPos === itemIndex) {
                     // Calculate total price including extra options
-                    let itemPrice = cartItem.price_item;
-                    let extraPrice = 0;
-                    for (let option of guest.extra_options) {
+                    var itemPrice = cartItem.price_item;
+                    var extraPrice = 0;
+                    for (var option of guest.extra_options) {
                         extraPrice += option.price;
                     }
-                    let totalItemPrice = itemPrice + extraPrice;
+                    var totalItemPrice = itemPrice + extraPrice;
 
                     itemString =
                         cartItem.id_item +
@@ -724,11 +771,11 @@ window.multiSelect = function () {
 };
 
 window.addFoodMoney = function (ele) {
-    let first_input_val = $(ele).val();
+    var first_input_val = $(ele).val();
 
-    let second_input_val = $(ele).parent().find("input").eq(0);
+    var second_input_val = $(ele).parent().find("input").eq(0);
 
-    let add_comma = second_input_val.val().length < 1 ? "" : ", ";
+    var add_comma = second_input_val.val().length < 1 ? "" : ", ";
 
     $(second_input_val)
         .val(second_input_val.val() + add_comma + first_input_val)
@@ -738,15 +785,15 @@ window.addFoodMoney = function (ele) {
 window.submitFoodNote = function (ele) {
     if (cart_combo.length == 0) return;
 
-    let second_input_val = $(ele).parent().find("input").eq(0);
-    let extra_note = second_input_val.val();
+    var second_input_val = $(ele).parent().find("input").eq(0);
+    var extra_note = second_input_val.val();
 
     // Get the last added item
     if (cart_combo.length > 0) {
-        const lastCombo = cart_combo[cart_combo.length - 1];
+        var lastCombo = cart_combo[cart_combo.length - 1];
         if (lastCombo.combo_items.length > 0) {
-            const lastItem = lastCombo.combo_items[lastCombo.combo_items.length - 1];
-            const lastGuest = lastItem.guests[lastItem.guests.length - 1];
+            var lastItem = lastCombo.combo_items[lastCombo.combo_items.length - 1];
+            var lastGuest = lastItem.guests[lastItem.guests.length - 1];
 
             // do more detail at note
             var note_parts = extra_note.split(", ");
@@ -761,8 +808,8 @@ window.submitFoodNote = function (ele) {
                         // split each part
                         var partDetail = note_parts[j].split(":");
                         if (partDetail[1].length > 2) {
-                            const priceDetail = parseFloat(partDetail[0].split("$")[1]);
-                            const titleDetail =
+                            var priceDetail = parseFloat(partDetail[0].split("$")[1]);
+                            var titleDetail =
                                 "Add " +
                                 partDetail[1].trim() +
                                 " for(" +
@@ -917,16 +964,16 @@ $(".showMorePrint").on("click", function () {
     var subTotal = 0;
 
     // Loop through cart_combo instead of cart_key/cart_value
-    for (let combo of cart_combo) {
-        for (let item of combo.combo_items) {
-            for (let guest of item.guests) {
+    for (var combo of cart_combo) {
+        for (var item of combo.combo_items) {
+            for (var guest of item.guests) {
                 food_name = item.name_item;
                 food_cost = item.price_item;
                 food_val = guest.guest_quantity;
 
                 // Calculate total price including extra options
-                let totalPrice = food_cost;
-                for (let option of guest.extra_options) {
+                var totalPrice = food_cost;
+                for (var option of guest.extra_options) {
                     totalPrice += option.price;
                 }
 
@@ -1020,9 +1067,9 @@ $("#showMoreAdd").click(function () {
 });
 
 window.on_off_submit = function () {
-    if (cart_combo.length < 1) {
+    var hasExisting = Object.keys(existing_order_items).length > 0;
+    if (cart_combo.length < 1 && !hasExisting) {
         $("#getTable").hide();
-        //alert(cart_combo.length)
     } else $("#getTable").show();
 };
 
@@ -1053,7 +1100,7 @@ $("#search_input")
 window.checkup = function (e) {
     if (isShift) return;
 
-    let value = e.target.value.trim();
+    var value = e.target.value.trim();
 
     if (value.toLowerCase().indexOf("add") == 2 && value.length == 6) {
         if (!isNaN(value.charAt(5))) {
@@ -1068,7 +1115,7 @@ $("#search_button").click(function () {
     // #food name : add # of food name
     // food name or food code
 
-    let extra_job = false;
+    var extra_job = false;
 
     // work for ==
     if (self == top) {
@@ -1081,9 +1128,9 @@ $("#search_button").click(function () {
 
     if (order_number.length < 2) return;
 
-    let element_list = [];
+    var element_list = [];
 
-    let split_character = ".";
+    var split_character = ".";
 
     if (order_number.indexOf(split_character) >= 2) {
         element_list = order_number.split(split_character);
@@ -1116,17 +1163,17 @@ $("#search_button").click(function () {
         } else {
             // for post to table or togo
             if (order_number.indexOf("==") == 0 && extra_job) {
-                let string = order_number.slice("2");
+                var string = order_number.slice("2");
 
                 parts = string.split(":");
                 if (parts.length == 2) {
-                    let kind = parts[0].trim().toLowerCase();
+                    var kind = parts[0].trim().toLowerCase();
 
                     switch (kind) {
                         case "table":
                         case "tb":
                             if (parseInt(parts[1]) > 0) {
-                                let table_number = parseInt(parts[1]);
+                                var table_number = parseInt(parts[1]);
                                 package_input = "dine--" + table_number;
                             }
                             break;
@@ -1142,9 +1189,9 @@ $("#search_button").click(function () {
                                 kind.includes("dd")
                             ) {
                                 if (parts[1].length > 1) {
-                                    let deliver_name = parts[1].trim().toLowerCase();
-                                    let firstLetter = deliver_name.charAt(0).toUpperCase();
-                                    let remain = deliver_name.slice(1);
+                                    var deliver_name = parts[1].trim().toLowerCase();
+                                    var firstLetter = deliver_name.charAt(0).toUpperCase();
+                                    var remain = deliver_name.slice(1);
                                     deliver_name = firstLetter + remain;
 
                                     kind =
@@ -1186,7 +1233,7 @@ $("#search_button").click(function () {
         }
         // get list table to add
 
-        let count = 1;
+        var count = 1;
 
         // split number and name as 2P3
         if (parseInt(order_number) > 0) {
@@ -1195,8 +1242,8 @@ $("#search_button").click(function () {
         }
 
         if (price_item_list[order_number] === undefined) {
-            let error = true;
-            for (const item_name in price_item_list) {
+            var error = true;
+            for (var item_name in price_item_list) {
                 if (
                     price_item_list[item_name]
                         .toLowerCase()
@@ -1478,6 +1525,7 @@ window.clearData = function (ignore_data = false) {
         // Reset guest information
         guest_count = 0;
         guest_active = 0; // Reset to Shared Item
+        existing_order_items = {}; // Clear existing items when clearing data
     }
 
     currentElement = "";
@@ -1528,16 +1576,16 @@ window.addItemToCart = function (element) {
 };
 
 window.addItem = function (item, quantity, extraNoteMoneyPosition = -1) {
-    const parsed = parseItemString(item);
+    var parsed = parseItemString(item);
     if (!parsed) {
         console.error("Cannot parse item string:", item);
         return;
     }
 
     // Try to find existing item in cart_combo
-    let found = false;
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
+    var found = false;
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
             if (
                 cartItem.id_item === parsed.code &&
                 cartItem.name_item === parsed.name &&
@@ -1545,7 +1593,7 @@ window.addItem = function (item, quantity, extraNoteMoneyPosition = -1) {
             ) {
                 // Add to existing guest or create new guest
                 if (cartItem.guests.length > 0) {
-                    const lastGuest = cartItem.guests[cartItem.guests.length - 1];
+                    var lastGuest = cartItem.guests[cartItem.guests.length - 1];
                     if (
                         lastGuest.note === parsed.note &&
                         lastGuest.guest_number === guest_active
@@ -1579,7 +1627,7 @@ window.addItem = function (item, quantity, extraNoteMoneyPosition = -1) {
 
     if (!found) {
         // Create new combo with new item
-        const newCombo = {
+        var newCombo = {
             id: generateComboId(),
             combo_items: [
                 {
@@ -1617,16 +1665,16 @@ window.addItem = function (item, quantity, extraNoteMoneyPosition = -1) {
 };
 
 window.deleteItem = function (item) {
-    const parsed = parseItemString(item);
+    var parsed = parseItemString(item);
     if (!parsed) {
         console.error("Cannot parse item string:", item);
         return;
     }
 
-    for (let comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
-        const combo = cart_combo[comboIndex];
-        for (let itemIndex = 0; itemIndex < combo.combo_items.length; itemIndex++) {
-            const cartItem = combo.combo_items[itemIndex];
+    for (var comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
+        var combo = cart_combo[comboIndex];
+        for (var itemIndex = 0; itemIndex < combo.combo_items.length; itemIndex++) {
+            var cartItem = combo.combo_items[itemIndex];
             if (
                 cartItem.id_item === parsed.code &&
                 cartItem.name_item === parsed.name &&
@@ -1634,11 +1682,11 @@ window.deleteItem = function (item) {
             ) {
                 // Find guest with matching note
                 for (
-                    let guestIndex = 0;
+                    var guestIndex = 0;
                     guestIndex < cartItem.guests.length;
                     guestIndex++
                 ) {
-                    const guest = cartItem.guests[guestIndex];
+                    var guest = cartItem.guests[guestIndex];
                     if (guest.note === parsed.note) {
                         if (guest.guest_quantity > 1) {
                             guest.guest_quantity -= 1;
@@ -1671,12 +1719,12 @@ window.updateCart = function (item, quantity, position) {
         deleteItem(item);
     } else {
         // Update quantity - need to find item by position in flat structure
-        let currentPos = 0;
-        let found = false;
+        var currentPos = 0;
+        var found = false;
 
-        for (let combo of cart_combo) {
-            for (let cartItem of combo.combo_items) {
-                for (let guest of cartItem.guests) {
+        for (var combo of cart_combo) {
+            for (var cartItem of combo.combo_items) {
+                for (var guest of cartItem.guests) {
                     if (currentPos === position) {
                         guest.guest_quantity = parseInt(quantity);
                         found = true;
@@ -1695,30 +1743,31 @@ window.updateCart = function (item, quantity, position) {
 };
 
 window.showCart = function () {
-    console.log("cart_combo:", cart_combo);
+    console.log("showCart called. cart_combo:", cart_combo);
+    console.log("existing_order_items:", existing_order_items);
     // clear note select list
     if (cartLength < 1) $("#minusItem").hide();
     else $("#minusItem").show();
 
     itemBoxSelected = [];
 
-    let cart_num = getCartLength();
+    var cart_num = getCartLength();
     cart_num = cart_num > 0 ? "(" + cart_num + ")" : "";
 
     $("#number-item").text(cart_num);
 
     var total = 0;
-    let itemIndex = 0;
+    var itemIndex = 0;
 
     // Group items by guest
-    let guestItems = {};
-    let guestTotals = {};
+    var guestItems = {};
+    var guestTotals = {};
 
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
-                let guestNumber = guest.guest_number || 0;
-                let guestTitle = getGuestTitle(guestNumber);
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
+                var guestNumber = guest.guest_number || 0;
+                var guestTitle = getGuestTitle(guestNumber);
 
                 // Initialize guest arrays if not exists
                 if (!guestItems[guestNumber]) {
@@ -1727,20 +1776,20 @@ window.showCart = function () {
                 }
 
                 // Calculate total price including extra options
-                let itemPrice = cartItem.price_item;
-                let extraPrice = 0;
-                for (let option of guest.extra_options) {
+                var itemPrice = cartItem.price_item;
+                var extraPrice = 0;
+                for (var option of guest.extra_options) {
                     extraPrice += option.price;
                 }
-                let totalItemPrice = itemPrice + extraPrice;
+                var totalItemPrice = itemPrice + extraPrice;
 
                 total += totalItemPrice * guest.guest_quantity;
                 guestTotals[guestNumber] += totalItemPrice * guest.guest_quantity;
 
-                let note_temp = guest.note ? guest.note.replaceAll(",", "<br>") : "";
+                var note_temp = guest.note ? guest.note.replaceAll(",", "<br>") : "";
 
                 // Create item string for compatibility with existing functions
-                let itemString =
+                var itemString =
                     cartItem.id_item +
                     ": " +
                     cartItem.name_item +
@@ -1753,7 +1802,7 @@ window.showCart = function () {
                 }
 
                 // Create item HTML with improved styling for colored backgrounds
-                let itemHtml =
+                var itemHtml =
                     "<div class='cart-item' style='background-color:rgba(255,255,255,0.95);margin-bottom:8px;border-radius:8px;padding:12px;box-shadow:0 2px 4px rgba(0,0,0,0.2);border:1px solid rgba(255,255,255,0.3);display:block;clear:both;'>" +
                     "<div style='display:flex;justify-content:space-between;align-items:center;'>" +
                     "<div style='flex:1;'>" +
@@ -1817,23 +1866,23 @@ window.showCart = function () {
     }
 
     // Create tabbed interface
-    let str = createTabbedCartInterface(guestItems, guestTotals);
+    var str = createTabbedCartInterface(guestItems, guestTotals);
 
     if (self != top && parent.page_title() == "cashier") {
         // offline in cashier
 
-        let dataInside = [];
+        var dataInside = [];
 
-        for (let combo of cart_combo) {
-            for (let cartItem of combo.combo_items) {
-                for (let guest of cartItem.guests) {
+        for (var combo of cart_combo) {
+            for (var cartItem of combo.combo_items) {
+                for (var guest of cartItem.guests) {
                     // Calculate total price including extra options
-                    let itemPrice = cartItem.price_item;
-                    let extraPrice = 0;
-                    for (let option of guest.extra_options) {
+                    var itemPrice = cartItem.price_item;
+                    var extraPrice = 0;
+                    for (var option of guest.extra_options) {
                         extraPrice += option.price;
                     }
-                    let totalItemPrice = itemPrice + extraPrice;
+                    var totalItemPrice = itemPrice + extraPrice;
 
                     dataInside.push({
                         quantity_paid: "",
@@ -1849,7 +1898,7 @@ window.showCart = function () {
             }
         }
 
-        let dataHash = {
+        var dataHash = {
             key: "random number",
             create: "local",
             type: "cashier",
@@ -1870,7 +1919,7 @@ window.showCart = function () {
     if (total > 2) {
         total += total * $tax;
         total = total.toFixed(2);
-        let activeGuestTitle = getGuestTitle(guest_active);
+        var activeGuestTitle = getGuestTitle(guest_active);
         str =
             "<div class='subtotal-section' style='background-color:white;padding:15px;margin-bottom:10px;border-radius:5px;box-shadow:0 2px 4px rgba(0,0,0,0.1);'>" +
             "<div style='display:flex;justify-content:space-between;align-items:center;'>" +
@@ -2086,12 +2135,12 @@ $(".saveItem").click(function () {
     note = note.replace(/:/g, "-");
 
     // Update cart_combo instead of cart_key/cart_value
-    let currentPos = 0;
-    let found = false;
+    var currentPos = 0;
+    var found = false;
 
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 if (currentPos === item_object.position) {
                     // Update quantity and note
                     guest.guest_quantity = quanlity;
@@ -2148,23 +2197,23 @@ window.itemTool = function (type, element, value, postion) {
 
 // New itemTool function for cart_combo structure
 window.itemToolCombo = function (type, itemIndex) {
-    let currentPos = 0;
-    let found = false;
+    var currentPos = 0;
+    var found = false;
 
-    for (let comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
-        const combo = cart_combo[comboIndex];
+    for (var comboIndex = 0; comboIndex < cart_combo.length; comboIndex++) {
+        var combo = cart_combo[comboIndex];
         for (
-            let cartItemIndex = 0;
+            var cartItemIndex = 0;
             cartItemIndex < combo.combo_items.length;
             cartItemIndex++
         ) {
-            const cartItem = combo.combo_items[cartItemIndex];
+            var cartItem = combo.combo_items[cartItemIndex];
             for (
-                let guestIndex = 0;
+                var guestIndex = 0;
                 guestIndex < cartItem.guests.length;
                 guestIndex++
             ) {
-                const guest = cartItem.guests[guestIndex];
+                var guest = cartItem.guests[guestIndex];
 
                 if (currentPos === itemIndex) {
                     switch (type) {
@@ -2229,19 +2278,19 @@ window.getItemInfo = function (position) {
 
 window.getItemInfo_Step2 = function (position) {
     // Find item at position in cart_combo
-    let currentPos = 0;
+    var currentPos = 0;
 
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 if (currentPos === position) {
                     // Calculate total price including extra options
-                    let itemPrice = cartItem.price_item;
-                    let extraPrice = 0;
-                    for (let option of guest.extra_options) {
+                    var itemPrice = cartItem.price_item;
+                    var extraPrice = 0;
+                    for (var option of guest.extra_options) {
                         extraPrice += option.price;
                     }
-                    let totalItemPrice = itemPrice + extraPrice;
+                    var totalItemPrice = itemPrice + extraPrice;
 
                     var info_object = {
                         position: position,
@@ -2289,14 +2338,14 @@ window.showTool = function (element, note, itemName, position) {
     currentElement = element;
 
     // For backward compatibility, try to find quantity
-    let current_quanlity = 1;
-    const itemInfo = getItemInfo_Step2(position);
+    var current_quanlity = 1;
+    var itemInfo = getItemInfo_Step2(position);
     if (itemInfo && itemInfo.position === position) {
         // Find the actual quantity from cart_combo
-        let currentPos = 0;
-        for (let combo of cart_combo) {
-            for (let cartItem of combo.combo_items) {
-                for (let guest of cartItem.guests) {
+        var currentPos = 0;
+        for (var combo of cart_combo) {
+            for (var cartItem of combo.combo_items) {
+                for (var guest of cartItem.guests) {
                     if (currentPos === position) {
                         current_quanlity = guest.guest_quantity;
                         break;
@@ -2326,14 +2375,14 @@ window.showTool = function (element, note, itemName, position) {
 window.showToolCombo = function (itemIndex) {
     current_position = itemIndex;
 
-    let currentPos = 0;
-    let found = false;
-    let itemData = null;
+    var currentPos = 0;
+    var found = false;
+    var itemData = null;
 
     // Find the item data at the specified index
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 if (currentPos === itemIndex) {
                     itemData = {
                         combo: combo,
@@ -2433,7 +2482,7 @@ $("#getTable").click(function () {
     $listString =
         '<h4><u>Please review the order before continuing (<span style="color:blue">';
 
-    let cart_num = getCartLength();
+    var cart_num = getCartLength();
     cart_num = cart_num > 0 ? cart_num : "";
 
     if (cart_num == 1) $listString += cart_num + " item ";
@@ -2441,9 +2490,9 @@ $("#getTable").click(function () {
 
     $listString += "</span>)</u></h4>";
 
-    for (let combo of cart_combo) {
-        for (let cartItem of combo.combo_items) {
-            for (let guest of cartItem.guests) {
+    for (var combo of cart_combo) {
+        for (var cartItem of combo.combo_items) {
+            for (var guest of cartItem.guests) {
                 $listString +=
                     '<b><span style="color:red;font-size:1.4em;">(' +
                     guest.guest_quantity +
@@ -2533,7 +2582,8 @@ $("#getTable").click(function () {
     }
 });
 
-const tableListOption = (dataList = "") => {
+var tableListOption = function(dataList) {
+    if (typeof dataList === 'undefined') dataList = "";
     if (dataList.length < 1) dataList = tableExistList;
 
     var table_option = "";
@@ -2703,10 +2753,58 @@ $("#submitButton").click(function () {
 // finish order
 window.finishOrder = function () {
     $hold_position_list = [];
+
+    // 1. Đồng bộ thay đổi khách hàng cho món cũ nếu có
+    if (guest_assignments_changed) {
+        var assignments = [];
+        var order_time = (addon_key && String(addon_key).length > 3) ? String(addon_key) : getLocalStore("table_index");
+
+        if (order_time && order_time.length > 3) {
+            Object.keys(existing_order_items).forEach(function (guestNum) {
+                existing_order_items[guestNum].forEach(function (item) {
+                    var current_old_guest = item.old_guest_number;
+                    if (typeof current_old_guest === 'undefined') current_old_guest = item.guest_number;
+
+                    if (parseInt(guestNum) !== parseInt(current_old_guest)) {
+                        assignments.push({
+                            code: item.code,
+                            note: item.note || "",
+                            new_guest: guestNum,
+                            old_guest: current_old_guest,
+                            quantity: 1
+                        });
+                    }
+                });
+            });
+
+            if (assignments.length > 0) {
+                $.ajax({
+                    url: site_url + "loading",
+                    type: "post",
+                    async: false,
+                    data: {
+                        type: "update_guest_assignments",
+                        xml_file: (typeof $xml_file !== 'undefined') ? $xml_file : "",
+                        order_time: order_time,
+                        assignments: assignments
+                    },
+                    success: function (res) {
+                        console.log("Guest assignments updated:", res);
+                        guest_assignments_changed = false;
+                    },
+                    error: function(xhr, status, error) {
+                        console.error("Move items error:", error);
+                        alert("Error: Connection failed while moving items.");
+                    }
+                });
+            }
+        }
+    }
+
     // Convert cart_combo to legacy format for compatibility
-    const legacyCart = convertCartComboToLegacy();
-    const cart_key = legacyCart.cart_key;
-    const cart_value = legacyCart.cart_value;
+    var legacyCart = convertCartComboToLegacy();
+    var cart_key = legacyCart.cart_key;
+    var cart_value = legacyCart.cart_value;
 
     if (holdList.length > 0) {
         for (i = 0; i < holdList.length; i++) {
@@ -2752,7 +2850,7 @@ window.finishOrder = function () {
             "<h3>Internet disconnects... Offline state is on !</h3>"
         );
 
-        let tempList = {
+        var tempList = {
             cart_key: cart_key,
             cart_value: cart_value,
             cart_combo: cart_combo, // Add cart_combo for future use
@@ -2883,7 +2981,7 @@ window.finishOrder = function () {
             );
 
             // Enhanced offline save
-            let tempList = {
+            var tempList = {
                 cart_key: cart_key,
                 cart_value: cart_value,
                 cart_combo: cart_combo, // Add cart_combo for future use
@@ -3136,7 +3234,7 @@ window.printKitchenJSON = function (key) {
 $("#note_list span a").first().trigger("click");
 
 window.writeNoteContent = function (element) {
-    let note_value = $(element).text();
+    var note_value = $(element).text();
     if (note_value.includes(": ")) {
         note_value = " Add " + note_value;
     }
@@ -3164,7 +3262,7 @@ $("#submit_extra_note").click(function () {
 
     // If no items selected, apply to last item
     if (itemBoxSelected.length < 1 && cart_combo.length > 0) {
-        const lastCombo = cart_combo[cart_combo.length - 1];
+        var lastCombo = cart_combo[cart_combo.length - 1];
         if (lastCombo.combo_items.length > 0) {
             itemBoxSelected.push(getCartLength() - 1);
         }
@@ -3172,18 +3270,18 @@ $("#submit_extra_note").click(function () {
 
     // Apply notes to selected items
     for (k = itemBoxSelected.length - 1; k >= 0; k--) {
-        let position = itemBoxSelected[k];
-        let currentPos = 0;
-        let found = false;
+        var position = itemBoxSelected[k];
+        var currentPos = 0;
+        var found = false;
 
         // Find the item at the specified position
-        for (let combo of cart_combo) {
-            for (let cartItem of combo.combo_items) {
-                for (let guest of cartItem.guests) {
+        for (var combo of cart_combo) {
+            for (var cartItem of combo.combo_items) {
+                for (var guest of cartItem.guests) {
                     if (currentPos === position) {
                         // Apply extra notes to this guest
-                        let note_parts = note_extra_list;
-                        let extra_price = 0;
+                        var note_parts = note_extra_list;
+                        var extra_price = 0;
 
                         // Process price additions
                         for (j = 0; j < note_parts.length; j++) {
@@ -3192,9 +3290,9 @@ $("#submit_extra_note").click(function () {
                                     note_parts[j].indexOf(".00:") > -1 ||
                                     note_parts[j].indexOf(".50:") > -1
                                 ) {
-                                    let partDetail = note_parts[j].split(":");
+                                    var partDetail = note_parts[j].split(":");
                                     if (partDetail[1].length > 2) {
-                                        let priceDetail = parseFloat(partDetail[0].split("$")[1]);
+                                        var priceDetail = parseFloat(partDetail[0].split("$")[1]);
                                         extra_price += priceDetail;
 
                                         // Add as extra option
@@ -3208,7 +3306,7 @@ $("#submit_extra_note").click(function () {
                         }
 
                         // Combine notes
-                        let extra_note = "";
+                        var extra_note = "";
                         for (i = 0; i < note_extra_list.length - 1; i++) {
                             extra_note += note_extra_list[i] + ",";
                         }
@@ -3216,7 +3314,7 @@ $("#submit_extra_note").click(function () {
                         extra_note = extra_note.replace(/:/g, "-");
 
                         // Add to existing note
-                        let old_note = guest.note || "";
+                        var old_note = guest.note || "";
                         if (old_note.length > 0) old_note += ",";
                         guest.note = old_note + extra_note;
 
@@ -3245,7 +3343,7 @@ $("#del_last_note").click(function () {
 });
 
 window.showNoteList = function () {
-    let contain = "";
+    var contain = "";
     for (i = 0; i < note_extra_list.length; i++) {
         contain +=
             '<div style="font-size:1.3em;padding: 1px; font-style:bolder">' +
@@ -3264,14 +3362,14 @@ $("#plusItem").click(function () {
 $("#minusItem").click(function () {
     if (cart_combo.length > 0) {
         // Find the last item in cart_combo
-        const lastCombo = cart_combo[cart_combo.length - 1];
+        var lastCombo = cart_combo[cart_combo.length - 1];
         if (lastCombo.combo_items.length > 0) {
-            const lastItem = lastCombo.combo_items[lastCombo.combo_items.length - 1];
+            var lastItem = lastCombo.combo_items[lastCombo.combo_items.length - 1];
             if (lastItem.guests.length > 0) {
-                const lastGuest = lastItem.guests[lastItem.guests.length - 1];
+                var lastGuest = lastItem.guests[lastItem.guests.length - 1];
 
                 // Create item string for compatibility
-                let itemString =
+                var itemString =
                     lastItem.id_item +
                     ": " +
                     lastItem.name_item +
@@ -3307,7 +3405,7 @@ window.focusInputFromParent = function () {
 
 window.call_from_parent_orderLoading = function (from = "") {
     table_num = getLocalStore("table_index");
-    let ignore_data = false;
+    var ignore_data = false;
 
     if (from == "cashier") {
         ignore_data = true;
@@ -3331,32 +3429,46 @@ window.call_from_parent_orderLoading = function (from = "") {
                 // console.log(data)
 
                 if (data.length > 0) {
-                    let str = "";
+                    existing_order_items = {};
+                    var maxGuestInOrder = 0;
 
                     for (i = 0; i < data.length; i++) {
-                        note = "";
-                        if (data[i][3][0].length > 2) {
-                            note =
-                                "<br/><div style = 'font-size:0.65em;padding-top:2px;' >" +
-                                data[i][3][0];
-                            note = note.replace(", ", "<br/>");
-                            note = note.replace(",", "<br/>");
-                            note += "</div>";
+                        var guestNum = (data[i][4] && data[i][4] > 0) ? parseInt(data[i][4]) : 0;
+                        if (guestNum > maxGuestInOrder) maxGuestInOrder = guestNum;
+
+                        var note = "";
+                        if (data[i][3] && data[i][3].length > 2) {
+                            note = "<br/><div style='font-size:0.65em;padding-top:2px;'>" + data[i][3].replace(/, /g, "<br/>").replace(/,/g, "<br/>") + "</div>";
                         }
 
-                        str +=
-                            "<li class='list-group-item ' style='padding:18px;color:red,font-size:1.2em;background-color:#faebd7'><span class='badge' style='font-size:1em;'>" +
-                            data[i][2][0] +
-                            " x $" +
-                            data[i][1][0] +
-                            "</span><span style='font-size:1.3em;font-weight:bold;color:gray'>" +
-                            data[i][0][0] +
-                            note +
-                            "</span></li>";
+                        var itemObj = {
+                            name: data[i][0],
+                            price: data[i][1],
+                            quantity: data[i][2],
+                            note: data[i][3],
+                            guest_number: guestNum,
+                            code: data[i][5] || null
+                        };
+
+                        if (!existing_order_items[guestNum]) {
+                            existing_order_items[guestNum] = [];
+                        }
+                        itemObj.old_guest_number = guestNum; // Lưu lại guest ban đầu từ server
+                        existing_order_items[guestNum].push(itemObj);
                     }
+
+                    // Auto-add guests if needed
+                    while (guest_count < maxGuestInOrder) {
+                        addGuest();
+                    }
+
+                    // Always default to Shared Item (guest 0) when opening a table,
+                    // even if we just auto-added guests.
+                    selectGuest(0);
+
                     $("#checkOutPage").css({ height: "850px" });
-                    $("#cart_temp ul").html(str);
-                    $("#cart_temp").show();
+                    // Hiển thị giỏ hàng sẽ tự động bao gồm các món ăn cũ đã được phân loại
+                    showCart();
                 }
             },
             error: function (err) {
@@ -3376,20 +3488,20 @@ window.note_name_extra_func = function (str) {
 };
 
 window.note_name = function (ele) {
-    let item_name = $(ele).text();
+    var item_name = $(ele).text();
     extraNoteFunc(item_name, note_name_extra + " ");
     note_name_extra = "";
 };
 
 // $(".extra_note_combo div:eq(1) button").click(function(){
-// 	let item_name = $(this).text();
+// 	var item_name = $(this).text();
 // 	extraNoteFunc( item_name, "Extra " )
 // })
 
 window.note_submit = function (ele) {
-    // let note_name = $.trim( $(".extra_note_name").val() );
-    let note_id = $(ele).prev();
-    let note_name = $.trim($(note_id).val());
+    // var note_name = $.trim( $(".extra_note_name").val() );
+    var note_id = $(ele).prev();
+    var note_name = $.trim($(note_id).val());
     if (note_name.length < 2) {
         alert("Please input Note before submitting !");
         return;
@@ -3408,7 +3520,7 @@ $("#extra_note_button").click(function () {
 });
 
 window.extraNoteFunc = function (note_name, extraVal = "") {
-    let note = "";
+    var note = "";
 
     if (extra_more_note) note = "Add $" + extra_more_note + ": ";
     else {
@@ -3452,7 +3564,7 @@ window.itemBox = function (order) {
 };
 
 // Legacy onlineRun function - now uses enhanced sync
-const onlineRun = () => {
+var onlineRun = function() {
     console.log("Legacy onlineRun called");
     if (ORDER_OFFLINE_LIST.length > 0 && isOnline && !syncInProgress) {
         syncOfflineOrders();
@@ -3460,26 +3572,26 @@ const onlineRun = () => {
 };
 
 $(".hint_class").click(function () {
-    let content = $(this).find("div").html();
+    var content = $(this).find("div").html();
     displayModal("Short cut", content);
 });
 
-let isCtrl = false;
-let isShift = false;
+var isCtrl = false;
+var isShift = false;
 
 document.onkeyup = function (e) {
     isCtrl = false;
     isShift = false;
 };
 
-let save_list = 0;
-let num_keyList = [];
-let hold_key = false;
+var save_list = 0;
+var num_keyList = [];
+var hold_key = false;
 
 document.onkeydown = function (e) {
     // if( e.keyCode!= 16 )
     // 	console.log(e.keyCode)
-    // let isCtrl = false;
+    // var isCtrl = false;
 
     if (e.keyCode == 17) isCtrl = true;
 
@@ -3508,10 +3620,10 @@ document.onkeydown = function (e) {
     if (isShift || hold_key) {
         //code from a-z
         if (e.keyCode >= 65 && e.keyCode <= 90) {
-            let isStop = false;
+            var isStop = false;
             $("#category a div div").each(function () {
                 if (!isStop) {
-                    let name = $(this).html().split(".");
+                    var name = $(this).html().split(".");
                     name = name[1].trim();
                     // alert(e.key == name)
                     if (e.key == name[0]) {
@@ -3607,10 +3719,10 @@ document.onkeydown = function (e) {
                     if (num_keyList.length >= 2) {
                         if (num_keyList[0] == 0) num_keyList.shift();
 
-                        let num = num_keyList.join("");
+                        var num = num_keyList.join("");
 
                         $("#myModal a div div").each(function () {
-                            let subName = $(this).html();
+                            var subName = $(this).html();
 
                             if (subName.indexOf(num + ".") > 0) {
                                 $(this).parent().parent().click();
@@ -3623,10 +3735,10 @@ document.onkeydown = function (e) {
                     }
                 } else {
                     if (num_keyList.length == 1) {
-                        let num = num_keyList.join("");
+                        var num = num_keyList.join("");
 
                         $("#myModal a div div").each(function () {
-                            let subName = $(this).html();
+                            var subName = $(this).html();
 
                             if (subName.indexOf(num + ".") > 0) {
                                 $(this).parent().parent().click();
@@ -3682,7 +3794,7 @@ document.onkeydown = function (e) {
     }
 
     if (e.which == 116) {
-        // let check = confirm("Do you want to refesh?")
+        // var check = confirm("Do you want to refesh?")
         // if(!check)
         // 	e.preventDefault();
     }
@@ -3698,7 +3810,7 @@ var isOnline = navigator.onLine;
 var syncInProgress = false;
 
 // Network status detection
-window.addEventListener("offline", (e) => {
+window.addEventListener("offline", function(e) {
     console.log("Network went offline");
     isOnline = false;
     updateOfflineIndicator();
@@ -3708,7 +3820,7 @@ window.addEventListener("offline", (e) => {
     );
 });
 
-window.addEventListener("online", (e) => {
+window.addEventListener("online", function(e) {
     console.log("Network came back online");
     isOnline = true;
     updateOfflineIndicator();
@@ -3730,7 +3842,7 @@ var ORDER_OFFLINE_LIST = JSON.parse(
 );
 
 // Save offline orders to localStorage
-const saveOfflineOrders = () => {
+var saveOfflineOrders = function() {
     localStorage.setItem(
         "ORDER_OFFLINE_LIST",
         JSON.stringify(ORDER_OFFLINE_LIST)
@@ -3739,7 +3851,7 @@ const saveOfflineOrders = () => {
 };
 
 // Load offline orders from localStorage
-const loadOfflineOrders = () => {
+var loadOfflineOrders = function() {
     ORDER_OFFLINE_LIST = JSON.parse(
         localStorage.getItem("ORDER_OFFLINE_LIST") || "[]"
     );
@@ -3748,7 +3860,7 @@ const loadOfflineOrders = () => {
 };
 
 // Enhanced offline save function
-const offline_saveOrder = (tempList) => {
+var offline_saveOrder = function(tempList) {
     // Add timestamp for tracking
     tempList.timestamp = new Date().toISOString();
     tempList.orderId =
@@ -3766,7 +3878,7 @@ const offline_saveOrder = (tempList) => {
 };
 
 // Enhanced sync function
-const syncOfflineOrders = async () => {
+var syncOfflineOrders = function() {
     if (syncInProgress || ORDER_OFFLINE_LIST.length === 0) {
         return;
     }
@@ -3774,72 +3886,60 @@ const syncOfflineOrders = async () => {
     syncInProgress = true;
     console.log("Starting sync of", ORDER_OFFLINE_LIST.length, "offline orders");
 
-    // Create a copy to avoid modification during iteration
-    const ordersToSync = [...ORDER_OFFLINE_LIST];
-    let successCount = 0;
-    let failCount = 0;
+    var ordersToSync = [].concat(ORDER_OFFLINE_LIST);
+    var successCount = 0;
+    var failCount = 0;
 
-    for (let i = 0; i < ordersToSync.length; i++) {
+    var processNext = function(index) {
+        if (index >= ordersToSync.length) {
+            saveOfflineOrders();
+            syncInProgress = false;
+
+            if (successCount > 0) {
+                var msg = "Successfully synced " + successCount + " orders";
+                if (failCount > 0) msg += " (" + failCount + " failed)";
+                displayModal("Sync Complete", "<h4>" + msg + "</h4>");
+            }
+            console.log("Sync completed. Success:", successCount, "Failed:", failCount);
+            return;
+        }
+
         try {
-            const itemOffLineList = JSON.parse(ordersToSync[i]);
-
-            // Check if order is still valid (not too old)
-            const orderAge = new Date() - new Date(itemOffLineList.timestamp);
-            const maxAge = 24 * 60 * 60 * 1000; // 24 hours
+            var itemOffLineList = JSON.parse(ordersToSync[index]);
+            var orderAge = new Date() - new Date(itemOffLineList.timestamp);
+            var maxAge = 24 * 60 * 60 * 1000;
 
             if (orderAge > maxAge) {
-                console.log("Skipping old order:", itemOffLineList.orderId);
-                ORDER_OFFLINE_LIST.splice(
-                    ORDER_OFFLINE_LIST.indexOf(ordersToSync[i]),
-                    1
-                );
-                continue;
+                ORDER_OFFLINE_LIST.splice(ORDER_OFFLINE_LIST.indexOf(ordersToSync[index]), 1);
+                processNext(index + 1);
+                return;
             }
 
-            const result = await syncSingleOrder(itemOffLineList);
-            if (result.success) {
-                successCount++;
-                // Remove from offline list
-                ORDER_OFFLINE_LIST.splice(
-                    ORDER_OFFLINE_LIST.indexOf(ordersToSync[i]),
-                    1
-                );
-            } else {
-                failCount++;
-            }
-
-            // Small delay between requests
-            await new Promise((resolve) => setTimeout(resolve, 500));
+            syncSingleOrder(itemOffLineList).then(function(result) {
+                if (result.success) {
+                    successCount++;
+                    ORDER_OFFLINE_LIST.splice(ORDER_OFFLINE_LIST.indexOf(ordersToSync[index]), 1);
+                } else {
+                    failCount++;
+                }
+                setTimeout(function() { processNext(index + 1); }, 500);
+            });
         } catch (error) {
-            console.error("Error syncing order:", error);
             failCount++;
+            processNext(index + 1);
         }
-    }
+    };
 
-    saveOfflineOrders();
-    syncInProgress = false;
-
-    if (successCount > 0) {
-        displayModal(
-            "Sync Complete",
-            `<h4>Successfully synced ${successCount} orders${failCount > 0 ? ` (${failCount} failed)` : ""
-            }</h4>`
-        );
-    }
-
-    console.log("Sync completed. Success:", successCount, "Failed:", failCount);
+    processNext(0);
 };
 
-// Sync single order
-const syncSingleOrder = (orderData) => {
-    return new Promise((resolve) => {
-        // Use cart_combo if available, otherwise fall back to legacy format
-        let cart_key = orderData.cart_key;
-        let cart_value = orderData.cart_value;
+var syncSingleOrder = function(orderData) {
+    return new Promise(function(resolve) {
+        var cart_key = orderData.cart_key;
+        var cart_value = orderData.cart_value;
 
         if (orderData.cart_combo && orderData.cart_combo.length > 0) {
-            // Convert cart_combo to legacy format for server compatibility
-            const legacyFormat = convertCartComboToLegacyFromData(
+            var legacyFormat = convertCartComboToLegacyFromData(
                 orderData.cart_combo
             );
             cart_key = legacyFormat.cart_key;
@@ -3884,7 +3984,7 @@ const syncSingleOrder = (orderData) => {
 };
 
 // Manual sync function (can be called by user)
-window.manualSync = () => {
+window.manualSync = function() {
     if (!isOnline) {
         displayModal("Notice", "<h4>No internet connection. Cannot sync.</h4>");
         return;
@@ -3900,8 +4000,8 @@ window.manualSync = () => {
 };
 
 // Check offline orders status
-window.checkOfflineOrders = () => {
-    const count = ORDER_OFFLINE_LIST.length;
+window.checkOfflineOrders = function() {
+    var count = ORDER_OFFLINE_LIST.length;
     if (count > 0) {
         displayModal(
             "Offline Orders",
@@ -3913,37 +4013,34 @@ window.checkOfflineOrders = () => {
 };
 
 // Create offline status indicator
-const createOfflineIndicator = () => {
+var createOfflineIndicator = function() {
     // Remove existing indicator if any
     $("#offline-indicator").remove();
 
-    const indicator = $(`
-		<div id="offline-indicator" style="position: fixed; top: 10px; right: 10px; z-index: 9999; background: ${isOnline ? "#28a745" : "#dc3545"
-        }; color: white; padding: 8px 12px; border-radius: 5px; font-size: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
-			<span id="offline-status">${isOnline ? "Online" : "Offline"}</span>
-			${ORDER_OFFLINE_LIST.length > 0
-            ? `<span id="offline-count" style="margin-left: 8px; background: rgba(255,255,255,0.2); padding: 2px 6px; border-radius: 3px;">${ORDER_OFFLINE_LIST.length}</span>`
-            : ""
-        }
-			${ORDER_OFFLINE_LIST.length > 0
-            ? `<button onclick="manualSync()" style="margin-left: 8px; background: rgba(255,255,255,0.2); border: none; color: white; padding: 2px 6px; border-radius: 3px; cursor: pointer;">Sync</button>`
-            : ""
-        }
-		</div>
-	`);
+    var status = isOnline ? "Online" : "Offline";
+    var color = isOnline ? "#28a745" : "#dc3545";
+    var count = ORDER_OFFLINE_LIST.length;
+    var html = '<div id="offline-indicator" style="position: fixed; top: 10px; right: 10px; z-index: 9999; background: ' + color + '; color: white; padding: 8px 12px; border-radius: 5px; font-size: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">';
+    html += '<span id="offline-status">' + status + '</span>';
+    if (count > 0) {
+        html += '<span id="offline-count" style="margin-left: 8px; background: rgba(255,255,255,0.2); padding: 2px 6px; border-radius: 3px;">' + count + '</span>';
+        html += '<button onclick="manualSync()" style="margin-left: 8px; background: rgba(255,255,255,0.2); border: none; color: white; padding: 2px 6px; border-radius: 3px; cursor: pointer;">Sync</button>';
+    }
+    html += '</div>';
+    var indicator = $(html);
 
     $("body").append(indicator);
 };
 
 // Update offline indicator
-const updateOfflineIndicator = () => {
-    const indicator = $("#offline-indicator");
+var updateOfflineIndicator = function() {
+    var indicator = $("#offline-indicator");
     if (indicator.length) {
         indicator.css("background", isOnline ? "#28a745" : "#dc3545");
         $("#offline-status").text(isOnline ? "Online" : "Offline");
 
-        const countElement = $("#offline-count");
-        const syncButton = indicator.find("button");
+        var countElement = $("#offline-count");
+        var syncButton = indicator.find("button");
 
         if (ORDER_OFFLINE_LIST.length > 0) {
             if (countElement.length) {
@@ -3968,110 +4065,97 @@ const updateOfflineIndicator = () => {
 
 // Get HTML for items belonging to a specific guest
 function getGuestItemsHTML(guestNumber) {
-    let itemsHTML = "";
-    let hasItems = false;
+    var itemsHTML = "";
+    var hasItems = false;
 
-    // Loop through all combos and items to find items belonging to this guest
-    cart_combo.forEach((combo, comboIndex) => {
-        combo.combo_items.forEach((cartItem, itemIndex) => {
-            cartItem.guests.forEach((guest, guestIndex) => {
+    // Add new items from cart_combo
+    cart_combo.forEach(function (combo, comboIndex) {
+        combo.combo_items.forEach(function (cartItem, itemIndex) {
+            cartItem.guests.forEach(function (guest, guestIndex) {
                 if (guest.guest_number === guestNumber) {
                     hasItems = true;
-                    let itemPrice = parseFloat(cartItem.price_item);
-                    let guestQuantity = guest.guest_quantity || 1;
-                    let totalPrice = itemPrice * guestQuantity;
+                    var itemId = comboIndex + "_" + itemIndex + "_" + guestIndex;
+                    var isSelected = selectedItemsToMove.indexOf(itemId) > -1;
+                    var itemBg = isSelected ? "#cfe2ff" : "#ffffff";
+                    var itemBorder = isSelected ? "#0d6efd" : "#dee2e6";
+                    var labelColor = isSelected ? "#0d6efd" : "#198754";
 
-                    // Add extra options price if any
-                    if (guest.extra_options && guest.extra_options.length > 0) {
-                        guest.extra_options.forEach((option) => {
-                            totalPrice += parseFloat(option.price || 0);
-                        });
+                    itemsHTML += "<div id='item_" + itemId + "' " +
+                        "onclick='handleItemSelectionClick(\"" + itemId + "\", event)' " +
+                        "style='padding:12px; margin-bottom:8px; border:2px solid " + itemBorder + "; border-radius:8px; cursor:pointer; background-color:" + itemBg + "; transition:all 0.2s; position:relative;'>";
+                    itemsHTML += "<div style='display:flex; justify-content:space-between; align-items:flex-start;'>";
+                    itemsHTML += "<div style='font-weight:bold; font-size:1.05em;'>" + cartItem.name_item + " (x" + guest.guest_quantity + ")</div>";
+                    itemsHTML += "<div style='font-size:0.75em; padding:2px 6px; border-radius:4px; background-color:" + labelColor + "; color:white; font-weight:bold;'>NEW</div>";
+                    itemsHTML += "</div>";
+                    itemsHTML += "<div style='font-size:0.9em; font-weight:bold; margin-top:2px;'>$" + (parseFloat(cartItem.price_item) * guest.guest_quantity).toFixed(2) + "</div>";
+                    if (guest.note && guest.note.length > 0) {
+                        itemsHTML += "<div style='font-size:0.8em; color:#666; font-style:italic; margin-top:2px;'>Note: " + guest.note + "</div>";
                     }
-
-                    // Create individual rows for each quantity
-                    for (let i = 0; i < guestQuantity; i++) {
-                        let itemKey = `${comboIndex}_${itemIndex}_${guestIndex}_${i}`;
-                        let isSelected = selectedItemsToMove.includes(itemKey);
-
-                        itemsHTML += `
-                            <div class="move-item" id="item_${itemKey}" style="
-                                border: 2px solid ${isSelected ? "#007bff" : "#ddd"
-                            };
-                                border-radius: 4px;
-                                padding: 8px;
-                                margin-bottom: 8px;
-                                background-color: ${isSelected ? "#e3f2fd" : "#f8f9fa"
-                            };
-                                cursor: pointer;
-                                transition: all 0.2s;
-                            " onclick="selectItemToMove('${itemKey}', ${comboIndex}, ${itemIndex}, ${guestIndex}, ${i})">
-                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                                    <div style="font-weight: bold; color: #333;">
-                                        ${cartItem.name_item} (${i + 1
-                            }/${guestQuantity})
-                                    </div>
-                                    <div style="font-size: 0.9em; color: #666; font-weight: bold;">
-                                        $${itemPrice.toFixed(2)}
-                                    </div>
-                                </div>
-                                ${guest.note
-                                ? `<div style="font-size: 0.8em; color: #888; font-style: italic; margin-top: 2px;">Note: ${guest.note}</div>`
-                                : ""
-                            }
-                                ${guest.extra_options &&
-                                guest.extra_options.length > 0
-                                ? `<div style="font-size: 0.8em; color: #888; margin-top: 2px;">
-                                        Extras: ${guest.extra_options
-                                    .map((opt) => opt.option_name)
-                                    .join(", ")}
-                                    </div>`
-                                : ""
-                            }
-                                ${isSelected
-                                ? `<div style="font-size: 0.8em; color: #007bff; font-weight: bold; margin-top: 2px;">✓ Selected</div>`
-                                : ""
-                            }
-                            </div>
-                        `;
+                    if (isSelected) {
+                        itemsHTML += "<div style='font-size:0.85em; color:#0d6efd; font-weight:bold; margin-top:4px;'>✓ Selected</div>";
                     }
+                    itemsHTML += "</div>";
                 }
             });
         });
     });
 
+
+    // Add existing items from existing_order_items
+    if (existing_order_items[guestNumber] && existing_order_items[guestNumber].length > 0) {
+        hasItems = true;
+        existing_order_items[guestNumber].forEach(function (item, i) {
+            var itemId = "old_" + guestNumber + "_" + i;
+            var isSelected = selectedItemsToMove.indexOf(itemId) > -1;
+            var itemBg = isSelected ? "#fff3cd" : "#ced4da"; // Món cũ có nền xám sậm hơn (#ced4da)
+            var itemBorder = isSelected ? "#ffc107" : "#adb5bd";
+            var labelColor = isSelected ? "#856404" : "#495057";
+
+            itemsHTML += "<div id='item_" + itemId + "' " +
+                "onclick='handleItemSelectionClick(\"" + itemId + "\", event)' " +
+                "style='padding:12px; margin-bottom:8px; border:2px solid " + itemBorder + "; border-radius:8px; cursor:pointer; background-color:" + itemBg + "; transition:all 0.2s; position:relative;'>";
+            itemsHTML += "<div style='display:flex; justify-content:space-between; align-items:flex-start;'>";
+            itemsHTML += "<div style='font-weight:bold; font-size:1.05em; color:" + (isSelected ? "#000" : "#444") + ";'>" + item.name + " (x" + item.quantity + ")</div>";
+            itemsHTML += "<div style='font-size:0.75em; padding:2px 6px; border-radius:4px; background-color:" + labelColor + "; color:white; font-weight:bold;'>ORDERED</div>";
+            itemsHTML += "</div>";
+            itemsHTML += "<div style='font-size:0.9em; font-weight:bold; margin-top:2px;'>$" + (parseFloat(item.price) * parseInt(item.quantity)).toFixed(2) + "</div>";
+            if (item.note && item.note.length > 2) {
+                itemsHTML += "<div style='font-size:0.8em; color:#666; font-style:italic; margin-top:2px;'>Note: " + item.note.replace(/<br\/>/g, ", ") + "</div>";
+            }
+            if (isSelected) {
+                itemsHTML += "<div style='font-size:0.85em; color:#856404; font-weight:bold; margin-top:4px;'>✓ Selected</div>";
+            }
+            itemsHTML += "</div>";
+        });
+    }
+
     if (!hasItems) {
-        itemsHTML = `
-            <div style="
-                text-align: center;
-                color: #999;
-                font-style: italic;
-                padding: 20px;
-            ">
-                No items for this guest
-            </div>
-        `;
+        itemsHTML = "<div style='text-align:center; color:#999; font-style:italic; padding:20px;'>No items for this guest</div>";
     }
 
     return itemsHTML;
 }
 
+
 // Show Move Item Dialog function
-window.showMoveItemDialog = function () {
-    // Reset selection when opening dialog
-    selectedItemsToMove = [];
+window.showMoveItemDialog = function (isRefresh = false) {
+    // Reset selection only if explicitly opening for the first time
+    if (!isRefresh) {
+        selectedItemsToMove = [];
+    }
 
     // Get all guest numbers (0 for Shared Item + all created guests)
-    let allGuestNumbers = [0]; // Always include Shared Item (guest 0)
-    for (let i = 1; i <= guest_count; i++) {
+    var allGuestNumbers = [0]; // Always include Shared Item (guest 0)
+    for (var i = 1; i <= guest_count; i++) {
         allGuestNumbers.push(i);
     }
 
     // Create guest boxes HTML
-    let guestBoxesHTML = "";
-    allGuestNumbers.forEach((guestNumber) => {
-        let guestTitle = getGuestTitle(guestNumber);
-        let guestColor = getGuestBackgroundColor(guestNumber);
-        let itemsHTML = getGuestItemsHTML(guestNumber);
+    var guestBoxesHTML = "";
+    allGuestNumbers.forEach(function(guestNumber) {
+        var guestTitle = getGuestTitle(guestNumber);
+        var guestColor = getGuestBackgroundColor(guestNumber);
+        var itemsHTML = getGuestItemsHTML(guestNumber);
 
         guestBoxesHTML += `
             <div class="guest-box" data-guest-number="${guestNumber}" style="
@@ -4117,14 +4201,14 @@ window.showMoveItemDialog = function () {
 
 // Function to merge identical items within the same guest
 function mergeIdenticalItemsInGuests() {
-    cart_combo.forEach((combo, comboIndex) => {
-        combo.combo_items.forEach((cartItem, itemIndex) => {
+    cart_combo.forEach(function(combo, comboIndex) {
+        combo.combo_items.forEach(function(cartItem, itemIndex) {
             // Group guests by guest_number
-            let guestGroups = {};
+            var guestGroups = {};
 
             // Group existing guests by guest_number
-            cartItem.guests.forEach((guest) => {
-                let guestNum = guest.guest_number || 0;
+            cartItem.guests.forEach(function(guest) {
+                var guestNum = guest.guest_number || 0;
                 if (!guestGroups[guestNum]) {
                     guestGroups[guestNum] = [];
                 }
@@ -4132,25 +4216,27 @@ function mergeIdenticalItemsInGuests() {
             });
 
             // Process each guest group
-            Object.keys(guestGroups).forEach((guestNum) => {
-                let guests = guestGroups[guestNum];
+            Object.keys(guestGroups).forEach(function(guestNum) {
+                var guests = guestGroups[guestNum];
 
                 // Group guests by their key properties (name, price, note, extra_options)
-                let itemGroups = {};
+                var itemGroups = {};
 
-                guests.forEach((guest) => {
+                guests.forEach(function(guest) {
                     // Create a key based on item properties
-                    let itemKey = JSON.stringify({
+                    var extra_options_str = "";
+                    if (guest.extra_options && guest.extra_options.length > 0) {
+                        var sortedOptions = [].concat(guest.extra_options).sort(function(a, b) {
+                            return a.option_name.localeCompare(b.option_name);
+                        });
+                        extra_options_str = JSON.stringify(sortedOptions);
+                    }
+
+                    var itemKey = JSON.stringify({
                         name: cartItem.name_item,
                         price: parseFloat(cartItem.price_item),
                         note: guest.note || "",
-                        extra_options: guest.extra_options
-                            ? JSON.stringify(
-                                guest.extra_options.sort((a, b) =>
-                                    a.option_name.localeCompare(b.option_name)
-                                )
-                            )
-                            : "",
+                        extra_options: extra_options_str
                     });
 
                     if (!itemGroups[itemKey]) {
@@ -4160,16 +4246,22 @@ function mergeIdenticalItemsInGuests() {
                 });
 
                 // Merge groups with identical properties
-                let mergedGuests = [];
-                Object.keys(itemGroups).forEach((itemKey) => {
-                    let group = itemGroups[itemKey];
+                var mergedGuests = [];
+                Object.keys(itemGroups).forEach(function(itemKey) {
+                    var group = itemGroups[itemKey];
                     if (group.length > 1) {
                         // Merge guests with identical properties
-                        let mergedGuest = { ...group[0] };
-                        mergedGuest.guest_quantity = group.reduce(
-                            (total, guest) => total + (guest.guest_quantity || 1),
-                            0
-                        );
+                        var mergedGuest = {};
+                        for (var prop in group[0]) {
+                            if (group[0].hasOwnProperty(prop)) {
+                                mergedGuest[prop] = group[0][prop];
+                            }
+                        }
+                        var totalQty = 0;
+                        for (var k = 0; k < group.length; k++) {
+                            totalQty += (group[k].guest_quantity || 1);
+                        }
+                        mergedGuest.guest_quantity = totalQty;
                         mergedGuests.push(mergedGuest);
                     } else {
                         // Keep single guest as is
@@ -4177,11 +4269,14 @@ function mergeIdenticalItemsInGuests() {
                     }
                 });
 
-                // Update the guests array for this item
-                cartItem.guests = cartItem.guests.filter(
-                    (guest) => (guest.guest_number || 0) != guestNum
-                );
-                cartItem.guests.push(...mergedGuests);
+                // Update the guests array for this item (ES5 way)
+                var remainingGuests = [];
+                for (var j = 0; j < cartItem.guests.length; j++) {
+                    if ((cartItem.guests[j].guest_number || 0) != guestNum) {
+                        remainingGuests.push(cartItem.guests[j]);
+                    }
+                }
+                cartItem.guests = remainingGuests.concat(mergedGuests);
             });
         });
     });
@@ -4207,7 +4302,7 @@ window.selectItemToMove = function (
     itemIndexInQuantity
 ) {
     // Toggle selection
-    let index = selectedItemsToMove.indexOf(itemKey);
+    var index = selectedItemsToMove.indexOf(itemKey);
     if (index > -1) {
         // Remove from selection
         selectedItemsToMove.splice(index, 1);
@@ -4225,20 +4320,21 @@ window.selectItemToMove = function (
 
 // Update visual appearance of selected item
 function updateItemSelection(itemKey) {
-    let itemElement = document.getElementById("item_" + itemKey);
-    let isSelected = selectedItemsToMove.includes(itemKey);
+    var itemElement = document.getElementById("item_" + itemKey);
+    var isSelected = selectedItemsToMove.includes(itemKey);
 
     if (itemElement) {
+        var isOld = itemKey.indexOf("old_") === 0;
         if (isSelected) {
-            itemElement.style.border = "2px solid #007bff";
-            itemElement.style.backgroundColor = "#e3f2fd";
+            itemElement.style.border = "2px solid " + (isOld ? "#ffc107" : "#0d6efd");
+            itemElement.style.backgroundColor = isOld ? "#fff3cd" : "#cfe2ff";
         } else {
-            itemElement.style.border = "2px solid #ddd";
-            itemElement.style.backgroundColor = "#f8f9fa";
+            itemElement.style.border = "2px solid " + (isOld ? "#adb5bd" : "#dee2e6");
+            itemElement.style.backgroundColor = isOld ? "#ced4da" : "#ffffff";
         }
 
         // Update selection indicator
-        let indicator = itemElement.querySelector(".selection-indicator");
+        var indicator = itemElement.querySelector(".selection-indicator");
         if (!indicator) {
             indicator = document.createElement("div");
             indicator.className = "selection-indicator";
@@ -4254,12 +4350,12 @@ function updateItemSelection(itemKey) {
 
 // Update selection information
 function updateSelectionInfo() {
-    let count = selectedItemsToMove.length;
-    let infoElement = document.getElementById("selectionInfo");
+    var count = selectedItemsToMove.length;
+    var infoElement = document.getElementById("selectionInfo");
 
     if (!infoElement) {
         // Create info element if it doesn't exist
-        let container = document.querySelector("#guestBoxesContainer");
+        var container = document.querySelector("#guestBoxesContainer");
         if (container) {
             infoElement = document.createElement("div");
             infoElement.id = "selectionInfo";
@@ -4276,7 +4372,7 @@ function updateSelectionInfo() {
 
     if (infoElement) {
         if (count > 0) {
-            infoElement.textContent = `${count} item(s) selected. Click on another guest box to move them.`;
+            infoElement.textContent = count + " item(s) selected. Click on another guest box to move them.";
             infoElement.style.color = "#007bff";
         } else {
             infoElement.textContent = "Select items to move between guests.";
@@ -4292,117 +4388,138 @@ function moveSelectedItems(targetGuestNumber) {
         return;
     }
 
+    var itemsToDeleteFromExisting = [];
+    var itemsToDeleteFromCart = [];
+
     // Process each selected item
-    selectedItemsToMove.forEach((itemKey) => {
-        let parts = itemKey.split("_");
-        let comboIndex = parseInt(parts[0]);
-        let itemIndex = parseInt(parts[1]);
-        let guestIndex = parseInt(parts[2]);
-        let itemIndexInQuantity = parseInt(parts[3]);
+    selectedItemsToMove.forEach(function(itemId) {
+        if (itemId.startsWith("old_")) {
+            // Move an already ordered item: "old_" + sourceGuest + "_" + itemIndex
+            var parts = itemId.split("_");
+            var sourceGuest = parseInt(parts[1]);
+            var itemIndexSource = parseInt(parts[2]);
 
-        // Get the guest object
-        let guest =
-            cart_combo[comboIndex].combo_items[itemIndex].guests[guestIndex];
-
-        // Check if the item is already for the target guest
-        if (guest.guest_number === targetGuestNumber) {
-            return; // Skip if already belongs to target guest
-        }
-
-        // If moving from quantity > 1, we need to split the guest entry
-        if (guest.guest_quantity > 1) {
-            // Find or create a guest entry for the target guest in the same item
-            let targetGuestEntry = cart_combo[comboIndex].combo_items[
-                itemIndex
-            ].guests.find((g) => g.guest_number === targetGuestNumber);
-
-            if (targetGuestEntry) {
-                // Add to existing target guest entry
-                targetGuestEntry.guest_quantity++;
-            } else {
-                // Create new guest entry for target guest
-                let newGuest = {
-                    guest_number: targetGuestNumber,
-                    guest_quantity: 1,
-                    note: guest.note,
-                    extra_options: guest.extra_options ? [...guest.extra_options] : [],
-                };
-                cart_combo[comboIndex].combo_items[itemIndex].guests.push(newGuest);
-            }
-
-            // Reduce quantity of original guest
-            guest.guest_quantity--;
-
-            // If original guest quantity becomes 0, remove the guest entry
-            if (guest.guest_quantity === 0) {
-                cart_combo[comboIndex].combo_items[itemIndex].guests.splice(
-                    guestIndex,
-                    1
-                );
+            if (existing_order_items[sourceGuest] && existing_order_items[sourceGuest][itemIndexSource]) {
+                var itemToMove = existing_order_items[sourceGuest][itemIndexSource];
+                
+                if (sourceGuest !== targetGuestNumber) {
+                    // Mark for deletion from source
+                    itemsToDeleteFromExisting.push({ guest: sourceGuest, index: itemIndexSource });
+                    
+                    // Add to target
+                    if (!existing_order_items[targetGuestNumber]) {
+                        existing_order_items[targetGuestNumber] = [];
+                    }
+                    
+                    // Đảm bảo old_guest_number lưu đúng guest gốc (trước khi clone)
+                    if (typeof itemToMove.old_guest_number === 'undefined') {
+                        itemToMove.old_guest_number = sourceGuest;
+                    }
+                    
+                    // Clone item và cập nhật guest number mới
+                    var newItem = {};
+                    for (var k in itemToMove) {
+                        if (itemToMove.hasOwnProperty(k)) newItem[k] = itemToMove[k];
+                    }
+                    newItem.guest_number = targetGuestNumber;
+                    // Giữ nguyên old_guest_number (không thay đổi) để finishOrder biết guest gốc
+                    existing_order_items[targetGuestNumber].push(newItem);
+                    guest_assignments_changed = true; // Đánh dấu có thay đổi cần đồng bộ
+                }
             }
         } else {
-            // If quantity is 1, simply change the guest number
-            guest.guest_number = targetGuestNumber;
+            // Move a new item from cart_combo: comboIndex + "_" + itemIndex + "_" + guestIndex
+            var parts = itemId.split("_");
+            var cIdx = parseInt(parts[0]);
+            var iIdx = parseInt(parts[1]);
+            var gIdxSource = parseInt(parts[2]);
+
+            if (cart_combo[cIdx] && cart_combo[cIdx].combo_items[iIdx]) {
+                var cartItem = cart_combo[cIdx].combo_items[iIdx];
+                var guestSource = cartItem.guests[gIdxSource];
+
+                if (guestSource && guestSource.guest_number !== targetGuestNumber) {
+                    // Find or create target guest entry in cartItem.guests
+                    var targetGuestEntry = cartItem.guests.find(function(g) { return g.guest_number === targetGuestNumber; });
+                    
+                    if (targetGuestEntry) {
+                        // Merge quantity if same note and options (Simplified for now)
+                        if ((targetGuestEntry.note || "") === (guestSource.note || "")) {
+                            targetGuestEntry.guest_quantity += guestSource.guest_quantity;
+                        } else {
+                            cartItem.guests.push(Object.assign({}, guestSource, { guest_number: targetGuestNumber }));
+                        }
+                    } else {
+                        // Create new entry for target guest
+                        var newGuestEntry = Object.assign({}, guestSource);
+                        newGuestEntry.guest_number = targetGuestNumber;
+                        cartItem.guests.push(newGuestEntry);
+                    }
+                    
+                    // Mark for deletion from source
+                    itemsToDeleteFromCart.push({ cartItem: cartItem, guestIndex: gIdxSource });
+                }
+            }
         }
+    });
+
+    // Clean up deleted existing items (sort descending by index to avoid shifting issues)
+    itemsToDeleteFromExisting.sort(function(a, b) { return b.index - a.index; });
+    itemsToDeleteFromExisting.forEach(function(del) {
+        existing_order_items[del.guest].splice(del.index, 1);
+    });
+
+    // Clean up deleted cart_combo items (sort descending by guestIndex per cartItem)
+    itemsToDeleteFromCart.sort(function(a, b) { return b.guestIndex - a.guestIndex; });
+    itemsToDeleteFromCart.forEach(function(del) {
+        del.cartItem.guests.splice(del.guestIndex, 1);
     });
 
     // Clear selection
     selectedItemsToMove = [];
 
-    // Refresh the dialog
-    showMoveItemDialog();
+    // Refresh the dialog (full refresh)
+    showMoveItemDialog(false);
 
     // Refresh the main cart display
     showCart();
-
-    // Show success message
-    let targetGuestTitle = getGuestTitle(targetGuestNumber);
-    // alert(`Items moved successfully to ${targetGuestTitle}!`);
 }
 
-// Handle guest box click for moving items
+// Handle item selection in the move dialog
+window.handleItemSelectionClick = function(itemId, event) {
+    // Prevent the click from bubbling up to the guest box (which triggers moveSelectedItems)
+    if (event) {
+        if (event.stopPropagation) event.stopPropagation();
+        if (event.preventDefault) event.preventDefault();
+    }
+
+    var index = selectedItemsToMove.indexOf(itemId);
+    if (index > -1) {
+        selectedItemsToMove.splice(index, 1);
+    } else {
+        selectedItemsToMove.push(itemId);
+    }
+    
+    // Refresh the dialog to update visuals for both old and new items
+    showMoveItemDialog(true);
+};
+
+// Handle guest box click for moving selected items to that guest
 window.handleGuestBoxClick = function (targetGuestNumber) {
     if (selectedItemsToMove.length === 0) {
         return; // Do nothing if no items selected
     }
 
-    // Check if any selected items are already in the target guest
-    let hasItemsInTarget = false;
-    selectedItemsToMove.forEach((itemKey) => {
-        let parts = itemKey.split("_");
-        let comboIndex = parseInt(parts[0]);
-        let itemIndex = parseInt(parts[1]);
-        let guestIndex = parseInt(parts[2]);
-
-        let guest =
-            cart_combo[comboIndex].combo_items[itemIndex].guests[guestIndex];
-        if (guest.guest_number === targetGuestNumber) {
-            hasItemsInTarget = true;
-        }
-    });
-
-    if (hasItemsInTarget) {
-        // alert('Some selected items are already in this guest. Please deselect them first.');
-        return;
-    }
-
     // Confirm move action
-    let targetGuestTitle = getGuestTitle(targetGuestNumber);
-    // if (
-    // 	confirm(
-    // 		`Move ${selectedItemsToMove.length} selected item(s) to ${targetGuestTitle}?`
-    // 	)
-    // ) {
     moveSelectedItems(targetGuestNumber);
-    // }
 };
 
 // Initialize offline indicator when page loads
-$(document).ready(() => {
+$(document).ready(function() {
     createOfflineIndicator();
 
     // Update indicator every 5 seconds
-    setInterval(() => {
+    setInterval(function() {
         updateOfflineIndicator();
     }, 5000);
 });

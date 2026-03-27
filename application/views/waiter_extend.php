@@ -1080,22 +1080,22 @@
 
     // Move Item Dialog HTML Structure
     function createMoveItemDialogHTML() {
-        return `
-        <div id="moveItemDialog" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background-color:rgba(0,0,0,0.5);z-index:9999;">
-            <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:white;border-radius:8px;padding:20px;width:90%;height:90%;overflow-y:auto;box-shadow:0 4px 20px rgba(0,0,0,0.3);">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;border-bottom:2px solid #eee;padding-bottom:10px;">
-                    <h3 style="margin:0;color:#333;font-size:1.5em;">Move Items Between Guests</h3>
-                    <button onclick="closeMoveItemDialog()" style="background:none;border:none;font-size:24px;color:#999;cursor:pointer;padding:5px;">&times;</button>
-                </div>
-                <div id="guestBoxesContainer" style="display:flex;gap:15px;flex-wrap:wrap;justify-content:center;">
-                    <!-- Guest boxes will be dynamically inserted here -->
-                </div>
-                <div style="text-align:center;margin-top:20px;padding-top:15px;border-top:1px solid #eee;">
-                    <button onclick="closeMoveItemDialog()" style="background-color:#6c757d;color:white;border:none;padding:10px 20px;border-radius:4px;cursor:pointer;font-size:14px;">Close</button>
-                </div>
-            </div>
-        </div>
-    `;
+        return (
+            "<div id='moveItemDialog' style='display:none;position:fixed;top:0;left:0;width:100%;height:100%;background-color:rgba(0,0,0,0.5);z-index:9999;'>" +
+                "<div style='position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:white;border-radius:8px;padding:20px;width:90%;height:90%;overflow-y:auto;box-shadow:0 4px 20px rgba(0,0,0,0.3);'>" +
+                    "<div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;border-bottom:2px solid #eee;padding-bottom:10px;'>" +
+                        "<h3 style='margin:0;color:#333;font-size:1.5em;'>Move Items Between Guests</h3>" +
+                        "<button onclick='closeMoveItemDialog()' style='background:none;border:none;font-size:24px;color:#999;cursor:pointer;padding:5px;'>&times;</button>" +
+                    "</div>" +
+                    "<div id='guestBoxesContainer' style='display:flex;gap:15px;flex-wrap:wrap;justify-content:center;'>" +
+                        "<!-- Guest boxes will be dynamically inserted here -->" +
+                    "</div>" +
+                    "<div style='text-align:center;margin-top:20px;padding-top:15px;border-top:1px solid #eee;'>" +
+                        "<button onclick='closeMoveItemDialog()' style='background-color:#6c757d;color:white;border:none;padding:10px 20px;border-radius:4px;cursor:pointer;font-size:14px;'>Close</button>" +
+                    "</div>" +
+                "</div>" +
+            "</div>"
+        );
     }
 
     // Add the dialog HTML to the page
