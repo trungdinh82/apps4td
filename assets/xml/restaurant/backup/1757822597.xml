@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders>  <order time="1757671436" type="kitchen" user="testing" table="6" alert="" delete_reason="" product="" addon="" package="dine" package_info="" print_to_kitchen="print" discount_type="" discount_price="">
+	 <items quantity_paid="0" note=" Egg Drop Soup " addon="0" hold="" cooked="">
+		<code>P3</code>
+		<name>Pho Chicken</name>
+		<price>10.49</price>
+		<color>#ffff33</color>
+		<category>appetize</category>
+		<quantity>1</quantity>
+	 </items>
+ </order>
+</Orders>

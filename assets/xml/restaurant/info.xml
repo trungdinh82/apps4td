@@ -9,7 +9,7 @@
 		<minus_item_from_manager/>
 		<kitchen_alert>0</kitchen_alert>
 		<togo_name_list/>
-	<total_order>1</total_order></info>
+	<total_order>0</total_order></info>
 	<config>
 		<item name="retaurant_name" type="textarea">
 			<title>Restaurant Name</title>
@@ -60,7 +60,7 @@
         
 		<item name="more_service" type="textarea">
 			<title>More Service</title>
-			<value>Door Dash,Grub Hub,Uber Eat</value>
+			<value>Door Dash,Grub Hub,Uber Eat,Favor 15</value>
 		</item>
 		
 		<item name="food_note" type="textarea">

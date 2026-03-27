@@ -1,0 +1,49 @@
+#loading_page {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important;
+    grid-auto-rows: calc((100vh / 2) - 58px);
+    /* 1 dòng */
+    grid-auto-flow: dense;
+    /* giúp item cao lấp chỗ trống đúng cách */
+    gap: 15px !important;
+    height: 100vh !important;
+    overflow-y: auto !important;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.orderTable {
+    border: 2px solid #000;
+    border-radius: 10px;
+    background: #fff;
+    /* overflow: hidden; */
+    /* chặn nội dung tràn khi cuộn bên trong */
+    display: flex;
+    flex-direction: column;
+}
+
+.orderTable h4 {
+    margin: 0;
+    padding: 6px;
+    background: #eee;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1em;
+    border-bottom: 1px solid #ccc;
+    flex-shrink: 0;
+}
+
+.orderBody {
+    padding: 6px;
+    flex: 1;
+    overflow-y: auto;
+    /* scroll trong item nếu dài quá */
+}
+
+.orderTable.tall {
+    grid-row: span 2;
+}
+
+.orderTable.extraTall {
+    grid-row: span 3;
+}
