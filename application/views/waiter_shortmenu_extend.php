@@ -889,7 +889,7 @@ $kitchen_pos = false;
 $tax = {tax};
 
 $(function(){
-	$.getScript( assets + "js/functions/waiter_extend.js", function( data, textStatus, jqxhr ) {
+	$.getScript( assets + "js/functions/waiter_extend.js?v=20260329.5", function( data, textStatus, jqxhr ) {
 		// success
 	});
 

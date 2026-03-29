@@ -441,7 +441,7 @@ $( function() {
 	}
 	
 	// load table
-	var default_table = '<div class="ui-widget-content draggable square" onclick="table_click(this)" ondblclick = "edit(this)" align="middle" ref="1" style="width:115px;height:115px;border-radius:20px;"><table><tr><td class="tableTitle" width="85%">0</td><td valign="top" style="padding-top:10px;padding-right:3px;">2</td></tr></table><span class="cost"></span><br><h5 style="margin-top:15px;" class="timing_count" ref="0">Stayed 13 mins</h5></div>';
+	var default_table = '<div class="ui-widget-content draggable square" onclick="table_click(this)" ondblclick = "edit(this)" align="middle" ref="1" style="width:115px;height:115px;border-radius:20px;"><table><tr><td class="tableTitle" width="85%">0</td><td valign="top" style="padding-top:10px;padding-right:3px;">2</td></tr></table><span class="cost"></span><br><h5 style="margin-top:15px;padding-left:22px;" class="timing_count" ref="0">1m</h5></div>';
 
 	setInterval(function(){ loadFunctions() }, 1000);
 	
@@ -1153,7 +1153,7 @@ const countTiming = (timingCount) => {
 	let sub_time = current_time - user_time
 	
 	if( parseInt(sub_time/60) > 0 ){
-		$string = parseInt(sub_time/60) + " hours ";
+		$string = parseInt(sub_time/60) + "h ";
 		sub_time = sub_time % 60;
 	} 
 		
@@ -1265,7 +1265,7 @@ window.loadFunctions = function(){
 					$(this).find("span.cost").html( "$"+current[0].table_total.toFixed(2) ).show().offset( { top: $(this).offset().top+ $(this).height()/2 + 35, left: $(this).offset().left +25 })
 
 					time_return = countTiming( current[0].timming )
-					$(this).find("h5.timing_count").html("Stayed " + time_return + " mins").show()
+					$(this).find("h5.timing_count").html( time_return + "m").show()
 					
 				}else{
 					$(this).css({"color":COLOR1, "border-color": BORDER_COLOR1, "background-color": BG_COLOR1});
@@ -2276,6 +2276,146 @@ $( function() {
 
 
 	// END Payment SECTION
+
+	window.openTicket = function(ide) {
+		var response = confirm("Would you like to Reopen this Order?");
+		if (response == true) {
+			$.ajax({
+				type: "POST",
+				url: '{site_url}/loading',
+				data: { 'type': 'open_order_again', 'time_id': ide },
+				success: function(data) {
+					if (data) {
+						alert("Open Successfully");
+						refeshTip();
+					}
+				}
+			});
+		}
+	}
+
+	window.printOrder2 = function(timeOrder) {
+		open('POST', "{site_url}loading/print_order_kitchen2", { "timeOrder": timeOrder }, '_blank');
+	};
+
+	window.printForKitchen = function(timeOrder) {
+		open('POST', "{site_url}loading/print_order_kitchen", { "timeOrder": timeOrder }, '_blank');
+	};
+
+	window.avoidTicket = function(element, ide) {
+		var reason = prompt("Reason for voiding this ticket? (Minimum 6 characters)");
+		if (reason != null && reason.trim().length > 5) {
+			$.ajax({
+				type: "POST",
+				url: '{site_url}/loading',
+				data: { 'type': 'delete_order', 'time_id': ide, 'reason': reason.trim() },
+				success: function(data) {
+					if (data) {
+						alert("Order voided successfully");
+						refeshTip();
+					}
+				}
+			});
+		} else if (reason != null) {
+			alert("Minimum length of reason is 6 characters");
+		}
+	}
+
+	window.update_tip = function(element, time_id, index = null) {
+		var tip_amount = $(element).val();
+		$.ajax({
+			type: "POST",
+			url: '{site_url}loading',
+			data: { 'type': 'save_tip', 'time_id': time_id, 'tip_amount': tip_amount, 'index': index },
+			success: function(data) {
+				if (data == "success") {
+					$(element).css('background-color', '#d4edda');
+					setTimeout(function(){ $(element).css('background-color', ''); }, 1000);
+				} else if (data.startsWith("success_adjust|")) {
+					$(element).css('background-color', '#d4edda');
+					setTimeout(function(){ $(element).css('background-color', ''); }, 1000);
+					var refNum = data.split("|")[1];
+					// Terminal Adjust request
+					if (typeof terminalJSON === "function") {
+						terminalJSON("adjust", refNum, 0, tip_amount);
+					} else {
+						alert("Terminal integration not available on this page.");
+					}
+				} else {
+					alert("Failed to save tip.");
+				}
+			}
+		});
+	}
+
+	window.formatTip = function(el, e) {
+		// Only allow numbers, backspace, tab, enter, and arrow keys
+		const allowedKeys = [8, 9, 13, 37, 38, 39, 40, 46];
+		const isNumber = (e.keyCode >= 48 && e.keyCode <= 57) || (e.keyCode >= 96 && e.keyCode <= 105);
+		
+		if (!isNumber && !allowedKeys.includes(e.keyCode)) {
+			e.preventDefault();
+			return;
+		}
+
+		if (isNumber) {
+			e.preventDefault();
+			let char = e.key;
+			let val = el.value.replace(/[^0-9]/g, "");
+			// Handle leading zeros by parsing to int then back to string
+			val = (parseInt(val + char, 10)).toString();
+			el.value = (parseFloat(val) / 100).toFixed(2);
+		} else if (e.keyCode === 8) {
+			e.preventDefault();
+			let val = el.value.replace(/[^0-9]/g, "");
+			val = val.slice(0, -1);
+			if (val === "" || isNaN(parseInt(val))) val = "0";
+			el.value = (parseFloat(val) / 100).toFixed(2);
+		}
+	}
+
+	window.refresh_tip_management = function() {
+		// Try to use the stored data from the last successful login
+		if (typeof temp_note !== "undefined" && temp_note["user"]) {
+			tip_step2(temp_note["user"], temp_note["type"]);
+		} else {
+			// Fallback: Re-prompt if we don't have the user token
+			tip_step1();
+		}
+	}
+
+	window.add_manual_tip = function(time_id) {
+		$.ajax({
+			type: "POST",
+			url: '{site_url}loading',
+			data: { 'type': 'add_manual_tip', 'time_id': time_id },
+			success: function(data) {
+				if (data == "success") {
+					// Refresh the list to show the new record without password prompt
+					refresh_tip_management();
+				}
+			}
+		});
+	}
+
+	window.terminalJSON = function(type, invoice = "", amount = 0, tip = 0) {
+		var form = document.createElement("form");
+		form.action = "{site_url}loading/terminal_json";
+		form.method = "POST";
+		form.target = "_blank";
+		
+		var data = { "type": type, "invoice": invoice, 'amount': amount, 'tip': tip };
+		for (var key in data) {
+			var input = document.createElement("textarea");
+			input.name = key;
+			input.value = data[key];
+			form.appendChild(input);
+		}
+		form.style.display = 'none';
+		document.body.appendChild(form);
+		form.submit();
+	};
+
 })
 
 </script>

@@ -214,6 +214,9 @@ class Configs extends MY_Controller {
 					  `DISCOUNT` float NOT NULL DEFAULT '0',
 					  `DISCOUNT_PERCENT` int(3) NOT NULL,
 					  `EXTRA` varchar(255) NOT NULL,
+					  `TIP_CASH` float NOT NULL DEFAULT 0,
+					  `TIP_CREDIT` float NOT NULL DEFAULT 0,
+					  `TIP_DETAILS` text NULL,
 					   PRIMARY KEY (`ID`)
 					) ENGINE=InnoDB DEFAULT CHARSET=latin1;";
 			  $result = $CI->my_model->query( $sql );	

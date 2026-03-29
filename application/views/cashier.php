@@ -195,9 +195,10 @@
 
             </div>
             <div style="float:right;margin-bottom: 10px;margin-top:20px;">
-                <button type="button" class="btn btn-danger" id="switch_loading">Return</button> &nbsp;&nbsp;
-
+                <span id="offline_indicator" style="display:none; background-color:#dc3545; color:white; font-weight:bold; font-size:1.1em; padding:8px 15px; border-radius:8px; border: 2px solid #8b0000; box-shadow: 0px 0px 10px #dc3545;">&#10060; OFFLINE</span> &nbsp;&nbsp;
                 <button type="button" class="btn btn-info" id="re_print">Re Print</button> &nbsp;&nbsp;
+                <button type="button" class="btn btn-success" id="tip_management">Tip Management</button> &nbsp;&nbsp;
+                <button type="button" class="btn btn-danger" id="switch_loading">Return</button> &nbsp;&nbsp;
 
             </div>
             <br clear="both" />
@@ -839,7 +840,7 @@
                 $("#loading_page").fadeIn(3000);
                 $('#loading_frame').hide();
 
-                $('#re_print, #switch_loading').show();
+                $('#re_print, #tip_management, #switch_loading').show();
                 $(this).hide();
 
                 //$(this).hide();
@@ -1378,10 +1379,10 @@
 
 
             // re print
-            $('#re_print').click(function() {
+            $('#re_print, #tip_management').click(function() {
 
                 $('#payment_list, #switch_loading').show();
-                $(this).hide();
+                $('#re_print, #tip_management').hide();
                 $("#loading_page, #loading_page2, #loading_frame").hide();
 
                 $.ajax({
@@ -1404,22 +1405,121 @@
 
             // avoid a ticket
             window.avoidTicket = function(element, timeLine) {
+                var reason = prompt("Reason for voiding this ticket? (Minimum 6 characters)");
+                if (reason != null && reason.trim().length > 5) {
+                    $.ajax({
+                        type: "POST",
+                        url: '{site_url}/loading',
+                        data: {
+                            'type': 'delete_order',
+                            'time_id': timeLine,
+                            'reason': reason.trim()
+                        },
+                        success: function(data) {
+                            if (data) {
+                                alert("Order voided successfully");
+                                $('#re_print').click(); // Refresh the list
+                            }
+                        },
+                        error: function(err) {
+                            // alert(err)
+                        }
+                    });
+                } else if (reason != null) {
+                    alert("Minimum length of reason is 6 characters");
+                }
+            }
 
-
-                return
+            window.update_tip = function(element, time_id, index = null) {
+                var tip_amount = $(element).val();
                 $.ajax({
                     type: "POST",
-                    url: '{site_url}/loading',
+                    url: '{site_url}loading',
                     data: {
-                        'type': 'delete_order',
-                        'time_id': timeLine
+                        'type': 'save_tip',
+                        'time_id': time_id,
+                        'tip_amount': tip_amount,
+                        'index': index
                     },
                     success: function(data) {
-                        if (data)
-                            $(element).parent().parent().parent().parent().hide();
+                        if (data == "success") {
+                            $(element).css('background-color', '#d4edda');
+                            setTimeout(function() {
+                                $(element).css('background-color', '');
+                            }, 1000);
+                        } else if (data.startsWith("success_adjust|")) {
+                            $(element).css('background-color', '#d4edda');
+                            setTimeout(function() {
+                                $(element).css('background-color', '');
+                            }, 1000);
+                            var refNum = data.split("|")[1];
+                            if (typeof terminalJSON === "function") {
+                                terminalJSON("adjust", refNum, 0, tip_amount);
+                            } else {
+                                alert("Terminal integration not available.");
+                            }
+                        } else {
+                            alert("Failed to save tip.");
+                        }
+                    }
+                });
+            }
+
+            window.formatTip = function(el, e) {
+                // Only allow numbers, backspace, tab, enter, and arrow keys
+                const allowedKeys = [8, 9, 13, 37, 38, 39, 40, 46];
+                const isNumber = (e.keyCode >= 48 && e.keyCode <= 57) || (e.keyCode >= 96 && e.keyCode <= 105);
+
+                if (!isNumber && !allowedKeys.includes(e.keyCode)) {
+                    e.preventDefault();
+                    return;
+                }
+
+                if (isNumber) {
+                    e.preventDefault();
+                    let char = e.key;
+                    let val = el.value.replace(/[^0-9]/g, "");
+                    val = (parseInt(val + char, 10)).toString();
+                    el.value = (parseFloat(val) / 100).toFixed(2);
+                } else if (e.keyCode === 8) {
+                    e.preventDefault();
+                    let val = el.value.replace(/[^0-9]/g, "");
+                    val = val.slice(0, -1);
+                    if (val === "" || isNaN(parseInt(val))) val = "0";
+                    el.value = (parseFloat(val) / 100).toFixed(2);
+                }
+            }
+
+            window.refresh_tip_management = function() {
+                // Direct AJAX call to reload the tip table
+                $.ajax({
+                    type: "POST",
+                    url: '{site_url}loading',
+                    data: { 'type': 're_print' },
+                    success: function(data) {
+                        if (data) {
+                            $("#payment_list").html(data);
+                            // Ensure the container is shown
+                            $('#payment_list, #switch_loading').show();
+                            $('#re_print, #tip_management').hide();
+                        }
+                    }
+                });
+            }
+
+            window.add_manual_tip = function(time_id) {
+                $.ajax({
+                    type: "POST",
+                    url: '{site_url}loading',
+                    data: {
+                        'type': 'add_manual_tip',
+                        'time_id': time_id
                     },
-                    error: function(err) {
-                        // alert(err)
+                    success: function(data) {
+                        if (data == "success") {
+                            // Refresh the list immediately
+                            refresh_tip_management();
+                        }
                     }
                 });
             }
@@ -1607,6 +1707,23 @@
                 if (string.length < 2)
                     string = main_id;
 
+                if (!navigator.onLine && typeof window.cashier_queueOfflineTablePayment === 'function') {
+                    if (length > 0) {
+                        alert('Partial payment is not supported while offline. Pay the full table or reconnect.');
+                        return;
+                    }
+                    window.cashier_queueOfflineTablePayment(main_id, methodType);
+                    closeModel();
+                    resetDiscount();
+                    $("#submitButton").hide();
+                    repeat_tooltip_max = 0;
+                    $('#loading_page span[ref=' + key + ']').parent('div').remove();
+                    $("#switch_loading").click();
+                    $('#offline_indicator').show();
+                    alert('Payment saved offline. Will complete when internet returns.');
+                    return;
+                }
+
                 //alert('itemList:'+ string +'--discount_price:'+discount_price+'--discount_type:'+discount_type+'--methodType:' +methodType)
                 //return
                 $.ajax({
@@ -1617,7 +1734,8 @@
                         'itemList': string,
                         'discount_price': discount_price,
                         'discount_type': discount_type,
-                        'methodType': methodType
+                        'methodType': methodType,
+                        'terminal_refnum': (typeof terminal_refnum_global !== 'undefined') ? terminal_refnum_global : ""
                     },
                     success: function(data) {
                         resetDiscount();
@@ -1892,6 +2010,7 @@
                                 array_time = ''
                                 $("#loading_page").html('');
                                 alert("Open Successfully")
+                                $('#tip_management').click(); // Refresh the tip management list
                             }
                         },
                         error: function(err) {
@@ -2079,14 +2198,35 @@
                 // alert(submit_type+" "+ subtotal_global)
             });
 
+            window.terminal_refnum_global = "";
+
             window.done_payment = function() {
-                if (wait_for_terminal) {
+                var execute_payment = function() {
                     closeModel();
                     makePayment();
                     $("#submitButton").hide();
                     repeat_tooltip_max = 0;
                     wait_for_terminal = false;
-                    alert(4)
+                };
+
+                if (methodType == 'credit') {
+                    // Fetch the refnum from Terminal.php
+                    $.ajax({
+                        type: "POST",
+                        url: "{site_url}terminal/getData",
+                        data: { 'kind': "terminal_refnum" },
+                        success: function(data) {
+                            terminal_refnum_global = data.trim();
+                            execute_payment();
+                        },
+                        error: function() {
+                            terminal_refnum_global = "";
+                            execute_payment();
+                        }
+                    });
+                } else {
+                    terminal_refnum_global = "";
+                    execute_payment();
                 }
             }
 
@@ -2109,7 +2249,7 @@
                                 wait_for_terminal = false;
                                 done_payment();
                             } else {
-                                alert(data);
+                                // wait
                             }
 
                         },
@@ -2529,13 +2669,14 @@
 
             //load tables without wait for few second
             var count_loaded = false
-            if (!count_loaded) {
+            if (!count_loaded && navigator.onLine) {
                 checkAccount();
                 count_loaded = true
             }
 
             // this will run after every 5 seconds
             setInterval(function() {
+                if (!navigator.onLine) return;
                 checkAccount();
                 review_exist_table();
                 getTooltip()
@@ -2544,6 +2685,7 @@
             }, 4000);
 
             setInterval(function() {
+                if (!navigator.onLine) return;
                 format_copy_file();
                 //testing_file();
             }, 1000);
@@ -2909,15 +3051,16 @@
              */
 
             offline_red_color = false;
-            setInterval(function() {
-                if (offline_red_color) {
-                    $("#offline").css("color", "red");
+            function updateOfflineBadge() {
+                if (!navigator.onLine) {
+                    $("#offline").show();
+                    $("#offline").css("color", offline_red_color ? "red" : "blue");
+                    offline_red_color = !offline_red_color;
                 } else {
-                    $("#offline").css("color", "blue");
+                    $("#offline").hide();
                 }
-
-                offline_red_color = !offline_red_color;
-            }, 800)
+            }
+            setInterval(updateOfflineBadge, 800);
 
             /**
              * for offline Orders
@@ -2991,4 +3134,28 @@
     </script>
 
     <script src="{assets}js/slidebars.js"></script>
+    <script src="{assets}js/functions/cashier_offline_engine.js?v=20260329.10"></script>
+    <script>
+        window.cashier_site_url = '{site_url}';
+        // Inline core functions to prevent "Parent refresh function not found" errors
+        window.cashier_refreshOfflineUI = function() {
+            console.log('[Cashier Parent] Manual refresh triggered from iframe');
+            if (typeof displayOfflineOrdersOnly === 'function') {
+                $('#offline_indicator').show();
+                displayOfflineOrdersOnly();
+            } else {
+                console.log('[Cashier Parent] cashier.js not loaded, forcing reload...');
+                location.assign(window.cashier_site_url + 'cashier');
+            }
+        };
+
+        window.cashier_navigate = function() {
+            var url = window.cashier_site_url + 'cashier';
+            console.log('[Cashier Nav] Navigating to: ' + url);
+            window.location.assign(url);
+        };
+    </script>
     <script src="{assets}js/scriptbars.js"></script>
+
+    <script>window.cashier_site_url = '{site_url}';</script>
+    <script src="{assets}js/functions/cashier.js?v=20260329.10"></script>

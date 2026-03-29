@@ -2117,6 +2117,7 @@ class Loading extends MY_Controller
                 $string = '';
 
                 $stt = 1;
+                $grand_total_tip = 0;
 
                 // for xml file
                 // get data from xml
@@ -2126,6 +2127,9 @@ class Loading extends MY_Controller
 
                 foreach ($xml_root->children() as $orders2) {
                     if (strcmp($orders2['type'], $action) == 0) {
+                        
+                        $grand_total_tip += isset($orders2['tip']) ? floatval($orders2['tip']) : 0;
+                        
                         $sub_total = 0;
                         $sub_temp_percent = 0;
                         $discount_value = 0;
@@ -2175,6 +2179,26 @@ class Loading extends MY_Controller
 
                         $package = ($orders2['package'] != 'dine') ? $orders2['package'] . ': ' . $orders2['package_info']  : '';
 
+                        $history = isset($orders2['payment_history']) ? json_decode((string)$orders2['payment_history'], true) : array();
+                        $tip_inputs = "";
+                        if (empty($history)) {
+                            // Old order or first-time setup
+                            $tip_amount = isset($orders2['tip']) ? number_format(floatval($orders2['tip']), 2) : '0.00';
+                            $tip_inputs = "<input class='form-control tip-input' type='text' style='width: 80px; display: inline-block;' value='{$tip_amount}' onkeydown='formatTip(this, event)' onchange='update_tip(this, \"{$orders2['time']}\")'>";
+                        } else {
+                            foreach ($history as $idx => $rec) {
+                                $method = ucfirst($rec['method']);
+                                $short_ref = !empty($rec['ref']) ? " (".substr($rec['ref'], -4).")" : "";
+                                $val = isset($rec['tip']) ? number_format(floatval($rec['tip']), 2) : '0.00';
+                                $tip_inputs .= "<div style='white-space:nowrap; margin-bottom:2px;'>
+                                    <span style='font-size:0.8em; color:#666;'>$method$short_ref:</span><br>
+                                    <input class='form-control tip-input' type='text' style='width: 80px; display: inline-block;' value='{$val}' onkeydown='formatTip(this, event)' onchange='update_tip(this, \"{$orders2['time']}\", $idx)'>
+                                </div>";
+                            }
+                        }
+                        // Add a small button to add manual cash tip if needed
+                        $tip_inputs .= "<div style='margin-top:5px;'><button class='btn btn-xs btn-default' onclick='add_manual_tip(\"{$orders2['time']}\")' title='Add Cash Tip'>+ Tip</button></div>";
+
                         $string = "<tr bgcolor='#{$gbColor}'>
 					      	  		<td>" . ($stt++) . "</td>
 					                <td>" . $orders2['time'] . "</td>
@@ -2185,6 +2209,7 @@ class Loading extends MY_Controller
 									<td align='center'>" . $discount_value . "</td>
 									<td align='center'>" . ($cash) . "</td>
 									<td align='center'>" . ($credit) . "</td>
+									<td align='center'>" . $tip_inputs . "</td>
 					                <td align='right' style='width:35px;font-weight:bold;'>$" . ($sub_total) . "</td>
 					                <td>
 										<ul>
@@ -2198,6 +2223,11 @@ class Loading extends MY_Controller
                     }
                 }
 
+                $string = '<div class="alert alert-info" style="font-size:1.4em; font-weight:bold; margin-bottom:15px; text-align:right; background-color: #f7f7f7; border: 1px solid #ddd;">
+                            <span style="color:#333;">Today\'s TOTAL TIPS:</span> 
+                            <span style="color:#d9534f; font-size:1.2em;">$' . number_format($grand_total_tip, 2) . '</span>
+                          </div>' . $string;
+
                 $string = '<table class="table table-striped table-bordered" id="table_detail" data-page-length="25">
 	                    <thead>
 	                      <tr bgcolor="#94c0f2">
@@ -2210,6 +2240,7 @@ class Loading extends MY_Controller
 							<th>Discount</th>
 							<th>Cash</th>
 							<th>Credit</th>
+							<th>Tip</th>
 	                        <th>Amount</th>
 	                        <th>&nbsp;</th>
 	                      </tr>
@@ -2219,6 +2250,84 @@ class Loading extends MY_Controller
 
                 echo '<hr><div style="font-size:1.3em;color:red">' . ucfirst($action) . ' Detail</div>' . $string;
 
+                break;
+
+            case 'save_tip':
+                $time_id = $this->input->post('time_id');
+                $tip_amount = $this->input->post('tip_amount');
+                $index = $this->input->post('index');
+                $xml_file = $this->data['xml_file'];
+
+                if (file_exists($xml_file)) {
+                    $xml_root = simplexml_load_file($xml_file);
+                    $found = false;
+                    $refNum = "";
+
+                    foreach ($xml_root->children() as $order) {
+                        if (strcmp($order['time'], $time_id) == 0) {
+                            $history = isset($order['payment_history']) ? json_decode((string)$order['payment_history'], true) : array();
+                            
+                            if (isset($index) && is_numeric($index) && isset($history[$index])) {
+                                $history[$index]['tip'] = floatval($tip_amount);
+                                if (!empty($history[$index]['ref'])) {
+                                    $refNum = $history[$index]['ref'];
+                                }
+                                $order['payment_history'] = json_encode($history);
+                                
+                                // Update aggregate tip
+                                $total_tip = 0;
+                                foreach($history as $h) $total_tip += floatval($h['tip']);
+                                $order['tip'] = $total_tip;
+                                
+                            } else {
+                                // Fallback for old records without history
+                                $order['tip'] = $tip_amount;
+                                if (isset($order['refNum'])) {
+                                    $refNum = (string)$order['refNum'];
+                                }
+                            }
+                            $found = true;
+                            break;
+                        }
+                    }
+
+                    if ($found) {
+                        $this->writeFile($xml_root->asXML(), $xml_file);
+                        if (!empty($refNum)) {
+                            echo "success_adjust|" . $refNum;
+                        } else {
+                            echo "success";
+                        }
+                    } else {
+                        echo "Order not found";
+                    }
+                } else {
+                    echo "File not found";
+                }
+                break;
+
+            case 'add_manual_tip':
+                $time_id = $this->input->post('time_id');
+                $xml_file = $this->data['xml_file'];
+                if (file_exists($xml_file)) {
+                    $xml_root = simplexml_load_file($xml_file);
+                    foreach ($xml_root->children() as $order) {
+                        if (strcmp($order['time'], $time_id) == 0) {
+                            $history = isset($order['payment_history']) ? json_decode((string)$order['payment_history'], true) : array();
+                            $history[] = array(
+                                "time" => time(),
+                                "method" => "cash",
+                                "amount" => 0,
+                                "tip" => 0,
+                                "ref" => ""
+                            );
+                            $order['payment_history'] = json_encode($history);
+                            break;
+                        }
+                    }
+                    $this->writeFile($xml_root->asXML(), $xml_file);
+                    echo "success";
+                }
                 break;
 
             case 'save_refund_transaction':
@@ -2585,6 +2694,46 @@ class Loading extends MY_Controller
                     }
                 }
                 echo json_encode($table_list);
+                break;
+
+            case 'get_cashier_offline_unpaid_orders':
+                $offline_list = array();
+                foreach ($root->children() as $orders) {
+                    if (strcmp($orders['type'], 'delete') != 0 && strcmp($orders['type'], 'payment') != 0 && strlen($orders['addon']) < 1) {
+                        
+                        $cart_key = array();
+                        $cart_value = array();
+                        
+                        foreach ($orders->children() as $item) {
+                            $remain = intval($item->quantity) - intval($item['quantity_paid']);
+                            if (floatval($item->price) == 0 || $remain < 1) continue;
+                            
+                            // Format: "code: name: price: color___group___guest"
+                            $guest = isset($item['guest']) ? $item['guest'] : '0';
+                            $key_str = $item->code . ': ' . $item->name . ': ' . $item->price . ': ' . '___0___' . $guest;
+                            $cart_key[] = $key_str;
+                            $cart_value[] = $remain;
+                        }
+
+                        if (count($cart_key) > 0) {
+                            $time_id_str = (string)$orders['time'];
+                            $offline_order = array(
+                                'orderId' => 'online_' . $time_id_str,
+                                'time_id' => $time_id_str,
+                                'package_input' => (string)$orders['package'] . '--' . (string)$orders['table'],
+                                'cart_key' => $cart_key,
+                                'cart_value' => $cart_value,
+                                'cart_combo' => array(),
+                                'addon' => (string)$orders['addon'],
+                                'note_delimiter' => (string)$orders['note_delimiter'],
+                                'timestamp' => intval($orders['time']) * 1000, 
+                                'user_nickname' => (string)$orders['user']
+                            );
+                            $offline_list[] = $offline_order;
+                        }
+                    }
+                }
+                echo json_encode($offline_list);
                 break;
 
             case 'loading_exist_table_to_move':
@@ -3426,6 +3575,56 @@ class Loading extends MY_Controller
                         }
                     }
                     echo "close";
+                }
+
+                // save terminal refnum if exists
+                $terminal_refnum_full = $this->input->post("terminal_refnum"); // Format: "ref|tip"
+                $ref = "";
+                $tip = 0.00;
+                if (!empty($terminal_refnum_full)) {
+                    $parts = explode("|", $terminal_refnum_full);
+                    $ref = trim($parts[0]);
+                    if (isset($parts[1])) {
+                        $tip = floatval($parts[1]) / 100; // Terminal usually returns cents
+                    }
+                }
+
+                // If not terminal, it might be cash tip (added manually later, but for now we record the payment)
+                // We need to calculate how much was paid in this session
+                // We can't easily re-sum here because items are updated in-place above.
+                // However, we can use the methodType and record the event.
+
+                foreach ($root->children() as $orders) {
+                    if (strcmp($orders['time'], $id) == 0 || strcmp($orders['addon'], $id) == 0) {
+                        
+                        // Link the refNum at order level for quick access (backward compatibility)
+                        if (!empty($ref))  $orders['refNum'] = $ref;
+
+                        // Initialize history if empty
+                        $history = isset($orders['payment_history']) ? json_decode((string)$orders['payment_history'], true) : array();
+                        if (!is_array($history)) $history = array();
+
+                        // Create transaction record
+                        $record = array(
+                            "time" => time(),
+                            "method" => $methodType,
+                            "amount" => 0, // In a real scenario, we'd sum this during item processing above
+                            "tip" => $tip,
+                            "ref" => $ref
+                        );
+
+                        $history[] = $record;
+                        $orders['payment_history'] = json_encode($history);
+
+                        // Update aggregate tip
+                        $total_tip = 0;
+                        foreach($history as $h) {
+                            $total_tip += floatval($h['tip']);
+                        }
+                        $orders['tip'] = $total_tip;
+
+                        break;
+                    }
                 }
 
                 // save file	

@@ -147,6 +147,7 @@ END;
 			
 		</div>
 		<div style="float:right;margin-bottom: 10px;margin-top:20px;">
+			<span id="offline_indicator" style="display:none; background-color:#dc3545; color:white; font-weight:bold; font-size:1.1em; padding:8px 15px; border-radius:8px; border: 2px solid #8b0000; box-shadow: 0px 0px 10px #dc3545;">&#10060; OFFLINE</span> &nbsp;&nbsp;
 			<button type="button" class="btn btn-danger" id="switch_loading">Return</button>	&nbsp;&nbsp;
 		
 			<button type="button" class="btn btn-info" id="re_print">Re Print</button>	&nbsp;&nbsp;
@@ -2680,6 +2681,10 @@ $(function () {
 
 <script src="{assets}js/slidebars.js"></script>
 <script src="{assets}js/scriptbars.js"></script>
+
+<script src="{assets}js/functions/cashier_offline_engine.js?v=20260329.7"></script>
+<script>window.cashier_site_url = '{site_url}';</script>
+<script src="{assets}js/functions/cashier.js?v=20260329.7"></script>
 
 <?php if(isset($chatting_box) && $chatting_box): ?>
 	<!--Start of Tawk.to Script-->

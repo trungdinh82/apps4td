@@ -29,6 +29,7 @@ class Terminal extends MY_Controller {
 		$this->dataInfo("tip"," ");
 		$this->dataInfo("status", " ");
 		$this->dataInfo("who_charge", " ");
+		$this->dataInfo("terminal_refnum", " ");
 	}
 
 	public function getData() {
@@ -41,6 +42,10 @@ class Terminal extends MY_Controller {
 					echo $this->dataInfo( $type );
 				break;
 
+			case 'terminal_refnum':
+					echo $this->dataInfo("terminal_refnum");
+				break;
+
 			case 'terminal':
 					echo $status = $this->dataInfo("status");
 
@@ -48,10 +53,7 @@ class Terminal extends MY_Controller {
 						$this->cleanDataStuff();
 
 				break;	
-				
 		}
-
-		
 	}
 
 	public function updateData() {
@@ -98,10 +100,14 @@ class Terminal extends MY_Controller {
 						$content = str_replace( $search_array, $replace_array, file_get_contents($file));
 						file_put_contents( $file, $content);
 
-						$this->dataInfo("tip", $arrayKey->Tip);
+						$this->dataInfo("tip", (string)$arrayKey->Tip);
 						$this->dataInfo("status", "trans_done");
 
 						$this->cleanDataAll();
+
+						// Save it AFTER cleanDataAll so it survives for polling
+						// Store both RefNum and Tip for audit trail
+						$this->dataInfo("terminal_refnum", (string)$arrayKey->RefNum . "|" . (string)$arrayKey->Tip);
 
 					}else if($arrayKey->Type == "fail"){
 						$this->dataInfo("status", "fail");

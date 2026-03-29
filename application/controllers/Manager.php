@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 defined('BASEPATH') or exit('No direct script access allowed');
 
 class Manager extends MY_Controller
@@ -195,6 +195,22 @@ class Manager extends MY_Controller
                 continue;
 
             // save to order
+            $tip_cash = 0;
+            $tip_credit = 0;
+            $tip_details = (string)$orders['payment_history'];
+            $history = json_decode($tip_details, true);
+            if ($history) {
+                foreach ($history as $rec) {
+                    if (isset($rec['method']) && $rec['method'] == 'cash') {
+                        $tip_cash += floatval($rec['tip']);
+                    } else {
+                        $tip_credit += floatval($rec['tip']);
+                    }
+                }
+            } else {
+                // Fallback for old orders or single tip attribute
+                $tip_cash = floatval($orders['tip']);
+            }
 
             $order_data = array(
                 'TYPE' => (string)$orders['type'],
@@ -205,7 +221,10 @@ class Manager extends MY_Controller
                 'REFUND' => floatval($orders['refund_money']),
                 'REFUND_NOTE' => (string)$orders['refund_note'],
                 'NOTE' => (string)$orders['delete_reason'],
-                'EXTRA' => ((string)$orders['package'] == 'dine') ? 'table:' . $orders['table'] : ''
+                'EXTRA' => ((string)$orders['package'] == 'dine') ? 'table:' . $orders['table'] : '',
+                'TIP_CASH' => $tip_cash,
+                'TIP_CREDIT' => $tip_credit,
+                'TIP_DETAILS' => $tip_details,
             );
 
             $this->my_model->set_table($this->data['order_table']);
@@ -339,6 +358,7 @@ class Manager extends MY_Controller
                         <th>ID</th>
                         <th>Time</th>
                         <th>Cashier</th>
+                        <th>Tip</th>
                         <th>Amount</th>
                         <th>Reason</th>
                       </tr>
@@ -365,6 +385,7 @@ class Manager extends MY_Controller
 			                <td>" . $orders2['time'] . "</td>
 			                <td>" . ($this->_convertDate($orders2['time'])) . "</td>
 			                <td>" . $orders2['user'] . "</td>
+                            <td align='right' style='width:35px;font-weight:bold;'>" . ($orders2['tip'] > 0 ? '$' . number_format(floatval($orders2['tip']), 2) : '') . "</td>
 			                <td align='right' style='width:35px;font-weight:bold;'>$" . (round(floatval($orders2['amount']) * (1 + $this->data['tax']), 2)) . "</td>
 			                <td>" . $orders2['reason'] . "</td>
 			              </tr>";
@@ -382,6 +403,7 @@ class Manager extends MY_Controller
 	                        <td>{$row->NUMBER}</td>
 	                        <td>" . ($this->_convertDate($row->NUMBER)) . "</td>
 	                        <td>{$row->CASHIER}</td>
+                            <td align='right' style='width:35px;font-weight:bold;'>" . ($row->TIP_CASH + $row->TIP_CREDIT > 0 ? '$' . number_format($row->TIP_CASH + $row->TIP_CREDIT, 2) : '') . "</td>
 	                        <td align='right' style='width:35px;font-weight:bold;'>$" . ($row->TOTAL_NO_TAX + $row->TAX) . "</td>
 	                        <td>{$row->REFUND_NOTE}</td>
 	                      </tr>";
@@ -414,7 +436,7 @@ class Manager extends MY_Controller
         }
 
         $my_sql = "SELECT 
-						ID, TYPE, NOTE, CREDIT, CASH, TAX, TOTAL_NO_TAX, PACKAGE 		
+						ID, TYPE, NOTE, CREDIT, CASH, TAX, TOTAL_NO_TAX, PACKAGE, TIP_CASH, TIP_CREDIT 		
 						
 					FROM `" . $this->data['order_table'] . "` 
 					WHERE NUMBER BETWEEN '$fromDate' and '$toDate' 
@@ -439,6 +461,7 @@ class Manager extends MY_Controller
                 $more_service[$key]['count'] = 0;
                 $more_service[$key]['cost'] = 0;
             }
+            $add_more_delete_area .= "<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>";
         }
 
         $string = '<table class="table active">
@@ -451,6 +474,9 @@ class Manager extends MY_Controller
 						<th>Tax</th>
 						<th>Discount</th>
                         <th>Revenue</th>
+                        <th>Tip Cash</th>
+                        <th>Tip Credit</th>
+                        <th>Total Tip</th>
                         <th>Dine In</th>
                         <th>Togo</th>
 						<th>Delivery</th>
@@ -467,6 +493,7 @@ class Manager extends MY_Controller
         $delete_item_num = 0;
 
         $total = $revenue = $cash_show = $credit_show = $tax = $refund = $delete_dollar = $open = $discount_total = $dine_cost = $togo_cost = $delivery_cost = 0.0;
+        $tip_cash_total = $tip_credit_total = 0.0;
 
         $tran_num = 0;
         $open_num = 0;
@@ -498,6 +525,8 @@ class Manager extends MY_Controller
                     $revenue += $row['TOTAL_NO_TAX'];
                     $cash_show += floatval($row['CASH']);
                     $credit_show += floatval($row['CREDIT']);
+                    $tip_cash_total += floatval($row['TIP_CASH']);
+                    $tip_credit_total += floatval($row['TIP_CREDIT']);
 
                     if (strlen($row['NOTE']) > 5) {
                         $delete_item_num++;
@@ -582,6 +611,21 @@ class Manager extends MY_Controller
                 $item_discount = 0;
                 if (strcmp($orders2['type'], 'payment') == 0) {
                     $tran_num2++;
+                    
+                    // aggregate tips from history
+                    $history = json_decode((string)$orders2['payment_history'], true);
+                    if ($history) {
+                        foreach ($history as $rec) {
+                            if (isset($rec['method']) && $rec['method'] == 'cash') {
+                                $tip_cash_total += floatval($rec['tip']);
+                            } else {
+                                $tip_credit_total += floatval($rec['tip']);
+                            }
+                        }
+                    } else {
+                        // fallback for single tip
+                        $tip_cash_total += floatval($orders2['tip']);
+                    }
                     $sub_total = 0;
                     $sub_cash = 0;
                     $sub_credit = 0;
@@ -705,6 +749,9 @@ class Manager extends MY_Controller
             "<td> $" . (round(($revenue + $total2) * ($this->data['tax']), 2)) . "</td>" .
             "<td> -$" . (round($discount_total, 2)) . "</td>" .
             "<td> $" . (round(($revenue + $total2 - $discount_total), 2)) . "</td>" .
+            "<td> $" . (number_format($tip_cash_total, 2)) . "</td>" .
+            "<td> $" . (number_format($tip_credit_total, 2)) . "</td>" .
+            "<td> $" . (number_format($tip_cash_total + $tip_credit_total, 2)) . "</td>" .
             "<td>" . ($dine) . "</td>" .
             "<td>" . ($togo) . "</td>" .
             "<td>" . ($delivery) . "</td>" .
@@ -725,6 +772,9 @@ class Manager extends MY_Controller
             "<td>&nbsp;</td>" .
             "<td>&nbsp;</td>" .
             "<td>&nbsp;</td>" .
+            "<td>&nbsp;</td>" .
+            "<td>&nbsp;</td>" .
+            "<td>&nbsp;</td>" .
             $add_service_more_refund .
             "<td>&nbsp;</td>" .
             "<td>{$refund_num}</td>" .
@@ -739,6 +789,9 @@ class Manager extends MY_Controller
             "<td> $" . (round(($revenue + $total2) * $this->data['tax'], 2) - round(($refund + $total_refund2) * $this->data['tax'], 2)) . "</td>" .
             "<td> -$" . (round(($discount_total), 2) - round(($refund + $total_refund2) * $this->data['tax'], 2)) . "</td>" .
             "<td> $" . (round(($revenue + $total2 - $discount_total), 2) - round(($refund + $total_refund2), 2)) . "</td>" .
+            "<td> $" . (number_format($tip_cash_total, 2)) . "</td>" .
+            "<td> $" . (number_format($tip_credit_total, 2)) . "</td>" .
+            "<td> $" . (number_format($tip_cash_total + $tip_credit_total, 2)) . "</td>" .
 
             "<td>" . "$" . number_format($dine_cost, 2) . "</td>" .
             "<td>" . "$" . number_format($togo_cost, 2)  . "</td>" .
@@ -751,6 +804,9 @@ class Manager extends MY_Controller
 
         $string .= "<tr class='info' style='font-weight:bolder;'>" .
             "<td>Order Average</td>" .
+            "<td>&nbsp;</td>" .
+            "<td>&nbsp;</td>" .
+            "<td>&nbsp;</td>" .
             "<td>&nbsp;</td>" .
             "<td>&nbsp;</td>" .
             "<td>&nbsp;</td>" .
@@ -1031,7 +1087,7 @@ class Manager extends MY_Controller
 
 
 
-        $my_sql = 'SELECT *, (SELECT sum( if(DISCOUNT_TYPE="percent", PRICE * DISCOUNT_PRICE/100, DISCOUNT_PRICE) ) FROM `' . $this->data['item_table'] . '` WHERE ' . $this->data['item_table'] . '.ORDER_ID = ' . $this->data['order_table'] . '.ID) as TOTAL_DISCOUNT from ' . $this->data['order_table'] . ' where ' . $where;
+        $my_sql = 'SELECT *, TIP_CASH, TIP_CREDIT, (SELECT sum( if(DISCOUNT_TYPE="percent", PRICE * DISCOUNT_PRICE/100, DISCOUNT_PRICE) ) FROM `' . $this->data['item_table'] . '` WHERE ' . $this->data['item_table'] . '.ORDER_ID = ' . $this->data['order_table'] . '.ID) as TOTAL_DISCOUNT from ' . $this->data['order_table'] . ' where ' . $where;
 
         $my_record_list = $this->my_model->query($my_sql);
 
@@ -1048,6 +1104,7 @@ class Manager extends MY_Controller
 						<th>Discount</th>
                         <!--th>Cash</th>
                         <th>Credit</th-->
+                        <th>Tip</th>
                         <th>Total</th>
                         
                         <th>&nbsp;</th>
@@ -1069,6 +1126,16 @@ class Manager extends MY_Controller
                     // don't show delete add on
                     if (strcmp($action, 'delete') == 0 && strlen($orders2['addon']) > 3)
                         continue;
+
+                    $sub_tip = 0;
+                    $history = json_decode((string)$orders2['payment_history'], true);
+                    if ($history) {
+                        foreach ($history as $rec) {
+                            $sub_tip += floatval($rec['tip']);
+                        }
+                    } else {
+                        $sub_tip = floatval($orders2['tip']);
+                    }
 
                     $sub_total = $sub_cash = $sub_credit = $discount_total = 0;
 
@@ -1123,6 +1190,7 @@ class Manager extends MY_Controller
 							<td align='center'>" . ($discount_total > 0 ? '-$' . number_format($discount_total, 2) : '') . "</td>
 			                <!--td align='right' style='width:35px;font-weight:bold;'>" . ($sub_cash > 0 ? '$' . number_format($sub_cash, 2) : '') . "</td>
 			                <td align='right' style='width:35px;font-weight:bold;'>" . ($sub_credit > 0 ? '$' . number_format($sub_credit, 2) : '') . "</td-->
+                            <td align='right' style='width:35px;font-weight:bold;'>" . ($sub_tip > 0 ? '$' . number_format($sub_tip, 2) : '') . "</td>
 			                <td align='right' style='width:35px;font-weight:bold;'>$" . (number_format($sub_total - $discount_total, 2)) . "</td>
 			                
 			                <td><a href='javascript:void(0)' onclick='printOrder(\"" . $orders2['time'] . "\",\"" . "nothing" . "\")' >Detail</a></td>
@@ -1156,6 +1224,7 @@ class Manager extends MY_Controller
 	                        <td> " . $tmp_type . "</td>
 	                        <td>" . $row["NOTE"] . "</td>
 							<td align='center'>" . (($discount_total > 0) ? '-$' . number_format($discount_total, 2) : '') . "</td>
+                            <td align='right' style='width:35px;font-weight:bold;'>" . (($row['TIP_CASH'] + $row['TIP_CREDIT'] > 0) ? '$' . number_format($row['TIP_CASH'] + $row['TIP_CREDIT'], 2) : '') . "</td>
 	                        <td align='right' style='width:35px;font-weight:bold;'>$" . number_format($row["TOTAL_NO_TAX"] + $row["TAX"] - $discount_total, 2) . "</td>
 	                        
 	                        <td><a href='javascript:void(0)' onclick='printOrder(\"" . $row["ID"] . "\",\"" . "data" . "\",\"" . $row["TAX"] . '/' . $tmp_type . "\"," . $row["DISCOUNT"] . ", " . $row["DISCOUNT_PERCENT"] . ")' >Detail</a></td>
@@ -1214,7 +1283,7 @@ class Manager extends MY_Controller
         }
 
         $data_array = array();
-        $data_array[] = array('#', 'Time', 'Server', 'Type', 'Cash', 'Credit', 'Total');
+        $data_array[] = array('#', 'Time', 'Server', 'Type', 'Cash', 'Credit', 'Tip', 'Total');
 
         $record_list = $this->my_model->getall(null, null, $where);
 
@@ -1238,6 +1307,16 @@ class Manager extends MY_Controller
                         $sub_total += $item2->quantity * floatval($item2->price);
                         $sub_cash += $item2['cash'] * floatval($item2->price);
                         $sub_credit += $item2['credit'] * floatval($item2->price);
+                    }
+
+                    $sub_tip = 0;
+                    $history = json_decode((string)$orders2['payment_history'], true);
+                    if ($history) {
+                        foreach ($history as $rec) {
+                            $sub_tip += floatval($rec['tip']);
+                        }
+                    } else {
+                        $sub_tip = floatval($orders2['tip']);
                     }
                     $sub_total += $sub_total * $this->data['tax'];
                     $sub_total = round($sub_total, 2);
@@ -1268,7 +1347,7 @@ class Manager extends MY_Controller
                     }
 
 
-                    $data_array[] = array($stt++, $this->_convertDate($orders2['time']), $orders2['user'], $orders2['package'], $tmp_cash, $tmp_credit, '$' . $sub_total);
+                    $data_array[] = array($stt++, $this->_convertDate($orders2['time']), $orders2['user'], $orders2['package'], $tmp_cash, $tmp_credit, '$' . $sub_tip, '$' . $sub_total);
                 }
             }
         }
@@ -1305,6 +1384,7 @@ class Manager extends MY_Controller
                     $row->PACKAGE,
                     $tmp_cash,
                     $tmp_credit,
+                    '$' . ($row->TIP_CASH + $row->TIP_CREDIT),
                     '$' . $total
                 );
             }
@@ -1347,9 +1427,9 @@ class Manager extends MY_Controller
         $data_array = array();
         // $data_array[] = array('Date','Amount', 'Cash', 'Credit','Discount', 'Refund');
 
-        $data_array[] = array('#', 'Date', 'Transaction', 'Dine In', 'Togo', 'Delivery', 'Cash', 'Credit', 'Total', 'Revenue', 'Tax');
+        $data_array[] = array('#', 'Date', 'Transaction', 'Dine In', 'Togo', 'Delivery', 'Cash', 'Credit', 'Tip Cash', 'Tip Credit', 'Total', 'Revenue', 'Tax');
 
-        $total_transaction = $total_dine = $total_togo = $total_delivery = $total_cash = $total_credit = $total_all = $total_revenue = $total_tax = 0;
+        $total_transaction = $total_dine = $total_togo = $total_delivery = $total_cash = $total_credit = $total_tip_cash = $total_tip_credit = $total_all = $total_revenue = $total_tax = 0;
 
         // initial value
         $fromDate_begin = $this->convertDateToTimeStamp($fromDate);
@@ -1371,13 +1451,15 @@ class Manager extends MY_Controller
             if ($record_list) {
 
                 $number++;
-                $tran_num = $revenue = $cash_show = $credit_show = $togo = $delivery = $dine = 0;
+                $tran_num = $revenue = $cash_show = $credit_show = $togo = $delivery = $dine = $tip_cash_show = $tip_credit_show = 0;
                 foreach ($record_list as $key => $row) {
 
                     $tran_num++;
                     $revenue += $row->TOTAL_NO_TAX;
                     $cash_show += floatval($row->CASH);
                     $credit_show += floatval($row->CREDIT);
+                    $tip_cash_show += floatval($row->TIP_CASH);
+                    $tip_credit_show += floatval($row->TIP_CREDIT);
 
 
                     switch ($row->PACKAGE):
@@ -1400,6 +1482,8 @@ class Manager extends MY_Controller
                 $total_delivery += $delivery;
                 $total_cash += round($cash_show * (1 + $this->data['tax']), 2);
                 $total_credit += round($credit_show * (1 + $this->data['tax']), 2);
+                $total_tip_cash += $tip_cash_show;
+                $total_tip_credit += $tip_credit_show;
                 $total_all += round(($cash_show + $credit_show) * (1 + $this->data['tax']), 2);
                 $total_revenue += round($revenue, 2);
                 $total_tax += round(($cash_show + $credit_show) * ($this->data['tax']), 2);
@@ -1413,6 +1497,8 @@ class Manager extends MY_Controller
                     $delivery,
                     '$' . round($cash_show * (1 + $this->data['tax']), 2),
                     '$' . round($credit_show * (1 + $this->data['tax']), 2),
+                    '$' . number_format($tip_cash_show, 2),
+                    '$' . number_format($tip_credit_show, 2),
                     '$' . round(($cash_show + $credit_show) * (1 + $this->data['tax']), 2),
                     '$' . round($revenue, 2),
                     '$' . round(($cash_show + $credit_show) * ($this->data['tax']), 2)
@@ -1491,7 +1577,7 @@ class Manager extends MY_Controller
         // }	
         $data_array[] = array('', '', '', '', '', '', '', '', '', '', '');
 
-        $data_array[] = array("Total", "", "", $total_dine, $total_togo, $total_delivery, '$' . $total_cash, '$' . $total_credit, '$' . $total_all, '$' . $total_revenue, '$' . $total_tax);
+        $data_array[] = array("Total", "", "", $total_dine, $total_togo, $total_delivery, '$' . $total_cash, '$' . $total_credit, '$' . number_format($total_tip_cash, 2), '$' . number_format($total_tip_credit, 2), '$' . $total_all, '$' . $total_revenue, '$' . $total_tax);
         $excel->writer->setData($data_array);
 
         $excel->writer->setDelimiter(",");                  // (optional) if delimiter not set, by default comma (",") will be used instead

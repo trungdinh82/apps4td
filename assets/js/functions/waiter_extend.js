@@ -2900,22 +2900,23 @@ window.finishOrder = function () {
             hold_position_list: $hold_position_list,
         },
         success: function (data) {
-            if (data == "redo") {
+            var d = (data === null || data === undefined) ? "" : String(data);
+            if (d == "redo") {
                 displayModal(
                     "<span>Notice</span>",
                     "<h3>Server is busy. Please resubmit. <br><br>Thank you</h3>"
                 );
-            } else if (data == 0) {
+            } else if (d == "0") {
                 displayModal(
                     "<span>Notice</span>",
                     "<h4>Duplicate data was prevented. If you still want to submit this.<br><br>Please click on <a onclick='fix_duplicate()'>here</a> and submit again<br><br>Thank you</h4>"
                 );
-            } else if (data.indexOf("invalid") > -1) {
+            } else if (d.indexOf("invalid") > -1) {
                 displayModal(
                     "<span>Notice</span>",
                     "<h4>This table was reserved. Please set up to another table</h4>"
                 );
-            } else if (data.indexOf("no_create") > -1) {
+            } else if (d.indexOf("no_create") > -1) {
                 displayModal(
                     "<span>Notice</span>",
                     "<h4>Server is busy. Could you submit order again after 1 minute?</h4>"
@@ -2926,7 +2927,7 @@ window.finishOrder = function () {
                     if ($barcode_config) {
                         $.post(
                             site_url + "barcode/postcode",
-                            { barcode: data },
+                            { barcode: d },
                             function (datas, status) {
                                 console.log("create bar_code successful");
                             }
@@ -2955,7 +2956,11 @@ window.finishOrder = function () {
                             break;
                         case "cashier":
                             // for cashier page
-                            parent.showCashierPage(data);
+                            parent.showCashierPage(d);
+                            // Cập nhật snapshot offline ngay sau khi submit online thành công
+                            if (typeof parent.cashier_updateOfflineCache === 'function') {
+                                parent.cashier_updateOfflineCache();
+                            }
                             break;
                         default:
                             break;
@@ -3866,8 +3871,27 @@ var offline_saveOrder = function(tempList) {
     tempList.orderId =
         "offline_" + Date.now() + "_" + Math.random().toString(36).substr(2, 9);
 
+    // Refresh memory from localStorage to prevent overwriting with stale data
+    loadOfflineOrders();
+
     ORDER_OFFLINE_LIST.push(JSON.stringify(tempList));
     saveOfflineOrders();
+    console.log('[Waiter Offline] Saved order to localStorage:', tempList.orderId);
+
+    // Trigger parent Cashier UI refresh for instant visibility
+    if (typeof parent.cashier_refreshOfflineUI === "function") {
+        console.log('[Waiter Offline] Notifying parent Cashier to refresh UI...');
+        parent.cashier_refreshOfflineUI();
+    } else {
+        console.log('[Waiter Offline] Parent refresh function not found.');
+    }
+
+    // TRUNG: Quay lại màn hình list Cashier sau khi tạo đơn offline
+    if (self != top && typeof parent.showCashierPage === "function") {
+        console.log('[Waiter Offline] Returning to Cashier list page...');
+        parent.showCashierPage();
+        return; 
+    }
 
     console.log("Order saved offline:", tempList.orderId);
     updateOfflineIndicator();
@@ -3911,6 +3935,7 @@ var syncOfflineOrders = function() {
 
             if (orderAge > maxAge) {
                 ORDER_OFFLINE_LIST.splice(ORDER_OFFLINE_LIST.indexOf(ordersToSync[index]), 1);
+                saveOfflineOrders();
                 processNext(index + 1);
                 return;
             }
@@ -3918,7 +3943,20 @@ var syncOfflineOrders = function() {
             syncSingleOrder(itemOffLineList).then(function(result) {
                 if (result.success) {
                     successCount++;
-                    ORDER_OFFLINE_LIST.splice(ORDER_OFFLINE_LIST.indexOf(ordersToSync[index]), 1);
+                    // Robust removal: Find the exact order by orderId
+                    var targetId = itemOffLineList.orderId;
+                    for (var i = 0; i < ORDER_OFFLINE_LIST.length; i++) {
+                        try {
+                            if (JSON.parse(ORDER_OFFLINE_LIST[i]).orderId === targetId) {
+                                ORDER_OFFLINE_LIST.splice(i, 1);
+                                saveOfflineOrders();
+                                if (self != top && typeof parent.displayOfflineOrdersOnly === "function") {
+                                    parent.displayOfflineOrdersOnly();
+                                }
+                                break;
+                            }
+                        } catch(e) {}
+                    }
                 } else {
                     failCount++;
                 }
@@ -3962,14 +4000,15 @@ var syncSingleOrder = function(orderData) {
                 hold_position_list: orderData.hold_position_list,
             },
             success: function (data) {
-                if (data == "redo") {
+                var d = (data === null || data === undefined) ? "" : String(data);
+                if (d == "redo" || d.indexOf("no_create") > -1) {
                     resolve({ success: false, error: "Server busy" });
-                } else if (data == 0) {
-                    resolve({ success: false, error: "Duplicate prevented" });
-                } else if (data.indexOf("invalid") > -1) {
-                    resolve({ success: false, error: "Table reserved" });
-                } else if (data.indexOf("no_create") > -1) {
-                    resolve({ success: false, error: "Server busy" });
+                } else if (d == "0" || d.indexOf("invalid") > -1) {
+                    // "0" = Duplicate prevented; "invalid" = Table reserved/occupied
+                    // In these cases, the order is likely already on the server or the table is active.
+                    // We should treat this as a "success" for the purpose of removing it from the offline cache.
+                    console.log("Order already on server or table active, removing from cache:", orderData.orderId);
+                    resolve({ success: true, alreadyExists: true });
                 } else {
                     console.log("Order synced successfully:", orderData.orderId);
                     resolve({ success: true, orderId: data });

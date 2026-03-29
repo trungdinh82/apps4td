@@ -28,7 +28,7 @@ class Savedb extends MY_Controller
 	    $orderList = $this->my_model->getall(null,null,null);
 		
 		if( count($orderList) > 0){
-			$field_array = array( 'ID', 'TYPE', 'NUMBER', 'WAITER', 'PACKAGE', 'TIMEDAY', 'CASHIER', 'CREDIT', 'CASH', 'TOTAL_NO_TAX', 'TAX', 'REFUND', 'REFUND_NOTE', 'NOTE');
+			$field_array = array( 'ID', 'TYPE', 'NUMBER', 'WAITER', 'PACKAGE', 'TIMEDAY', 'CASHIER', 'CREDIT', 'CASH', 'TOTAL_NO_TAX', 'TAX', 'REFUND', 'REFUND_NOTE', 'NOTE', 'TIP_CASH', 'TIP_CREDIT', 'TIP_DETAILS');
 			$content = '';
 			
 			
