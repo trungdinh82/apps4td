@@ -8,6 +8,80 @@
         text-align: center;
         height: 230px;
     }
+    #loading_page>.tableImage {
+        width: 170px;
+        height: 300px;
+        position: relative;
+        overflow: visible;
+        margin-left: 12px !important;
+        margin-right: 30px !important;
+    }
+    #loading_page>.tableImage:not(.offline-card) .table_number {
+        font-size: 5.2em !important;
+    }
+    #loading_page>.tableImage:not(.offline-card) span.timing_count {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 102px;
+    }
+    #loading_page>.tableImage:not(.offline-card) .cashier-order-total-tab {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 126px;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    #loading_page>.tableImage:not(.offline-card) a[onclick*='printOrder'],
+    #loading_page>.tableImage:not(.offline-card) .kitchen_print {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 66px;
+        margin: 0 !important;
+    }
+    #loading_page>.tableImage:not(.offline-card) a[onclick*='ask_payment_way'],
+    #loading_page>.tableImage:not(.offline-card) a[onclick*='ask_payment_delivery'] {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 38px;
+        margin: 0 !important;
+    }
+    #loading_page>.tableImage:not(.offline-card) img.tableImage {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 7px;
+        margin: 0 !important;
+    }
+    .online-view-pay-wrap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 10px;
+        text-align: center;
+    }
+    .cashier-view-pay-btn {
+        padding: 2px 10px;
+        font-weight: bold;
+        font-size: 0.85em;
+    }
+    .cashier-native-total {
+        font-size: 1.2em !important;
+        font-weight: bold !important;
+        color: #c9302c !important;
+        background: #fff;
+        width: 110px;
+        display: inline-block;
+    }
+    .cashier-togo-total-clean {
+        background: transparent !important;
+        width: auto !important;
+        display: inline !important;
+        padding: 0 !important;
+    }
 
     .rcorners3 {
         border-radius: 25px;
@@ -69,9 +143,7 @@
     }
 
     .kitchen_print {
-            {
-            kitchen_print
-        }
+        display: inline;
     }
 
     #loading_frame {
@@ -330,10 +402,6 @@
 
             </div>
 
-        </div>
-
-        <div style="font-weight:bolder;font-size:2.8em;position:fixed;left:300px;top:13px;" id="offline">
-            No Internet
         </div>
 
         <div style="display:none;" id="barcode_complete">
@@ -762,9 +830,7 @@
                 var food_name = "";
                 var food_cost = "";
                 var food_val = 0;
-                var $tax = {
-                    tax
-                }
+                var $tax = {tax}
                 var table = "<table>";
 
                 var subTotal = 0;
@@ -1164,6 +1230,15 @@
                         // remove loading data
                         $("#loading_page .table_list_show").remove();
                         $("#loading_page .listTimeData").remove();
+                        if (typeof cashier_enhanceOnlineCards === "function") {
+                            cashier_enhanceOnlineCards();
+                        }
+                        if (typeof cashier_updateOfflineCache === "function" && navigator.onLine) {
+                            cashier_updateOfflineCache();
+                        }
+                        if (typeof cashier_updateTableTotalCache === "function" && navigator.onLine) {
+                            cashier_updateTableTotalCache();
+                        }
 
                         // check duplicate table
                         var number_list = ',';
@@ -1210,7 +1285,24 @@
                 closeTable();
             }
 
+            var checkAccount_pause_until = 0;
+            var checkAccount_hard_stop = false;
+            var checkAccount_in_flight = false;
+            function canRunOnlineJobs() {
+                if (!navigator.onLine) return false;
+                if (typeof noInternet === 'function' && noInternet()) return false;
+                if (localStorage.getItem("internet_on") == 2) return false;
+                if (typeof document !== 'undefined' && document.hidden) return false;
+                if (checkAccount_hard_stop && Date.now() < checkAccount_pause_until) return false;
+                return true;
+            }
             window.checkAccount = function() {
+                if (!canRunOnlineJobs()) return;
+                if (checkAccount_hard_stop && Date.now() >= checkAccount_pause_until) {
+                    checkAccount_hard_stop = false;
+                }
+                if (checkAccount_in_flight) return;
+                checkAccount_in_flight = true;
                 // reload page
                 $.ajax({
                     type: "POST",
@@ -1227,13 +1319,18 @@
                                 //location.reload();
                                 window.location.assign("{site_url}login");
                             } else {
+                                localStorage.setItem("internet_on", 1);
+                                checkAccount_hard_stop = false;
                                 loadlink();
                             }
                         }
+                        checkAccount_in_flight = false;
                     },
                     error: function(err) {
-                        // alert(err)
-
+                        localStorage.setItem("internet_on", 2);
+                        checkAccount_hard_stop = true;
+                        checkAccount_pause_until = Date.now() + 15000;
+                        checkAccount_in_flight = false;
                     }
                 });
             }
@@ -1308,6 +1405,7 @@
 
                 scanner_time = 1000;
                 setInterval(function() {
+                    if (typeof document !== 'undefined' && document.hidden) return;
 
                     scanner = $('#scanner').val();
 
@@ -1750,6 +1848,28 @@
                             // for a part
 
                             doingTable(current_element);
+                            $("#switch_loading").click();
+                            setTimeout(function() {
+                                var refEl = $('#loading_page span[ref=' + key + ']').first();
+                                if (refEl.length > 0) {
+                                    doingTable(refEl[0]);
+                                }
+                            }, 450);
+                            if (typeof window.cashier_updateOfflineCache === 'function') {
+                                setTimeout(function() {
+                                    window.cashier_updateOfflineCache();
+                                }, 500);
+                            }
+                            if (typeof window.cashier_updateTableTotalCache === 'function') {
+                                setTimeout(function() {
+                                    window.cashier_updateTableTotalCache();
+                                }, 600);
+                            }
+                            if (typeof window.cashier_enhanceOnlineCards === 'function') {
+                                setTimeout(function() {
+                                    window.cashier_enhanceOnlineCards();
+                                }, 700);
+                            }
                             return;
 
 
@@ -1879,13 +1999,9 @@
                     result += 'Discount: $' + discount_total.toFixed(2) + "<br>";
                 }
 
-                result += 'Tax: $' + (subtotal * {
-                    tax
-                }).toFixed(2) + "<br>";
+                result += 'Tax: $' + (subtotal*{tax}).toFixed(2) + "<br>";
 
-                subtotal_global = (subtotal + subtotal * {
-                    tax
-                } - discount_total).toFixed(2);
+                subtotal_global = (subtotal + subtotal*{tax} - discount_total).toFixed(2);
 
                 if (service_charge > 0) {
                     service_temp = (subtotal * service_charge / 100).toFixed(2);
@@ -2281,7 +2397,6 @@
 
                         setTimeout(() => {
                             startTerminalAmount();
-                            alert("start time out")
                         }, 3000)
 
                     },
@@ -2669,26 +2784,30 @@
 
             //load tables without wait for few second
             var count_loaded = false
-            if (!count_loaded && navigator.onLine) {
+            if (!count_loaded && navigator.onLine && localStorage.getItem("internet_on") != 2) {
                 checkAccount();
                 count_loaded = true
             }
 
-            // this will run after every 5 seconds
+            var online_jobs_tick = 0;
+            // this will run after every few seconds
             setInterval(function() {
-                if (!navigator.onLine) return;
+                if (!canRunOnlineJobs()) return;
+                online_jobs_tick++;
                 checkAccount();
-                review_exist_table();
-                getTooltip()
-                hideOrderByTable()
-                hideOrderByID()
-            }, 4000);
+                if (online_jobs_tick % 2 == 0) {
+                    review_exist_table();
+                    getTooltip()
+                    hideOrderByTable()
+                    hideOrderByID()
+                }
+            }, 7000);
 
             setInterval(function() {
-                if (!navigator.onLine) return;
+                if (!canRunOnlineJobs()) return;
                 format_copy_file();
                 //testing_file();
-            }, 1000);
+            }, 15000);
 
             window.format_copy_file = function() {
                 $.ajax({
@@ -2821,8 +2940,8 @@
 
             active_window = true;
             setInterval(function() {
-                if (active_window) window.focus()
-            }, 4000)
+                if (active_window && !(typeof document !== 'undefined' && document.hidden)) window.focus()
+            }, 20000)
 
             window.loadingPage = function(pageName) {
                 $('#payment_list,#loading_page2,#loading_page,#loading_frame').hide();
@@ -3060,7 +3179,7 @@
                     $("#offline").hide();
                 }
             }
-            setInterval(updateOfflineBadge, 800);
+            setInterval(updateOfflineBadge, 2000);
 
             /**
              * for offline Orders
@@ -3069,6 +3188,7 @@
             offlineTime = 10000;
             setInterval(function() {
                 if (noInternet()) {
+                    if (!navigator.onLine) return;
                     $.ajax({
                         type: "POST",
                         url: '{site_url}loading',
@@ -3078,13 +3198,29 @@
                         success: function(data) {
                             // console.log( data )
                             saveDataHash(data)
+                        },
+                        error: function(err) {
+                            // stop retry spam while internet is disconnected
+                            localStorage.setItem("internet_on", 2);
                         }
                     })
                 }
 
             }, offlineTime)
 
-            localStorage.setItem("internet_on", 1);
+            if (!navigator.onLine) {
+                localStorage.setItem("internet_on", 2);
+            } else if (!localStorage.getItem("internet_on")) {
+                localStorage.setItem("internet_on", 1);
+            }
+            window.addEventListener("offline", function() {
+                localStorage.setItem("internet_on", 2);
+            });
+            window.addEventListener("online", function() {
+                localStorage.setItem("internet_on", 1);
+                checkAccount_hard_stop = false;
+                checkAccount_pause_until = 0;
+            });
 
             window.noInternet = function() {
                 return localStorage.getItem("internet_on") == 2;
@@ -3134,7 +3270,7 @@
     </script>
 
     <script src="{assets}js/slidebars.js"></script>
-    <script src="{assets}js/functions/cashier_offline_engine.js?v=20260329.10"></script>
+    <script src="{assets}js/functions/cashier_offline_engine.js?v=20260329.26"></script>
     <script>
         window.cashier_site_url = '{site_url}';
         // Inline core functions to prevent "Parent refresh function not found" errors
@@ -3158,4 +3294,17 @@
     <script src="{assets}js/scriptbars.js"></script>
 
     <script>window.cashier_site_url = '{site_url}';</script>
-    <script src="{assets}js/functions/cashier.js?v=20260329.10"></script>
+    <script src="{assets}js/functions/cashier.js?v=20260329.31"></script>
+    <script>
+        setTimeout(function() {
+            if (navigator.onLine && typeof cashier_updateOfflineCache === 'function') {
+                cashier_updateOfflineCache();
+            }
+            if (navigator.onLine && typeof cashier_updateTableTotalCache === 'function') {
+                cashier_updateTableTotalCache();
+            }
+            if (typeof cashier_enhanceOnlineCards === 'function') {
+                cashier_enhanceOnlineCards();
+            }
+        }, 600);
+    </script>

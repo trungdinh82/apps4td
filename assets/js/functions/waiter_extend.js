@@ -2537,10 +2537,11 @@ $("#getTable").click(function () {
                     },
                     error: function (err) {
                         //alert('No Internet');
-                        displayModal(
-                            "Internet issue",
-                            "There is no internet at this time... Offline status is turned on"
-                        );
+                        
+                        // displayModal(
+                        //     "Internet issue",
+                        //     "There is no internet at this time... Offline status is turned on"
+                        // );
                     },
                 });
 
@@ -2845,10 +2846,10 @@ window.finishOrder = function () {
     // FOR SERVER
     if (serverOn) {
         // No Internet case
-        displayModal(
-            "Notice",
-            "<h3>Internet disconnects... Offline state is on !</h3>"
-        );
+        // displayModal(
+        //     "Notice",
+        //     "<h3>Internet disconnects... Offline state is on !</h3>"
+        // );
 
         var tempList = {
             cart_key: cart_key,
@@ -2980,10 +2981,10 @@ window.finishOrder = function () {
             $(".virtual_keyboard").show().next().hide();
         },
         error: function (err) {
-            displayModal(
-                "Notice",
-                "<h3>Internet disconnects... Offline state is on !</h3>"
-            );
+            // displayModal(
+            //     "Notice",
+            //     "<h3>Internet disconnects... Offline state is on !</h3>"
+            // );
 
             // Enhanced offline save
             var tempList = {
@@ -3478,10 +3479,10 @@ window.call_from_parent_orderLoading = function (from = "") {
             },
             error: function (err) {
                 //alert('No Internet');
-                displayModal(
-                    "Internet issue",
-                    "There is no internet at this time... Offline status is turned on"
-                );
+                // displayModal(
+                //     "Internet issue",
+                //     "There is no internet at this time... Offline status is turned on"
+                // );
             },
         });
     }
@@ -3819,10 +3820,10 @@ window.addEventListener("offline", function(e) {
     console.log("Network went offline");
     isOnline = false;
     updateOfflineIndicator();
-    displayModal(
-        "Notice",
-        "<h3>Internet disconnected... Offline mode activated!</h3>"
-    );
+    // displayModal(
+    //     "Notice",
+    //     "<h3>Internet disconnected... Offline mode activated!</h3>"
+    // );
 });
 
 window.addEventListener("online", function(e) {

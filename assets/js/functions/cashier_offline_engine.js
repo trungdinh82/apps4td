@@ -1,17 +1,17 @@
 // cashier_offline_engine.js – Resilient Offline UI Rendering
 console.log('[Cashier Offline Engine] Loaded v1.0');
 
-function cashier_loadOfflineOrders() {
+function cashier_engine_loadOfflineOrders() {
     try { return JSON.parse(localStorage.getItem('ORDER_OFFLINE_LIST') || '[]'); }
     catch(e) { return []; }
 }
-function cashier_loadOnlineUnpaidOrders() {
+function cashier_engine_loadOnlineUnpaidOrders() {
     try { return JSON.parse(localStorage.getItem('CASHIER_ONLINE_UNPAID_LIST') || '[]'); }
     catch(e) { return []; }
 }
-function cashier_getAllPendingOrders() {
-    var newOffline = cashier_loadOfflineOrders();
-    var cachedOnline = cashier_loadOnlineUnpaidOrders();
+function cashier_engine_getAllPendingOrders() {
+    var newOffline = cashier_engine_loadOfflineOrders();
+    var cachedOnline = cashier_engine_loadOnlineUnpaidOrders();
     
     // Deduplication: Map existing online tables
     var onlineMap = {};
@@ -76,48 +76,11 @@ function cashier_getAllPendingOrders() {
     return merged;
 }
 
-window.renderOfflineOrderCard = function(order) {
-    if (!order) return '';
-    var tableNum = (order.package_input || '').split('--')[1] || 'OFF';
-    var type = (order.package_input || '').split('--')[0] || 'offline';
-    var oid = order.orderId || (order.timestamp || Math.random().toString(36));
-    var oidSafe = String(oid).replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-    
-    var items = '';
-    if (order.cart_key && order.cart_value) {
-        var len = order.cart_key.length;
-        var limit = Math.min(len, 2);
-        for (var i = 0; i < limit; i++) {
-            var itemName = (order.cart_key[i].split(': ')[1] || order.cart_key[i]);
-            items += "<div style='font-size:0.85em; width:120px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0 auto;'>" + order.cart_value[i] + " x " + itemName + "</div>";
-        }
-        if (len > 2) items += "<div style='font-size:0.8em; font-style:italic; color:#666;'>and more...</div>";
-    }
-    
-    var note = order.note_delimiter ? "<div style='font-size:0.8em; width:120px; color:#b00; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0 auto;'>" + order.note_delimiter + "</div>" : '';
-    var timeStr = order.timestamp ? new Date(order.timestamp).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'}) : '';
-    var serverStr = order.user_nickname ? order.user_nickname : 'Unknown';
-    var serverAndTime = "<div style='font-size:0.75em; color:#555; margin-top:2px; width:120px; margin-left:auto; margin-right:auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;'>By: " + serverStr + (timeStr ? " - " + timeStr : "") + "</div>";
-    
-    var badge = "<div style='position:absolute;top:2px;right:2px;background:#dc3545;color:white;padding:1px 4px;border-radius:4px;font-size:0.75em;font-weight:bold;z-index:2;'>OFFLINE</div>";
-    var payBtn = "<div style='margin-top:auto; padding-bottom:5px;'><button class='btn btn-warning btn-sm' style='padding:2px 8px; font-weight:bold; font-size:0.85em;' onclick=\"openOfflineOrder('" + oidSafe + "')\">View / Pay</button></div>";
-
-    // Use inline-block and fixed dimensions for maximum cross-browser stability (Brave fix)
-    return "<div class='tableImage offline-card' data-offline-oid='" + oidSafe + "' style='display:inline-block; vertical-align:top; position:relative; width:135px !important; height:200px !important; background:#fffbe6; border:2px solid #dc3545; padding:5px; box-sizing:border-box; text-align:center; box-shadow:0 2px 4px rgba(0,0,0,0.1); margin:10px; overflow:hidden;'>" +
-        badge +
-        "<div style='font-size:3.5em; font-weight:bold; color:#333; line-height:1.2; margin-top:10px;'>" + tableNum + "</div>" +
-        "<div style='font-size:0.9em; color:#007bff; font-weight:bold; margin-bottom:5px;'>" + type.toUpperCase() + "</div>" +
-        "<div style='height:75px; overflow:hidden;'>" + items + note + "</div>" +
-        serverAndTime +
-        payBtn +
-    "</div>";
-};
-
 window.displayOfflineOrdersOnly = function() {
     if (navigator.onLine) {
         $('#offline_indicator').hide();
     }
-    var allPending = cashier_getAllPendingOrders();
+    var allPending = cashier_engine_getAllPendingOrders();
     // Only filter the ones that ARE truly offline
     var offlineOnly = allPending.filter(function(o) {
         return o && (!o.orderId || String(o.orderId).startsWith('offline'));
@@ -142,8 +105,9 @@ window.displayOfflineOrdersOnly = function() {
     if (offlineOnly.length > 0) {
         var groupHtml = "<div class='offline-orders-group' style='clear:both;width:100%;margin-top:30px; display:inline-block; text-align:center;'>";
         groupHtml += "<h3 style='color:#dc3545; text-align:left; width:100%; margin-bottom:10px;'>&#128683; Offline Orders (" + offlineOnly.length + ")</h3>";
+        var cardRenderer = (typeof window.renderOfflineOrderCard === 'function') ? window.renderOfflineOrderCard : (typeof renderOfflineOrderCard === 'function' ? renderOfflineOrderCard : null);
         offlineOnly.forEach(function(order) {
-            groupHtml += renderOfflineOrderCard(order);
+            if (cardRenderer) groupHtml += cardRenderer(order);
         });
         groupHtml += "</div><hr class='offline-orders-group' style='border:1px solid #dc3545; margin-bottom:30px;'>";
         
@@ -175,6 +139,9 @@ window.displayOfflineOrdersOnly = function() {
                 offEl.hide();
             }
         });
+        if ($.fn && $.fn.tooltip) {
+            $('#loading_page .offline-card[data-toggle="tooltip"]').tooltip();
+        }
     }
 };
 
@@ -228,7 +195,7 @@ function cashier_engine_syncAll() {
         _isSyncingEngine = false;
         _syncEngineLockSince = 0;
     }
-    var list = cashier_loadOfflineOrders();
+    var list = cashier_engine_loadOfflineOrders();
     if (_isSyncingEngine || list.length === 0 || !navigator.onLine) return;
     if (typeof window.cashier_site_url === 'undefined' || !window.cashier_site_url) {
         console.warn('[Cashier Engine] cashier_site_url missing; skip sync');
@@ -280,7 +247,7 @@ function cashier_engine_syncAll() {
                 if (d != "redo" && d.indexOf("no_create") === -1) {
                     console.log('[Cashier Engine] Order synced or exists on server, removing:', orderData.orderId);
                     successBatch++;
-                    var currentList = cashier_loadOfflineOrders();
+                    var currentList = cashier_engine_loadOfflineOrders();
                     var newList = [];
                     currentList.forEach(function(item) {
                         try {
@@ -334,7 +301,7 @@ if (typeof navigator !== 'undefined' && !navigator.onLine) {
 }
 
 setTimeout(function() {
-    if (typeof navigator !== 'undefined' && navigator.onLine && cashier_loadOfflineOrders().length > 0) {
+    if (typeof navigator !== 'undefined' && navigator.onLine && cashier_engine_loadOfflineOrders().length > 0) {
         cashier_engine_syncAll();
     }
 }, 4000);

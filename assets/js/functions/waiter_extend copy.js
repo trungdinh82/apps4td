@@ -2114,7 +2114,7 @@ window.call_from_parent_orderLoading = function( from = "" ){
 			error: function (err) {
 
 				//alert('No Internet');
-				displayModal("Internet issue", "There is no internet at this time... Offline status is turned on");
+				// displayModal("Internet issue", "There is no internet at this time... Offline status is turned on");
 				
 			}
 		});
