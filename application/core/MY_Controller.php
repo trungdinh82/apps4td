@@ -355,8 +355,8 @@ class MY_Controller extends CI_Controller{
 	public function _setCookie($name, $value = ''){
 		$this->setSession($name, $value);
 		
-		// $hour = 5;
-		// setcookie( $name, $value, time() + (3600*$hour), "/");
+		$hour = 12;
+		setcookie( $name, $value, time() + (3600*$hour), "/");
 		
 	}
 	
@@ -368,7 +368,7 @@ class MY_Controller extends CI_Controller{
 		else{
 			
 			
-			if(isset($_COOKIE[$name]) && strlen($_COOKIE[$name]) > 0 ) 
+			if(isset($_COOKIE[$name]) && is_string($_COOKIE[$name]) && strlen($_COOKIE[$name]) > 0 ) 
 				return $_COOKIE[$name];
 			else {
 				return null;	
@@ -384,7 +384,7 @@ class MY_Controller extends CI_Controller{
 	}
 	
 	public function getSession($name = 'username'){
-		if( isset($_SESSION[$name]) && strlen($_SESSION[$name]) > 1)
+		if( isset($_SESSION[$name]) && is_string($_SESSION[$name]) && strlen($_SESSION[$name]) > 1)
 			return $_SESSION[$name];
 		else
 			return null;
@@ -405,6 +405,9 @@ class MY_Controller extends CI_Controller{
 	public function destroySession(){
 		//$this->session->sess_destroy();
 		session_destroy(); 
+		
+		setcookie('username', '', time() - 3600, '/');
+		setcookie('kindOfWork', '', time() - 3600, '/');
 	}
 	
 	public function _convertDate($datetime){
@@ -1092,11 +1095,12 @@ class MY_Controller extends CI_Controller{
 	
 	function getSubDomain(){
 		
-		if( strlen($_SERVER['SERVER_NAME']) > 3 ){
+		$url = '';
+		if( isset($_SERVER['SERVER_NAME']) && is_string($_SERVER['SERVER_NAME']) && strlen($_SERVER['SERVER_NAME']) > 3 ){
 			$url = $_SERVER['SERVER_NAME'];
-		}else 	if( strlen($_SERVER['DOMAIN_NAME']) > 3 ){
+		}else 	if( isset($_SERVER['DOMAIN_NAME']) && is_string($_SERVER['DOMAIN_NAME']) && strlen($_SERVER['DOMAIN_NAME']) > 3 ){
 					$url = $_SERVER['DOMAIN_NAME'];
-				}else 	if( strlen($_SERVER['HTTP_HOST']) > 3 ){
+				}else 	if( isset($_SERVER['HTTP_HOST']) && is_string($_SERVER['HTTP_HOST']) && strlen($_SERVER['HTTP_HOST']) > 3 ){
 							$url = $_SERVER['HTTP_HOST'];
 						}
 		

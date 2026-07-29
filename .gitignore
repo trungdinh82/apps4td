@@ -1,5 +1,8 @@
 .DS_Store
 
+# Stock CI 3.1.13 package (app uses root application/ + system/)
+/CI3/
+
 application/cache/*
 !application/cache/index.html
 
